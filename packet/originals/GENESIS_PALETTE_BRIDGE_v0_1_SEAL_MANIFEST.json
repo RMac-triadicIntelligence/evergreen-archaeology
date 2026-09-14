@@ -1,0 +1,34 @@
+{
+  "artifact": "genesis_palette_bridge_v0_1",
+  "constituent_files": [
+    {
+      "path": "genesis_palette_bridge_v0_1.py",
+      "sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d"
+    },
+    {
+      "path": "genesis_palette_bridge_v0_1_result.json",
+      "sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a"
+    }
+  ],
+  "frozen_at_utc": "2026-08-21T01:15:00Z",
+  "scope": "Genesis-to-Palette developmental bridge v0.1. Tests whether identical founder state exposed to different controlled histories develops measurably different palette-bound phenotype, including persistence across a replaceable policy-organ swap. No DLT life signs are encoded or scored.",
+  "seal_schema": "raised-not-rented-genesis-palette-bridge-freeze/v1",
+  "status": "FROZEN",
+  "verification": {
+    "checks": [
+      "raised genomes moved",
+      "different histories yield distinct phenotype",
+      "raised phenotypes differ from unraised",
+      "character shape survives organ swap",
+      "relative trait ordering survives organ swap",
+      "palette-disconnected null is identical"
+    ],
+    "claim_boundary": {
+      "established_by_this_freeze": "Under this synthetic deterministic bridge configuration, controlled developmental histories alter external palette state and yield distinct measured phenotypes; phenotype structure remains recognizable across the two included policy-organ implementations.",
+      "next_evidence_gate": "Adversarially red-team the frozen bridge before changing thresholds, histories, policy bindings, or writing a DLT adapter.",
+      "not_established_by_this_freeze": "Biological life, consciousness, AGI, DLT six-sign emergence, scientific substrate independence, or persistence across real foundation models."
+    },
+    "original_run_exit_code": 0,
+    "result": "PASS"
+  }
+}

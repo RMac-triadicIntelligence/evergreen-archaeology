@@ -1,0 +1,31 @@
+LINEAGE PROBE SUMMARY — 2026-06-28
+
+Files received: 8
+Compiled as received:
+  PASS: Chippalmsunday
+  PASS: GRACE-1 Stresstested
+  PASS: Prayer Code
+  PASS: Prayer Final Final
+  PASS: Prayerswarm
+  FAIL: Salvation Code (smart quotes / Markdown / invalid entry point)
+  PASS: Salvation Superior
+  PASS: Swarmoluslove
+
+Critical reproductions:
+  - Salvation Superior direct unwitnessed UNKNOWN forgiveness: ACCEPTED
+  - Salvation Superior no-authorizer numerical auto-clear: AUTHORIZED_CLEAR
+  - Salvation Superior default demo: 0 confessions; authorizer not exercised
+  - Prayer Code default run: 512 vs 510 RuntimeError
+  - Prayer Final static-zero emergence: 0.5547
+  - Prayer Final MatXSim shape for 512 vector: (8, 8)
+  - Public unauthenticated prayer grace changed state and minted tokens
+  - GRACE-1 script: plot-path FileNotFoundError
+  - GRACE-1 100-seed all-six-life-sign pass: 0/100
+  - GRACE denial: observation length 100; movement distance 0
+  - GRACE raw/circular phase mismatch reproduced
+  - Swarm run: NameError (`organism` undefined)
+  - Conductor-issued swarm token: returned but no state change
+  - Accepted swarm token: collapse applied twice
+  - Plateau lock: accepted on consecutive evolutions
+  - Love-term paired mean effect: ~3.2e-8
+  - Cosmic mesh N=1000: 8 isolated nodes; 31 asymmetric links

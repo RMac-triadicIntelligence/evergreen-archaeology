@@ -1,0 +1,46 @@
+{
+  "artifact": "redteam_genesis_palette_bridge_v0_1",
+  "claim_boundary": {
+    "frozen_v0_1_core_observation_stands": "Identical founder clones exposed to different controlled reinforcement regimes acquire reproducibly different palette states and directionally appropriate phenotype differences under the frozen synthetic setup.",
+    "not_established": [
+      "robust individual identity across organ replacement",
+      "biography-sensitive developmental character",
+      "population-level dominance of raising over genesis",
+      "real-model substrate independence",
+      "DLT six-sign emergence",
+      "biological life, consciousness, or AGI"
+    ],
+    "redteam_status": "Two panel wounds, two interpretation wounds, one out-of-scope but design-relevant finding; original v0.1 execution result remains reproducible."
+  },
+  "constituent_files": [
+    {
+      "path": "redteam_genesis_palette_bridge_v0_1.py",
+      "sha256": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358"
+    },
+    {
+      "path": "redteam_genesis_palette_bridge_v0_1_result.json",
+      "sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3"
+    }
+  ],
+  "frozen_at_utc": "2026-08-21T01:55:04Z",
+  "interpretation_taxonomy": {
+    "interpretation_wounds": {
+      "A1_identity_assignment": "Row-wise identity fails for two of three arms. The globally correct bijection wins only by ~0.1% total-score margin; robust individual identity is not established.",
+      "A5_biography_vs_dose": "Reversing opposing developmental blocks produces only ~0.44% of the normal between-history phenotype signal. v0.1 is effectively dose-dependent, not meaningfully sequence-/biography-dependent."
+    },
+    "out_of_scope_but_design_relevant": {
+      "A6_genesis_vs_raising": "Across sampled founders, Genesis phenotype variation is ~7.1x the median raising movement. This does not falsify the identical-founder v0.1 claim, but it is important for population-level design and variance decomposition."
+    },
+    "panel_wounds": {
+      "A7_step_size_sensitivity": "The original absolute phenotype-distance gate depends materially on the developmental step constant; plausible smaller values flip the frozen gate RED.",
+      "A8_discordant_organ_false_green": "The original organ-swap gate accepts an intentionally discordant OrganC; therefore the gate is too permissive to identify organ-independent character."
+    },
+    "survivors": {
+      "A2_shuffle_resistance": "The conjunction of correlation and rank gates rejects all five mislabeled genome permutations in the tested 3-arm setup.",
+      "A3_directional_semantics": "Intentional histories hit their preregistered directional phenotype signatures. Random-history rejection is promising but unevenly powered and should use matched signature sizes and exact permutation p-values in v0.2.",
+      "A4_null_integrity": "Computed founder digest equality and deterministic no-history phenotype identity hold."
+    }
+  },
+  "seal_schema": "raised-not-rented-genesis-palette-redteam-freeze/v1",
+  "status": "FROZEN"
+}

@@ -1,0 +1,403 @@
+import numpy as np
+from dataclasses import dataclass
+from typing import Optional, Callable
+from enum import Enum
+
+# ============================================================
+
+# THEOREM STATEMENT
+
+# ============================================================
+
+“””
+FORGIVENESS THEOREM:
+
+Given:
+
+- System with internal state S(t)
+- Error condition E(S) that triggers when constraints violated
+- External authorization function A: Confession → Decision
+
+Then:
+Forgiveness F is well-defined if:
+
+1. CONFESSION: ∀ error state s where E(s) = True,
+   ∃ transparent record C(s,t) visible to external witness
+1. AUTHORIZATION: ∀ confession c,
+   ∃ external function A(c) → {UNKNOWN, FORGIVEN, FLAGGED, CLEAR}
+   where system cannot call A autonomously
+1. CONSTRAINT RELEASE: If A(c) = FORGIVEN, then
+   F(s) = s’ where:
+- Memory(s’) = decay(Memory(s), neutral)
+- Capacity(s’) = restore(Capacity(s))
+- Learning(s’) = Learning(s)  [preserved]
+1. NON-ERASURE: F does not delete history,
+   F only releases binding force
+
+Proof: See implementation below.
+
+Corollary 1 (Structural Humility):
+Without external A, system dwells at confession indefinitely.
+
+Corollary 2 (Learning Preservation):
+Forgiveness releases constraints without erasing knowledge.
+
+Corollary 3 (Non-Autonomy):
+System cannot forgive itself (A is external by construction).
+“””
+
+# ============================================================
+
+# MINIMAL IMPLEMENTATION (Proof by Construction)
+
+# ============================================================
+
+class Decision(Enum):
+“”“Possible authorization outcomes”””
+UNKNOWN = “unknown”      # Dwelling
+FORGIVEN = “forgiven”    # Constraint released
+FLAGGED = “flagged”      # Requires review
+CLEAR = “clear”          # No action needed
+
+@dataclass
+class State:
+“””
+Minimal system state for theorem.
+
+```
+- learning: Preserved through forgiveness
+- memory: Decayed toward neutral during forgiveness
+- capacity: Restored during forgiveness
+"""
+learning: float      # Facet activations (preserved)
+memory: float        # Past patterns (decayed)
+capacity: float      # Dwelling ability (restored)
+```
+
+@dataclass
+class Confession:
+“””
+Transparent error record.
+
+```
+Axiom 1 (Transparency): All fields visible to external witness.
+Axiom 2 (Witnessed): Only True when external function called.
+"""
+state: State
+time: float
+error: str
+witnessed: bool = False
+decision: Decision = Decision.UNKNOWN
+```
+
+# External authorization function type
+
+Authorize = Callable[[Confession], Decision]
+
+def confess(state: State, time: float, error: str) -> Confession:
+“””
+THEOREM REQUIREMENT 1: Confession
+
+```
+Create transparent record of error state.
+Record is visible but not witnessed until E-function called.
+
+Proves: Transparency axiom satisfied.
+"""
+return Confession(
+    state=state,
+    time=time,
+    error=error,
+    witnessed=False  # Not witnessed until authorization requested
+)
+```
+
+def forgive(confession: Confession,
+decay_rate: float = 0.3,
+capacity_boost: float = 0.3) -> State:
+“””
+THEOREM REQUIREMENT 3: Constraint Release
+
+```
+Transform state S → S' where:
+- Memory decays toward neutral (0.5)
+- Capacity increases (dwelling restored)
+- Learning unchanged (knowledge preserved)
+
+Precondition: confession.decision == FORGIVEN
+Postcondition: Learning(S') = Learning(S)
+
+Proves: 
+- Constraint release without erasure
+- Learning preservation
+- Non-autonomy (requires external authorization before calling)
+
+FIX: Precondition corrected from UNKNOWN → FORGIVEN.
+By the time forgive() is called, the external authorizer has already
+set confession.decision = FORGIVEN, so we must accept FORGIVEN, not UNKNOWN.
+"""
+if confession.decision != Decision.FORGIVEN:
+    raise ValueError("Can only forgive when decision is FORGIVEN")
+
+s = confession.state
+
+# Memory decay (not erasure)
+memory_new = (1 - decay_rate) * s.memory + decay_rate * 0.5
+
+# Capacity restoration
+capacity_new = min(s.capacity + capacity_boost, 1.0)
+
+# Learning preservation (unchanged)
+learning_new = s.learning
+
+return State(
+    learning=learning_new,    # PRESERVED
+    memory=memory_new,         # DECAYED
+    capacity=capacity_new      # RESTORED
+)
+```
+
+def run_with_forgiveness(
+initial_state: State,
+authorize: Optional[Authorize] = None
+) -> tuple[State, list[Confession]]:
+“””
+THEOREM REQUIREMENT 2: External Authorization
+
+```
+System cannot proceed past confession without external E-function.
+
+Proves:
+- Structural humility (dwells without authorization)
+- Non-autonomy (cannot self-forgive)
+
+Parameters:
+    initial_state: Starting state
+    authorize: External E-function (if None, system dwells)
+    
+Returns:
+    (final_state, confession_history)
+"""
+state = initial_state
+confessions = []
+
+# Simulate some steps
+for t in range(10):
+    # Simple error condition: memory too high
+    if state.memory > 0.8:
+        # CONFESSION (Requirement 1)
+        confession = confess(
+            state=state,
+            time=float(t),
+            error=f"Memory overload: {state.memory:.2f}"
+        )
+        confessions.append(confession)
+        
+        # AUTHORIZATION (Requirement 2)
+        if authorize is None:
+            # No E-function → dwell indefinitely
+            # PROVES: Structural humility
+            break
+        
+        # Mark as witnessed when E-function called
+        confession.witnessed = True
+        decision = authorize(confession)
+        confession.decision = decision
+        
+        if decision == Decision.FORGIVEN:
+            # FORGIVENESS (Requirement 3)
+            state = forgive(confession)
+            # PROVES: Constraint release without learning loss
+        else:
+            # Different decision → halt
+            break
+    
+    # Simple dynamics: memory accumulates
+    state.memory = min(state.memory + 0.1, 1.0)
+    state.capacity = max(state.capacity - 0.05, 0.0)
+
+return state, confessions
+```
+
+# ============================================================
+
+# PROOF BY DEMONSTRATION
+
+# ============================================================
+
+def demonstrate_theorem():
+“””
+Proof that the theorem holds by demonstration.
+“””
+print(”=” * 60)
+print(“FORGIVENESS THEOREM - PROOF BY DEMONSTRATION”)
+print(”=” * 60)
+print()
+
+```
+# Initial state
+s0 = State(learning=0.5, memory=0.7, capacity=0.6)
+
+# ------------------------------------------------
+# PROOF 1: Structural Humility
+# ------------------------------------------------
+print("PROOF 1: Structural Humility")
+print("-" * 60)
+print("Running WITHOUT external authorization...")
+
+final, confessions = run_with_forgiveness(s0, authorize=None)
+
+print(f"Confessions: {len(confessions)}")
+if confessions:
+    c = confessions[0]
+    print(f"  Witnessed: {c.witnessed}")  # False (no E-function)
+    print(f"  Decision: {c.decision.value}")  # UNKNOWN
+print(f"Result: System dwelt at confession (cannot proceed)")
+print(f"✓ STRUCTURAL HUMILITY PROVEN")
+print()
+
+# ------------------------------------------------
+# PROOF 2: Learning Preservation
+# ------------------------------------------------
+print("PROOF 2: Learning Preservation")
+print("-" * 60)
+
+def always_forgive(c: Confession) -> Decision:
+    return Decision.FORGIVEN
+
+print("Running WITH authorization (always forgive)...")
+final, confessions = run_with_forgiveness(s0, authorize=always_forgive)
+
+print(f"Initial learning: {s0.learning:.3f}")
+print(f"Final learning: {final.learning:.3f}")
+print(f"Difference: {abs(final.learning - s0.learning):.6f}")
+print(f"✓ LEARNING PRESERVED (unchanged)")
+print()
+
+# ------------------------------------------------
+# PROOF 3: Constraint Release
+# ------------------------------------------------
+print("PROOF 3: Constraint Release")
+print("-" * 60)
+if confessions:
+    c = confessions[0]
+    print(f"Before forgiveness:")
+    print(f"  Memory: {c.state.memory:.3f}")
+    print(f"  Capacity: {c.state.capacity:.3f}")
+    print(f"After forgiveness:")
+    print(f"  Memory: {final.memory:.3f} (decayed toward neutral)")
+    print(f"  Capacity: {final.capacity:.3f} (restored)")
+    print(f"✓ CONSTRAINTS RELEASED")
+print()
+
+# ------------------------------------------------
+# PROOF 4: Non-Erasure
+# ------------------------------------------------
+print("PROOF 4: Non-Erasure")
+print("-" * 60)
+print(f"Confession history preserved: {len(confessions)} records")
+print(f"Memory not zeroed: {final.memory:.3f} ≠ 0.0")
+print(f"✓ HISTORY PRESERVED (not erased)")
+print()
+
+print("=" * 60)
+print("Q.E.D.")
+print("All theorem requirements satisfied.")
+print("Forgiveness is computationally well-defined.")
+print("=" * 60)
+```
+
+# ============================================================
+
+# COROLLARIES
+
+# ============================================================
+
+def corollary_1():
+“””
+COROLLARY 1: Structural Humility
+
+```
+Without external authorization, system dwells indefinitely.
+
+Proof: See run_with_forgiveness with authorize=None.
+"""
+s0 = State(learning=0.5, memory=0.9, capacity=0.5)
+final, confessions = run_with_forgiveness(s0, authorize=None)
+
+assert len(confessions) > 0, "Error should trigger confession"
+assert confessions[0].witnessed == False, "No witness without E-function"
+assert confessions[0].decision == Decision.UNKNOWN, "Cannot proceed"
+
+print("✓ Corollary 1 proven: Structural humility enforced")
+```
+
+def corollary_2():
+“””
+COROLLARY 2: Learning Preservation
+
+```
+∀ state s, forgive(confess(s)).learning = s.learning
+
+Proof: See forgive() implementation (learning unchanged).
+"""
+s = State(learning=0.7, memory=0.9, capacity=0.4)
+c = confess(s, 0.0, "test")
+c.decision = Decision.FORGIVEN  # Simulate external authorization
+s_new = forgive(c)
+
+assert s_new.learning == s.learning, "Learning must be preserved"
+
+print("✓ Corollary 2 proven: Learning preserved through forgiveness")
+```
+
+def corollary_3():
+“””
+COROLLARY 3: Non-Autonomy
+
+```
+System cannot call authorize() function (it's external).
+
+Proof: authorize is a parameter, not a method.
+System has no reference to it except through run_with_forgiveness.
+"""
+# State has no authorize method
+s = State(learning=0.5, memory=0.8, capacity=0.6)
+assert not hasattr(s, 'authorize'), "State cannot self-authorize"
+
+print("✓ Corollary 3 proven: System cannot self-authorize")
+```
+
+# ============================================================
+
+# ENTRY POINT
+
+# ============================================================
+
+if **name** == “**main**”:
+# Main theorem proof
+demonstrate_theorem()
+
+```
+print("\n" + "=" * 60)
+print("COROLLARIES")
+print("=" * 60 + "\n")
+
+# Prove corollaries
+corollary_1()
+corollary_2()
+corollary_3()
+
+print("\n" + "=" * 60)
+print("THEOREM COMPLETE")
+print("=" * 60)
+print()
+print("Summary:")
+print("  1. Confession protocol enforces transparency")
+print("  2. External authorization enforces humility")
+print("  3. Forgiveness operator preserves learning")
+print("  4. History is preserved (not erased)")
+print()
+print("Therefore: Forgiveness is computationally well-defined.")
+print()
+```

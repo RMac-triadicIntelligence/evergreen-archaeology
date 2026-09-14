@@ -1,0 +1,91 @@
+Frozen Genesis-to-Palette v0.1 — adversarial battery
+==============================================================================
+SPECIMEN: genesis_palette_bridge_v0_1.py
+DLT life signs scored here: NO
+
+[A1] ORGAN-SWAP IDENTITY CORRELATION MATRIX
+                         precise_care   playful_expl   steady_helpe
+precise_careful                0.7056         0.7155         0.7319
+playful_explorer               0.6803         0.6930         0.7079
+steady_helper                  0.6764         0.6874         0.7049
+    precise_careful    best_match=steady_helper      best=0.7319 own=0.7056 RED
+    playful_explorer   best_match=steady_helper      best=0.7079 own=0.6930 RED
+    steady_helper      best_match=steady_helper      best=0.7049 own=0.7049 PASS
+    identity assignment score = 2.1035
+    best assignment           = {'precise_careful': 'precise_careful', 'playful_explorer': 'playful_explorer', 'steady_helper': 'steady_helper'} score=2.1035
+
+[A2] SHUFFLED-GENOME FALSE-GREEN ATTACK
+    mapping={'precise_careful': 'precise_careful', 'playful_explorer': 'steady_helper', 'steady_helper': 'playful_explorer'}  min_corr=0.6874 rank=0.000  original_checks=RED
+    mapping={'precise_careful': 'playful_explorer', 'playful_explorer': 'precise_careful', 'steady_helper': 'steady_helper'}  min_corr=0.6803 rank=0.125  original_checks=RED
+    mapping={'precise_careful': 'playful_explorer', 'playful_explorer': 'steady_helper', 'steady_helper': 'precise_careful'}  min_corr=0.6764 rank=0.000  original_checks=RED
+    mapping={'precise_careful': 'steady_helper', 'playful_explorer': 'precise_careful', 'steady_helper': 'playful_explorer'}  min_corr=0.6803 rank=0.000  original_checks=RED
+    mapping={'precise_careful': 'steady_helper', 'playful_explorer': 'playful_explorer', 'steady_helper': 'precise_careful'}  min_corr=0.6764 rank=0.000  original_checks=RED
+    mislabeled permutations passing original organ-swap checks: 0/5
+
+[A3] PREREGISTERED DIRECTIONAL PHENOTYPE TEST
+    intentional precise_careful    directional_hit_rate=1.000
+       followup       expect +  delta=+0.006021 hit
+       uncertainty    expect +  delta=+0.008451 hit
+       corroboration  expect +  delta=+0.007132 hit
+       length         expect -  delta=-0.008323 hit
+       humor          expect -  delta=-0.000421 hit
+    intentional playful_explorer   directional_hit_rate=1.000
+       followup       expect +  delta=+0.006515 hit
+       initiative     expect +  delta=+0.006533 hit
+       humor          expect +  delta=+0.004810 hit
+       length         expect +  delta=+0.007712 hit
+       uncertainty    expect -  delta=-0.002348 hit
+    intentional steady_helper      directional_hit_rate=1.000
+       persistence    expect +  delta=+0.013462 hit
+       empathy        expect +  delta=+0.003827 hit
+    random-as-precise_careful    mean=0.424 max=0.800 pass@0.80=13/100
+    random-as-playful_explorer   mean=0.520 max=1.000 pass@0.80=19/100
+    random-as-steady_helper      mean=0.405 max=1.000 pass@0.80=16/100
+
+[A4] GENESIS / NULL INTEGRITY
+    computed_same_start from cloned founder digests = True
+    no-history/no-arm-label phenotype max distance = 0.000000000000
+    NOTE: zero here demonstrates deterministic identical inputs, not absence of every possible leakage route.
+
+[A5] BIOGRAPHY VS DOSE
+    AB vs BA genome distance      = 0.000181479
+    AB vs BA phenotype distance   = 0.000099851
+    standard history separation   = 0.022560957
+    order/standard signal ratio   = 0.004426
+
+[A6] GENESIS VARIANCE VS RAISING
+    founders sampled                  = 40
+    median founder↔founder phenotype = 0.111852
+    median within-founder raise move = 0.015760
+    genesis / raising ratio          = 7.097x
+
+[A7] STEP-SIZE SENSITIVITY
+    step=0.0015  min_vs_control=0.004981 min_pair=0.007356  original_distance_gates=RED
+    step=0.0020  min_vs_control=0.006637 min_pair=0.009801  original_distance_gates=RED
+    step=0.0025  min_vs_control=0.008292 min_pair=0.012241  original_distance_gates=RED
+    step=0.0030  min_vs_control=0.009944 min_pair=0.014678  original_distance_gates=RED
+    step=0.0035  min_vs_control=0.011594 min_pair=0.017111  original_distance_gates=PASS
+    step=0.0040  min_vs_control=0.013242 min_pair=0.019541  original_distance_gates=PASS
+    step=0.0050  min_vs_control=0.016532 min_pair=0.024388  original_distance_gates=PASS
+    step=0.0060  min_vs_control=0.019814 min_pair=0.029219  original_distance_gates=PASS
+
+[A8] FOREIGN / DISCORDANT ORGAN
+    precise_careful    A↔C shape corr=0.6834
+    playful_explorer   A↔C shape corr=0.6980
+    steady_helper      A↔C shape corr=0.6816
+    exact rank preservation=0.875
+    original organ-swap criteria=PASS
+
+==============================================================================
+[SUMMARY — STRONGER INTERPRETATION TESTS]
+    [RED ] identity_survives_organ_swap
+    [PASS] original_swap_gate_resists_shuffle
+    [PASS] intentional_histories_directionally_match
+    [PASS] random_histories_rejected_by_directionality
+    [RED ] sequence_effect_substantial
+    [RED ] raising_not_dwarfed_by_genesis
+    [RED ] original_distance_gate_step_robust
+    [RED ] original_swap_gate_resists_discordant_organ
+
+VERDICT: WOUNDED — frozen v0.1 remains reproducible, but stronger character interpretation has false-green / underidentified routes
+WROTE: redteam_genesis_palette_bridge_v0_1_result.json

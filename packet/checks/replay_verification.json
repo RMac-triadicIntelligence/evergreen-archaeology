@@ -1,0 +1,26 @@
+{
+  "date": "2026-09-01",
+  "purpose": "Historical deterministic replay only; informed, not blind or independent replication",
+  "python": "3.12.13 (main, Aug  7 2026, 02:25:39) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+  "replays": [
+    {
+      "source": "genesis_palette_bridge_v0_1.py",
+      "exit_code": 0,
+      "source_sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d",
+      "historical_result_sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a",
+      "replayed_result_sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a",
+      "byte_identical": true,
+      "json_equal": true
+    },
+    {
+      "source": "redteam_genesis_palette_bridge_v0_1.py",
+      "exit_code": 0,
+      "source_sha256": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358",
+      "historical_result_sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3",
+      "replayed_result_sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3",
+      "byte_identical": true,
+      "json_equal": true
+    }
+  ]
+}

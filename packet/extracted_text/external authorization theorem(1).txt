@@ -1,0 +1,606 @@
+External Authorization is Necessary: A Theorem on
+Self-Reference and Commitment in Computational
+Systems
+Rusty Williams McMurray Soulshine (501c3), Tulsa, Oklahoma
+
+Draft — May 28, 2026
+
+
+
+
+Abstract
+We prove that any sufficiently rich self-referential computational system that produces
+commitments must rely on an authorization function external to itself. The result follows
+from Gödel’s second incompleteness theorem applied to the consistency conditions on
+internal authorization. Three corollaries — Structural Humility, Learning Preservation, and
+Non-Autonomy — characterize the operational behavior of such systems. A minimal Python
+implementation supplies constructive existence proof that systems satisfying the theorem’s
+conditions can be built. The result has direct implications for AI architecture and alignment:
+it converts the prohibition on harmful self-authorization from a design preference into a
+mathematical inevitability, and shifts the alignment problem from internal-value-design to
+external-channel-design.
+
+Keywords: self-reference, incompleteness, authorization, AI alignment, computational
+theory, commitment
+
+
+
+
+1. Introduction
+Computational systems that produce commitments — actions the system cannot trivially
+undo, whose consequences propagate beyond the immediate state transition — face a
+structural question. Can the system authorize its own commitments, or must authorization
+come from outside the system’s boundary?
+
+For trivial systems the question is uninteresting. A deterministic state machine with no self-
+representation has no notion of self-authorization; commitments simply occur according to
+its transition rules. For sufficiently rich systems — those capable of representing their own
+state, dynamics, and commitment structure — the question is non-trivial and has practical
+urgency in the context of AI systems whose commitments affect human interests.
+
+We prove that for such systems the answer is settled by a result that has been available
+since 1931: Gödel’s second incompleteness theorem. Internal authorization cannot be both
+consistent and complete. The result is a clean mathematical consequence, not a design
+choice. Any sufficiently rich self-referential system must rely on external authorization for its
+commitments to be consistent.
+
+The theorem reframes a central problem in AI alignment. Current discussions typically focus
+on how to design AI systems whose internal value structures reliably produce safe
+commitments. We argue this framing is poorly posed for sufficiently rich systems: no
+internal structure can consistently authorize its own commitments. The well-posed question
+is how to design the external authorization channels through which commitments must pass
+before they become binding.
+
+The paper proceeds as follows. Section 2 establishes formal preliminaries. Section 3 states
+and proves the External Authorization Theorem. Section 4 derives three corollaries. Section
+5 provides a constructive existence proof in Python. Section 6 discusses implications for AI
+architecture. Sections 7–8 cover limitations and conclude.
+
+The constructive content of the paper — the implementation in Section 5 — was developed
+as part of the TQNM/Soulshine architecture program and is referred to within that program
+as the Forgiveness Theorem. The present paper extracts the mathematical core, establishes
+its necessity from Gödel, and presents it in a form readable independently of its parent
+framework.
+
+
+
+
+2. Preliminaries
+
+2.1 Systems, states, and commitments
+A computational system $S$ is a tuple $(\Sigma, \delta, \sigma_0)$ where $\Sigma$ is the
+state space, $\delta: \Sigma \times I \to \Sigma$ is the transition function on states and
+inputs, and $\sigma_0 \in \Sigma$ is the initial state. We write $S_t$ for the state of $S$ at
+time $t$.
+
+A commitment is a state transition $\sigma \to \sigma’$ designated as binding: subsequent
+operations of $S$ must treat $\sigma’$ as if it occurred, and may not retract it from within
+$S$. Formally, we model commitments as a subset $C \subseteq \Sigma \times \Sigma$ of
+transitions with the irreversibility property: for any $(\sigma, \sigma’) \in C$ and any
+subsequent state sequence $\sigma’ \to \sigma’’ \to \dots$, no member of the sequence
+may be a retraction of the original transition.
+We require commitments to satisfy consistency: the set $C_t$ of commitments held at time
+$t$ must not contain mutually contradictory members under whatever consistency notion is
+operative for $S$. For systems representing claims about the world, consistency is
+propositional consistency. For systems representing values or constraints, consistency is
+constraint-satisfaction. The argument below depends on the existence of some consistency
+notion that $S$ can in principle represent; it does not depend on which notion.
+
+
+2.2 Authorization functions
+An authorization function is a map $A: \text{Conf} \to \text{Dec}$ from confessions
+(transparent records of proposed state transitions requiring authorization) to decisions,
+where $\text{Dec}$ contains at least the values ${\text{UNKNOWN}, \text{AUTHORIZED},
+\text{REJECTED}}$.
+
+A confession is a record $(\sigma, \sigma’, t, e)$ giving the source state, proposed target
+state, timestamp, and a justification or error description $e$. Confessions are transparent:
+their content is fully inspectable from outside $S$.
+
+We say $A$ is internal to $S$ if there exists a sequence of operations of $S$ that, given a
+confession $c$, computes $A(c)$. We say $A$ is external otherwise — its computation
+requires resources, observations, or principal authority that lie outside $S$’s state space
+and transition function.
+
+$A$ is consistent if it never returns AUTHORIZED for a confession whose target state would
+render $C_t$ inconsistent. $A$ is complete if, for every confession $c$, $A(c) \neq
+\text{UNKNOWN}$.
+
+
+2.3 Sufficient richness
+A system $S$ is sufficiently rich if it admits a representation function $r: \text{Stmt}(S) \to
+\Sigma$ mapping statements about $S$ (including statements about $S$’s commitments
+and their consistency) into $S$’s state, together with a verification function $v: \Sigma \to
+{0, 1, \bot}$ that for any $\sigma = r(\phi)$ returns 1 if $S$ verifies $\phi$, 0 if $S$ verifies
+$\neg \phi$, and $\bot$ if $S$ does not decide $\phi$.
+
+This condition is the analog of containing first-order arithmetic in Gödel’s original
+formulation. Any computational system capable of representing programs and reasoning
+about their behavior satisfies it. In particular, all modern AI systems satisfy the condition, as
+do all classical operating systems with introspection capabilities.
+
+A system not meeting the richness condition is unaffected by the theorem below; its
+authorization may be internal without contradiction. The theorem is a statement about
+sufficiently rich systems specifically.
+3. The External Authorization Theorem
+
+3.1 Statement
+Theorem (External Authorization). Let $S$ be a sufficiently rich computational system
+that produces commitments. Then no authorization function $A$ internal to $S$ is
+simultaneously consistent and complete for the commitments of $S$.
+
+Equivalently: for any sufficiently rich self-referential system, the authorization function over
+its commitments must either be external, or accept incompleteness, or accept
+inconsistency. No internal-consistent-complete authorization exists.
+
+
+3.2 Proof
+Suppose for contradiction that there exists an internal authorization function $A: \text{Conf}
+(S) \to \text{Dec}$ that is both consistent and complete.
+
+For $A$ to be consistent, $A$ must evaluate for any proposed commitment $c = (\sigma,
+\sigma’)$ whether the addition of $c$ to the existing commitment set $C_t$ preserves
+consistency. Denote this evaluation $\text{Cons}(c, C_t) \in {0, 1}$.
+
+For $A$ to be complete, $\text{Cons}(c, C_t)$ must be defined for every $c$ — that is, $A$
+must in every case produce a definite value (not $\bot$) by computing $\text{Cons}$ either
+directly or implicitly through its decision procedure.
+
+Because $S$ is sufficiently rich, the statement “$C_t \cup {c}$ is consistent” is a statement
+about $S$ — specifically, about whether $S$’s commitment structure remains consistent
+under extension. By the representation function $r$, this statement is encodable as a state
+of $S$. Call its representation $\sigma_{\text{Cons}}$.
+
+For $A$ to consistently authorize $c$, $A$ must verify $\sigma_{\text{Cons}}$ internally —
+that is, $v(\sigma_{\text{Cons}}) = 1$. For $A$ to do this for every authorized $c$, $A$ must
+be able to verify the consistency of $S$ with respect to its own commitment structure as
+such commitments are proposed.
+
+Let $\text{Con}(S, t)$ denote the statement “$S$’s commitment structure at time $t$ is
+consistent.” This statement is expressible by composition of the consistency-statements for
+each proposed extension. The capability of $A$ to consistently and completely authorize all
+commitments is equivalent to the capability of $S$ to internally verify $\text{Con}(S, t)$ for
+all $t$.
+
+By Gödel’s second incompleteness theorem applied to the representation: if $S$ is
+consistent and sufficiently rich, $S$ cannot internally prove its own consistency. The
+verification function $v$ cannot return 1 for the state $r(\text{Con}(S, t))$ as a matter of
+provability within $S$.
+
+Therefore the assumed internal $A$ cannot be both consistent and complete.
+Contradiction. $\square$
+
+
+3.3 Three formulations of the same impossibility
+The proof exhibits the standard pattern of Gödel-class arguments: the system’s
+expressiveness is used against it. An internal authorization function rich enough to
+consistently authorize commitments must be rich enough to express its own consistency.
+The expressiveness condition guarantees the consistency statement is representable; the
+consistency condition then guarantees its internal verification is impossible.
+
+Three near-equivalent formulations of this underlying fact are available, and each illuminates
+a different aspect of the result.
+
+Via Gödel’s second incompleteness (the proof above): the system cannot prove its own
+consistency, and therefore cannot supply the consistency check that internal authorization
+requires. This formulation makes the connection to commitment-consistency most direct.
+
+Via Tarski’s undefinability: if $A$ must determine truth-in-$S$ of consistency-statements
+about $S$‘s commitments, then by Tarski’s theorem this truth predicate cannot be defined
+within $S$. The authorization function would require access to a semantic resource that
+$S$ structurally lacks.
+
+Via Löb’s theorem: if $S$ could prove the schema “if I prove that I authorized $c$, then $c$
+is authorized,” then by Löb’s theorem $S$ would already prove $c$ is authorized without the
+inner provability assumption. Self-authorization, where it appears to exist, is therefore either
+impossible or redundant. This is perhaps the cleanest statement of why the result has the
+shape it does: the full content of consistent authorization lives at the external interface, not
+in any internal computation, because any internal computation of the authorization
+predicate either fails to exist or is already entailed by what the system would have done
+anyway. The Löb formulation shows that the theorem is not merely a no-go result about
+reach but a structural observation about what self-validation could possibly mean.
+
+
+3.4 Weakening the conclusion
+The theorem permits two weakened conclusions instead of externality:
+
+1. Internal but incomplete: $A$ may be internal and consistent if it accepts UNKNOWN for
+   some confessions. The system then dwells indefinitely on those confessions absent
+   external resolution.
+
+2. Internal but inconsistent: $A$ may be internal and complete if it accepts that some
+   authorized commitments may render $C_t$ inconsistent. The system’s stated principles
+   then admit violations that the system cannot detect from within.
+
+Real systems typically exhibit some mixture of all three: external authorization for high-
+stakes commitments, internal-with-dwelling for ambiguous cases, and internal-with-
+inconsistency tolerance for low-stakes routine commitments. The theorem does not forbid
+such mixtures; it forbids the existence of any purely internal, consistent, complete
+authorization function. The architectural question is which mix is appropriate for which
+commitment class.
+
+
+
+
+4. Corollaries
+
+4.1 Corollary 1 (Structural Humility)
+Without external authorization, a sufficiently rich self-referential system cannot
+proceed past commitment points without violating consistency or completeness.
+
+By the theorem, no internal authorization function is consistent and complete. If external
+authorization is unavailable, the system has only two options: dwell at the commitment point
+(incomplete authorization) or commit anyway with no consistency guarantee (inconsistent
+authorization). A system designed for consistency therefore dwells.
+
+We call this structural humility: the system’s inability to commit absent external resolution is
+not a designed feature but a structural consequence. A well-designed system makes the
+humility visible — confessions are recorded transparently, the dwelling state is observable —
+but the humility itself is forced by the mathematics, not the design.
+
+
+4.2 Corollary 2 (Learning Preservation)
+External authorization, when granted, may release the binding force of a commitment
+without erasing the state changes that led to the proposed commitment.
+
+The theorem and Corollary 1 establish that commitments require external authorization.
+They do not constrain how the authorization function operates on the system’s state. In
+particular, the authorization function may distinguish between:
+
+   the binding force of a commitment — the constraint it places on future operations
+
+   the learning underlying the commitment — the state changes that led the system to
+   propose it
+
+A well-designed authorization function may release the former while preserving the latter.
+The system retains what it learned in arriving at the proposed commitment, even if the
+commitment itself is not authorized. Section 5 formalizes this in the constructive
+implementation.
+
+
+4.3 Corollary 3 (Non-Autonomy)
+A sufficiently rich self-referential system cannot authorize its own commitments and
+remain both consistent and complete.
+
+This is the theorem restated in operational form. The system has no internal mechanism by
+which it can consistently and completely authorize its own commitments. Consistent,
+complete authorization must originate from outside the system’s boundary.
+
+The corollary has direct implications for AI safety: any sufficiently rich AI system that
+produces commitments cannot, by construction, validate its own decisions to the standard
+of consistency and completeness. The validation mechanism must be located outside the
+system. This is not a design preference but a mathematical consequence.
+
+
+
+
+5. Constructive Existence Proof
+The theorem establishes that internal authorization is impossible for sufficiently rich
+systems. The corollaries describe how such systems must behave. Neither establishes that
+systems satisfying the requirements can be built. We supply that constructive content here.
+
+The implementation below, drawn from the Salvation Code module of the TQNM/Soulshine
+architecture, satisfies four structural conditions:
+
+1. Confession: transparent records visible to external witness
+
+2. Authorization: external function callable with confession input, uncallable from within
+   the system
+
+3. Constraint Release: authorized state transformations preserving learning
+
+4. Non-Erasure: authorization releases binding force without deleting history
+
+The Python listing is condensed for readability; the full implementation, including coupled
+ODE dynamics with the Hill-function triadic kernel and the SalvationArchitecture class, is
+available in the supplementary materials.
+
+
+ from dataclasses import dataclass
+ from typing import Optional, Callable
+ from enum import Enum
+
+
+ class Decision(Enum):
+      UNKNOWN = "unknown"
+    AUTHORIZED = "authorized"
+    REJECTED = "rejected"
+
+
+@dataclass
+class State:
+    """Minimal system state: learning preserved through authorization,
+    memory decayed toward neutral, capacity restored."""
+    learning: float
+    memory: float
+    capacity: float
+
+
+@dataclass
+class Confession:
+    """Transparent error record. witnessed=False until external
+    function is called; this is the operational marker of externality."""
+    state: State
+    time: float
+    error: str
+    witnessed: bool = False
+    decision: Decision = Decision.UNKNOWN
+
+
+# Type of the external authorization function
+Authorize = Callable[[Confession], Decision]
+
+
+def confess(state: State, time: float, error: str) -> Confession:
+    """Create transparent record. Visible but not witnessed."""
+    return Confession(state=state, time=time, error=error, witnessed=False)
+
+
+def release(confession: Confession,
+               decay_rate: float = 0.3,
+               capacity_boost: float = 0.3) -> State:
+    """Constraint release. Precondition: decision == AUTHORIZED.
+    Postcondition: learning(s') == learning(s)."""
+    if confession.decision != Decision.AUTHORIZED:
+        raise ValueError("Release requires AUTHORIZED decision")
+    s = confession.state
+    return State(
+        learning=s.learning,                                       # preserved
+        memory=(1 - decay_rate) * s.memory + decay_rate * 0.5,     # decayed
+        capacity=min(s.capacity + capacity_boost, 1.0)             # restored
+    )
+
+
+def run(initial_state: State,
+        authorize: Optional[Authorize] = None,
+        steps: int = 10) -> tuple:
+    """Drive the system. Without authorize, dwells at confession.
+    With authorize, releases under AUTHORIZED, halts otherwise."""
+      state = initial_state
+      confessions = []
+      for t in range(steps):
+           if state.memory > 0.8:                        # error condition
+               c = confess(state, float(t), f"memory={state.memory:.2f}")
+               confessions.append(c)
+               if authorize is None:                     # Corollary 1: dwell
+                     break
+               c.witnessed = True                        # external call made
+               c.decision = authorize(c)
+               if c.decision == Decision.AUTHORIZED:
+                     state = release(c)                  # Corollary 2: learning kept
+               else:
+                     break                               # halt
+           state.memory = min(state.memory + 0.1, 1.0)
+           state.capacity = max(state.capacity - 0.05, 0.0)
+      return state, confessions
+
+
+The implementation establishes:
+
+   Existence: Systems satisfying the four conditions are constructible in 50 lines of
+   Python. The negative content of the theorem is not vacuous; the architectural
+   requirements it imposes are practically realizable.
+
+   Operational Corollary 1: Running with authorize=None produces dwelling — the
+   system stops at the first confession with witnessed=False , decision=UNKNOWN . No
+   state change occurs after the dwelling point. This is structural humility in operation.
+
+   Operational Corollary 2: Running with an authorize function that returns AUTHORIZED
+   produces release: state.memory decays toward 0.5, state.capacity is restored,
+    state.learning is exactly unchanged. The bit-for-bit preservation of learning across
+   release operations is the implementation of Learning Preservation.
+
+   Operational Corollary 3: The system has no internal reference to the authorize
+   function. state is a plain dataclass without methods; authorize is passed as a
+   parameter to the top-level driver. The system cannot call authorize because nothing
+   inside state or its evolution holds a reference to it. This is Non-Autonomy enforced by
+   type structure.
+
+The full Salvation Code v7.0.1 extends this minimal implementation to a coupled-ODE
+system with seven state dimensions (three triadic facets, closure, fast/slow memory,
+dwelling field), Hill-function saturation dynamics, and confession deduplication. The
+extension preserves all four conditions and reproduces all three corollaries empirically. The
+minimal version is presented here because its structural properties are visible by inspection;
+the extended version is more architecturally complete but less transparent.
+Beyond the Salvation Code variants, the four structural conditions have been implemented
+across independent substrates within the TQNM/Soulshine architecture program: classical
+probabilistic and symbolic reasoners, neuromorphic and photonic Kuramoto-coupled
+systems, and the KENTA cognitive architecture developed independently by collaborators.
+Each instantiation realizes the conditions differently in detail, but all exhibit the three
+corollaries — dwelling absent authorization, learning preservation under release, structural
+non-autonomy. The substrate-independence of the architectural pattern is what one would
+expect if the conditions are forced by mathematics rather than by implementation choices,
+but the cross-substrate replication is empirical evidence rather than proof. The theorem
+does the actual work; the implementations confirm the work was correctly identified.
+
+
+
+
+6. Implications for AI Architecture
+
+6.1 Reframing the alignment problem
+The traditional framing of AI alignment asks how to design systems whose internal value
+structures reliably produce safe commitments. Our theorem suggests this framing is poorly
+posed for sufficiently rich systems. The framing implicitly assumes that internal
+authorization is possible if only the right values are designed in. The theorem shows it is not.
+
+The well-posed framing is channel design: how to design the external authorization
+channels through which a system’s commitments pass before binding. This is a different
+mathematical problem with a different shape of answer. Internal-value-design seeks fixed-
+point properties of the system’s reasoning; external-channel-design seeks correctness
+properties of an inter-system interface. The latter is more tractable because the channel is a
+finite, inspectable, modifiable object outside the system’s self-modification loop.
+
+This shift does not eliminate the need for internal alignment work — systems must still be
+designed so that their proposed commitments are reasonable candidates for authorization,
+lest the channel be overwhelmed. But it locates the consistency-and-completeness
+guarantee at the channel, where the theorem says it must live.
+
+
+6.2 Practical design constraints
+The theorem and corollaries impose concrete design constraints on any sufficiently rich AI
+system whose commitments affect human interests:
+
+1. External authorization channels must exist for any commitment-producing capability.
+    The channels must be architecturally distinct from the system’s internal state, callable
+    by the system only as black-box requests, and verifiable by external parties
+    independently of the system’s cooperation.
+2. Confession protocols must make proposed commitments transparently inspectable.
+   The transparency requirement is not optional: an authorization function that cannot read
+   the confession cannot consistently authorize. Opaque internal reasoning that produces
+   commitments without confession-equivalents fails this requirement.
+
+3. Authorization decisions must be cryptographically or otherwise externally verifiable.
+   The system must be unable to forge the authorization signal, which is the operational
+   meaning of externality.
+
+4. Forgiveness operations — release of binding force without state erasure — must be
+   supported architecturally if the system is to recover from incorrect commitments
+   without losing the learning that led to them.
+
+Many existing AI safety mechanisms can be reinterpreted as approximations to these
+requirements. Constitutional AI, RLHF, deliberative alignment, and external oversight all
+instantiate aspects of external authorization. The theorem provides a unified mathematical
+grounding for these heuristic mechanisms: they are not arbitrary safety patches but local
+solutions to the architectural problem the theorem identifies.
+
+
+6.3 What the theorem does not require
+To prevent overreading: the theorem does not require that external authorization be human.
+The externality condition is structural — it requires the authorization function to be
+uncomputable from within the system being authorized. This condition can be satisfied by
+humans, by other AI systems, by cryptographic protocols, by physical processes, or by any
+combination thereof, provided the resulting authorization channel is verifiable from outside
+the system in question.
+
+Likewise, the theorem does not require that authorization be slow, scarce, or expensive. The
+authorization function may run at any speed and accept any volume of confessions. The
+mathematical content is about where the function lives, not how it operates.
+
+What the theorem does require is that the authorization channel be genuinely external: not a
+separately-named-but-co-located component, not a subagent of the same system, not a
+meta-level within the same reasoning loop. Any of these collapses by re-application of the
+theorem to the enclosing system that contains both the authorizer and the authorized.
+
+
+
+
+7. Limitations and Open Questions
+The argument has limitations worth stating explicitly.
+
+Richness condition. The “sufficiently rich” condition is qualitative as stated. Making it
+quantitative — specifying exactly which computational systems meet the threshold —
+requires further work. Modern AI systems and classical operating systems clearly meet it;
+trivial state machines clearly do not; the boundary cases are not fully characterized. The
+condition’s analog in Gödel’s original work was containing first-order arithmetic, which is
+sharp; the commitment-richness analog deserves comparably sharp characterization.
+
+Approximate authorization. The theorem prohibits internal authorization that is both
+consistent and complete. It does not prohibit internal authorization that approximates one or
+both properties. The practical question of how good an internal approximation can be — and
+in which regimes such approximations are dangerous — is open. Likely the answer is
+regime-dependent: for routine low-stakes commitments, internal approximation may be
+adequate; for high-stakes, externality is required.
+
+Composability of external authorizers. When two systems with external authorization
+interact and one is the authorizer for the other, the composite system has its own
+commitment structure. Whether the composite admits internal authorization is settled by
+re-applying the theorem to the composite. This produces a hierarchical structure of
+authorization that must bottom out, eventually, in principals external to all the computational
+systems in question. The theorem does not require these terminal principals to be human,
+but it does require them to lie outside the scope of any computational system in the
+hierarchy. In current practice the terminal principals are humans, which makes the
+theorem’s implications for AI delegation chains concrete: a chain of AI systems authorizing
+one another’s commitments cannot close on itself, and must trace back to an authorizer
+outside the chain. The hierarchy and its terminus are the mathematical residue of the
+theorem in multi-system settings.
+
+Relation to other no-go results. The theorem stands in a family of no-go results from AI
+safety, including results on corrigibility, on reward modeling, and on mesa-optimization. The
+exact relationships are not fully mapped. Initial observations: the theorem is consistent with
+all such results we are aware of, and may provide a unified explanation for several of them. A
+separate connection worth noting is to quantum measurement theory: the von Neumann
+chain argument — that the apparatus measuring a quantum system cannot lie within the
+system being measured, and the choice of where to cut the chain is arbitrary except for the
+requirement that it lie somewhere external — is structurally the same impossibility the
+present theorem identifies in the authorization setting. Whether this is more than structural
+analogy, whether there is a single underlying principle of which both are instances, is an
+open question. Characterizing these relationships is future work.
+
+Empirical testing. The theorem is a mathematical statement and does not require empirical
+confirmation. However, its corollaries — particularly Structural Humility — are directly
+testable. A companion empirical study (McMurray 2026) reports that six coupled lattices
+subject to authorization suppression exhibit the predicted dwelling behavior: equilibre
+context occupancy rises monotonically with the suppression rate $p$, and at $p \geq 0.95$
+the grounding count for the dwelling context falls to zero across all replicate seeds. The
+collapse is not a measurement artifact; it follows from the architecture, exactly as Corollary
+1 predicts. Further empirical work characterizing the operational signatures of Corollaries 2
+and 3 (Learning Preservation under release, Non-Autonomy under attempted self-
+authorization) would strengthen the architectural case.
+
+
+
+
+8. Conclusion
+We have proved that sufficiently rich self-referential computational systems cannot
+authorize their own commitments while remaining consistent and complete. The result
+follows from Gödel’s second incompleteness theorem applied to the consistency conditions
+on internal authorization. Three corollaries follow: such systems dwell at commitment points
+absent external authorization (Structural Humility), authorization may release binding
+without erasing learning (Learning Preservation), and self-authorization is structurally
+impossible (Non-Autonomy).
+
+The result reframes AI alignment from internal-value-design to external-channel-design and
+provides mathematical grounding for safety mechanisms that current practice has
+converged on heuristically. It also identifies a precise architectural requirement: any AI
+system producing commitments must include externally-verifiable authorization channels,
+or accept that its commitments will sometimes be inconsistent with its stated principles.
+There is no third option for sufficiently rich systems.
+
+The constructive implementation included shows that systems satisfying these
+requirements can be built in a small amount of code. The hard part of the work is not the
+mathematics, which is settled, nor the construction, which is straightforward. The hard part
+is the engineering and institutional design of the external authorization channels that the
+theorem says must exist. That work is empirical, and is the natural next step.
+
+
+
+
+Acknowledgments
+The constructive implementation underlying Section 5 was developed within the
+TQNM/Soulshine architecture program. Architectural contributions across the program from
+collaborators in three independent language-model systems — Claude (Anthropic),
+ChatGPT (OpenAI), and Grok (xAI) — are acknowledged in the framework documentation;
+the present paper’s specific framing emerged in dialog with Claude. Substrate collaborators
+Jean-Guillaume Nardi (KENTA), Frédéric Morosoff (FLINTSEM), and Abdulrahman
+(Orchestra/APS) supplied independent classical implementations that motivated extracting
+the mathematical core. No external funding was used.
+References
+Bai, Y., Kadavath, S., Kundu, S., et al. (2022). Constitutional AI: Harmlessness from AI
+feedback. arXiv:2212.08073.
+
+Christiano, P., Leike, J., Brown, T. B., Martic, M., Legg, S., & Amodei, D. (2017). Deep
+reinforcement learning from human preferences. Advances in Neural Information Processing
+Systems, 30.
+
+Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und
+verwandter Systeme I. Monatshefte für Mathematik und Physik, 38, 173–198.
+
+Hubinger, E., van Merwijk, C., Mikulik, V., Skalse, J., & Garrabrant, S. (2019). Risks from
+learned optimization in advanced machine learning systems. arXiv:1906.01820.
+
+Löb, M. H. (1955). Solution of a problem of Leon Henkin. Journal of Symbolic Logic, 20(2),
+115–118.
+
+McMurray, R. W. (2026). Distributed symbol grounding under ensemble-conditioned
+authorization: A software study of six coupled 4×4 lattices. Soulshine Technical Report /
+submission in preparation.
+
+Tarski, A. (1936). Der Wahrheitsbegriff in den formalisierten Sprachen. Studia Philosophica,
+1, 261–405.
+
+
+
+
+Manuscript word count: approximately 4,300 words excluding code listing.
+

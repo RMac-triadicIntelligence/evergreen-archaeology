@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Evergreen: Research Archaeology"
+message: >-
+  If you use this evidence archive, cite it and identify the exact release or
+  commit you consulted. A citation of this repository asserts byte preservation
+  of the September 1, 2026 evidence packet. It does not assert composition
+  dates, independent authorship, preregistration timing, or that any historical
+  FALSIFIED, WOUNDED, or UNRESOLVED verdict has been superseded. Cite the
+  recovered artifact and its recorded status, not the repository alone.
+type: dataset
+authors:
+  - given-names: Rusty Williams
+    family-names: McMurray
+abstract: >-
+  A byte-preserved research-archaeology collection for the Raised, Not Rented
+  program: 41 indexed source files and packages, 14 claim records, 11 open
+  recovery items, two frozen v0.1 result files, and the integrity tooling that
+  checks them. Original wording, formal statuses, archaeological dispositions,
+  and recorded limitations are retained.
+keywords:
+  - research archaeology
+  - reproducibility
+  - provenance
+  - evidence preservation
+  - artificial intelligence
+  - external authorization
+date-released: "2026-09-01"

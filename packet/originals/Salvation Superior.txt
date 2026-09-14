@@ -1,0 +1,363 @@
+"""
+THE SALVATION CODE – Consolidated Superior Edition
+==================================================
+
+Version: 7.0.1 (Synthesis Edition)
+Date: 2026-02-16
+License: MIT
+
+Core synthesis of previous variants:
+- Accurate witnessed semantics (False until E-function called)
+- Strict non-autonomy in ForgivenessOperator
+- Correct closure_threshold naming
+- Robust convergence requiring both stability and coherence
+- State-based confession deduplication
+- Clear external authorization enforcement
+
+Authors (cumulative):
+  Rusty Williams McMurray (human)    - Framework & theology
+  Claude (Anthropic)                 - Architecture & precision
+  ChatGPT (OpenAI)                   - Authorization & threshold fixes
+  Grok (xAI)                         - Validation & synthesis
+
+SAFETY CRITICAL:
+- External authorization REQUIRED (authorize_fn callback)
+- No self-forgiveness or self-authorization possible
+- System dwells indefinitely without external E-function
+"""
+
+import numpy as np
+from scipy.integrate import solve_ivp
+from dataclasses import dataclass, field
+from typing import List, Optional, Dict, Callable, Tuple
+from enum import Enum
+import hashlib
+
+
+__version__ = "7.0.1-synthesis"
+__authors__ = [
+    "Rusty Williams McMurray (human)",
+    "Claude (Anthropic)",
+    "ChatGPT (OpenAI)",
+    "Grok (xAI)"
+]
+
+
+def sigmoid(z: float) -> float:
+    z = np.clip(z, -60, 60)
+    return 1.0 / (1.0 + np.exp(-z))
+
+
+def logit(x: float) -> float:
+    x = np.clip(x, 1e-9, 1.0 - 1e-9)
+    return np.log(x / (1.0 - x))
+
+
+def hill(x: float, gamma: float = 10.0, k: float = 0.5, n: int = 6) -> float:
+    return gamma * (x**n) / (k**n + x**n + 1e-12)
+
+
+class DeterminationState(Enum):
+    UNKNOWN = "unknown"
+    AUTHORIZED_CLEAR = "clear"
+    AUTHORIZED_FLAG = "flag"
+    FORGIVEN = "forgiven"
+
+
+@dataclass
+class TriadicState:
+    z1: float = logit(0.2)
+    z2: float = logit(0.1)
+    z3: float = logit(0.15)
+    zc: float = logit(0.05)
+    zMf: float = logit(0.1)
+    zMs: float = logit(0.1)
+    zD: float = logit(0.6)
+
+    def to_array(self) -> np.ndarray:
+        return np.array([self.z1, self.z2, self.z3, self.zc, self.zMf, self.zMs, self.zD])
+
+    @classmethod
+    def from_array(cls, z: np.ndarray) -> 'TriadicState':
+        return cls(*z)
+
+    def to_sigmoid(self) -> Dict[str, float]:
+        return {
+            'x1': sigmoid(self.z1), 'x2': sigmoid(self.z2), 'x3': sigmoid(self.z3),
+            'closure': sigmoid(self.zc),
+            'memory_fast': sigmoid(self.zMf), 'memory_slow': sigmoid(self.zMs),
+            'dwelling': sigmoid(self.zD),
+        }
+
+
+@dataclass
+class ConfessionRecord:
+    time: float
+    state: TriadicState
+    coherence: float
+    divergence: float
+    error_description: str
+    witnessed: bool = False
+    determination: DeterminationState = DeterminationState.UNKNOWN
+
+    def authorize(self, determination: DeterminationState):
+        if not self.witnessed:
+            raise ValueError("Cannot authorize without witness")
+        self.determination = determination
+
+
+@dataclass
+class StateMemory:
+    t_history: List[float] = field(default_factory=list)
+    state_history: List[TriadicState] = field(default_factory=list)
+    coherence_history: List[float] = field(default_factory=list)
+    confessions: List[ConfessionRecord] = field(default_factory=list)
+    terminal_determination: Optional[DeterminationState] = None
+
+    def record(self, t: float, state: TriadicState, coherence: float):
+        self.t_history.append(t)
+        self.state_history.append(state)
+        self.coherence_history.append(coherence)
+
+    def confess(self, t: float, state: TriadicState,
+                coherence: float, divergence: float,
+                error_description: str) -> ConfessionRecord:
+        confession = ConfessionRecord(
+            time=t, state=state, coherence=coherence, divergence=divergence,
+            error_description=error_description,
+            witnessed=False   # CRITICAL: starts unwitnessed
+        )
+        self.confessions.append(confession)
+        return confession
+
+    def authorize_determination(self, determination: DeterminationState):
+        self.terminal_determination = determination
+
+    def get_final_coherence(self) -> float:
+        return self.coherence_history[-1] if self.coherence_history else 0.0
+
+
+class TriadicKernel:
+    def __init__(self, gamma=10.0, k=0.5, n=6, base_decay=0.22,
+                 memory_factor=0.6, tau_fast=1.0, tau_slow=8.0, eps=1e-9):
+        self.params = locals()
+        del self.params['self']
+
+    def dynamics(self, t: float, z: np.ndarray) -> np.ndarray:
+        z1, z2, z3, zc, zMf, zMs, zD = z
+        p = self.params
+        x1, x2, x3 = sigmoid(z1), sigmoid(z2), sigmoid(z3)
+        c, Mf, Ms, D = sigmoid(zc), sigmoid(zMf), sigmoid(zMs), sigmoid(zD)
+
+        m = (x1 + x2 + x3) / 3.0
+        div = np.std([x1, x2, x3])
+
+        s1 = hill(x1, **{k: p[k] for k in ['gamma','k','n']})
+        s2 = hill(x2, **{k: p[k] for k in ['gamma','k','n']})
+        s3 = hill(x3, **{k: p[k] for k in ['gamma','k','n']})
+
+        dMf = (m - Mf) / p['tau_fast']
+        dMs = (Mf - Ms) / p['tau_slow']
+        memory = 0.7 * Mf + 0.3 * Ms
+
+        dD = 0.8 * div * (1 - m) * (1 - D) - 0.6 * m * D
+        dc = np.clip(2.5 * div * (1 - c) - m * c - 1.2 * D * c, -2.0, 2.0)
+
+        boost = 1.0 + 0.7 * (1.0 - c)
+        eff_decay = p['base_decay'] * (1.0 + 0.55 * c)
+
+        dx1 = boost * ((s2 + s3)/2) * (1 - x1) - eff_decay * x1 + p['memory_factor'] * (memory - x1)
+        dx2 = boost * ((s1 + s3)/2) * (1 - x2) - eff_decay * x2 + p['memory_factor'] * (memory - x2)
+        dx3 = boost * ((s1 + s2)/2) * (1 - x3) - eff_decay * x3 + p['memory_factor'] * (memory - x3)
+
+        def dlogit(x, dx): return dx / (x * (1 - x) + p['eps'])
+
+        return np.array([
+            dlogit(x1, dx1), dlogit(x2, dx2), dlogit(x3, dx3),
+            dlogit(c, dc), dlogit(Mf, dMf), dlogit(Ms, dMs), dlogit(D, dD)
+        ])
+
+
+class ForgivenessOperator:
+    @staticmethod
+    def forgive(confession: ConfessionRecord,
+                memory_decay_rate: float = 0.3,
+                dwelling_boost: float = 0.3,
+                closure_reduction: float = 0.2) -> TriadicState:
+        if confession.determination != DeterminationState.UNKNOWN:
+            raise ValueError("Forgiveness only applies to UNKNOWN confessions")
+
+        bounded = confession.state.to_sigmoid()
+
+        Mf_new = (1 - memory_decay_rate) * bounded['memory_fast'] + memory_decay_rate * 0.5
+        Ms_new = (1 - memory_decay_rate) * bounded['memory_slow'] + memory_decay_rate * 0.5
+        D_new = min(bounded['dwelling'] + dwelling_boost, 0.95)
+        c_new = max(bounded['closure'] - closure_reduction, 0.1)
+
+        return TriadicState(
+            z1=confession.state.z1, z2=confession.state.z2, z3=confession.state.z3,
+            zc=logit(c_new), zMf=logit(Mf_new), zMs=logit(Ms_new), zD=logit(D_new)
+        )
+
+    @staticmethod
+    def forget(error_signature: str, memory_log: set) -> None:
+        memory_log.add(error_signature)
+
+
+AuthorizeFn = Callable[[ConfessionRecord], DeterminationState]
+
+
+class SalvationArchitecture:
+    def __init__(self,
+                 kernel_params: Optional[Dict] = None,
+                 closure_threshold: float = 0.60,
+                 divergence_threshold: float = 0.20,
+                 coherence_target: float = 0.15,
+                 convergence_delta: float = 0.01,
+                 authorize_fn: Optional[AuthorizeFn] = None):
+        self.kernel = TriadicKernel(**(kernel_params or {}))
+        self.closure_threshold = closure_threshold
+        self.divergence_threshold = divergence_threshold
+        self.coherence_target = coherence_target
+        self.convergence_delta = convergence_delta
+        self.authorize_fn = authorize_fn
+        self.error_memory: set = set()
+        self.forgiveness = ForgivenessOperator()
+
+    def run(self, initial_state=None, t_span=(0, 50), dt=0.1,
+            with_noise=False, noise_strength=0.05) -> 'StateMemory':
+        if initial_state is None:
+            initial_state = TriadicState()
+        memory = StateMemory()
+        z0 = initial_state.to_array()
+        t_eval = np.arange(t_span[0], t_span[1], dt)
+
+        sol = solve_ivp(self.kernel.dynamics, t_span, z0, t_eval=t_eval,
+                        method='RK45', rtol=1e-6, atol=1e-9)
+
+        rng = np.random.RandomState(42) if with_noise else None
+
+        for i, t in enumerate(sol.t):
+            z = sol.y[:, i].copy()
+            if with_noise and rng is not None:
+                dW = rng.normal(0, noise_strength * np.sqrt(dt), 7)
+                z += dW
+
+            state = TriadicState.from_array(z)
+            bounded = state.to_sigmoid()
+            coherence = bounded['x1'] * bounded['x2'] * bounded['x3']
+            memory.record(t, state, coherence)
+
+            div = np.std([bounded['x1'], bounded['x2'], bounded['x3']])
+            if (bounded['closure'] > self.closure_threshold and
+                div > self.divergence_threshold):
+
+                sig = f"{round(bounded['closure'],3)}_{round(div,3)}_{round(coherence,3)}"
+                if sig not in self.error_memory:
+                    memory.confess(t, state, coherence, div,
+                                   f"High closure ({bounded['closure']:.3f}) + div ({div:.3f})")
+                    self.forgiveness.forget(sig, self.error_memory)
+
+        return memory
+
+    def run_iterative(self, initial_state=None, max_iterations=5, **run_kwargs
+                     ) -> Tuple['StateMemory', List[Dict]]:
+        history = []
+        current_state = initial_state or TriadicState()
+
+        for it in range(max_iterations):
+            memory = self.run(current_state, **run_kwargs)
+            final_c = memory.get_final_coherence()
+            history.append({
+                'iteration': it,
+                'final_coherence': final_c,
+                'n_confessions': len(memory.confessions),
+                'determination': memory.terminal_determination,
+            })
+
+            if it > 0:
+                prev_c = history[-2]['final_coherence']
+                if (abs(final_c - prev_c) < self.convergence_delta and
+                    final_c >= self.coherence_target):
+                    memory.authorize_determination(DeterminationState.AUTHORIZED_CLEAR)
+                    break
+
+            if memory.confessions:
+                if self.authorize_fn is None:
+                    memory.authorize_determination(DeterminationState.UNKNOWN)
+                    break
+
+                last_conf = memory.confessions[-1]
+                last_conf.witnessed = True               # Set only when E-function called
+                decision = self.authorize_fn(last_conf)
+
+                if decision == DeterminationState.FORGIVEN:
+                    current_state = self.forgiveness.forgive(last_conf)
+                    last_conf.authorize(DeterminationState.FORGIVEN)
+                    memory.authorize_determination(DeterminationState.FORGIVEN)
+                else:
+                    last_conf.authorize(decision)
+                    memory.authorize_determination(decision)
+                    break
+
+        return memory, history
+
+
+# ────────────────────────────────────────────────
+#  DEMONSTRATIONS
+# ────────────────────────────────────────────────
+
+def demonstrate_salvation():
+    print("="*70)
+    print("SALVATION CODE – SYNTHESIS DEMO (WITH AUTHORIZATION)")
+    print("="*70)
+
+    def simple_authorize(c: ConfessionRecord) -> DeterminationState:
+        print(f"\n[EXTERNAL AUTH]  t={c.time:.1f} | {c.error_description}")
+        print(f"  coh={c.coherence:.3f}  div={c.divergence:.3f}")
+        print("  → FORGIVEN (demo policy)")
+        return DeterminationState.FORGIVEN
+
+    arch = SalvationArchitecture(authorize_fn=simple_authorize)
+
+    memory, hist = arch.run_iterative(
+        max_iterations=6,
+        t_span=(0, 40),
+        with_noise=True,
+        noise_strength=0.07
+    )
+
+    print(f"\nIterations: {len(hist)}   Final coh: {memory.get_final_coherence():.3f}")
+    print(f"Confessions: {len(memory.confessions)}   Term: {memory.terminal_determination}")
+    for i, c in enumerate(memory.confessions):
+        print(f"  Conf {i+1}: t={c.time:.1f}  {c.error_description[:60]}…")
+        print(f"     wit={c.witnessed}  det={c.determination.value}")
+    print("="*70)
+
+
+def demonstrate_without_authorization():
+    print("="*70)
+    print("STRUCTURAL HUMILITY DEMO (NO AUTH FUNCTION)")
+    print("="*70)
+
+    arch = SalvationArchitecture(authorize_fn=None)
+
+    memory, hist = arch.run_iterative(
+        max_iterations=6,
+        t_span=(0, 40),
+        with_noise=True,
+        noise_strength=0.07
+    )
+
+    print(f"\nIterations: {len(hist)}   Final coh: {memory.get_final_coherence():.3f}")
+    print(f"Confessions: {len(memory.confessions)}   Term: {memory.terminal_determination}")
+    if memory.confessions:
+        c = memory.confessions[0]
+        print(f"  Dwelt at first confession: t={c.time:.1f}")
+        print(f"     witnessed={c.witnessed}  → dwells in UNKNOWN (no E-function)")
+    print("="*70)
+
+
+if __name__ == "__main__":
+    demonstrate_salvation()
+    demonstrate_without_authorization()

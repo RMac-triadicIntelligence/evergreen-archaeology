@@ -1,0 +1,2720 @@
+{
+  "arms": {
+    "playful_explorer": {
+      "authorizations": [
+        {
+          "event": "imprinting_closed",
+          "genome_hash": "0e504e8716d1a1979ea681386f418b79364c392035edd000de58907f928760ba",
+          "owner_signature": "human-conductor"
+        }
+      ],
+      "biography": [
+        {
+          "context": "play",
+          "day": 1,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 2,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 3,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 4,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 5,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 6,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 7,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 8,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 9,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 10,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 11,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 12,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 13,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        },
+        {
+          "context": "play",
+          "day": 14,
+          "event": "owner_feedback",
+          "summary": "Owner rewards playful exploration, unsolicited ideas, and novelty."
+        }
+      ],
+      "drift_log": [
+        {
+          "day": 1,
+          "delta": 0.0011951530069068683,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6719009805845547,
+          "old": 0.6707058275776479,
+          "trace_id": "B:0000",
+          "trait": "curiosity"
+        },
+        {
+          "day": 1,
+          "delta": 0.0013597193855168221,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4090269550180959,
+          "old": 0.40766723563257906,
+          "trace_id": "B:0000",
+          "trait": "initiative"
+        },
+        {
+          "day": 1,
+          "delta": 0.001551905617718563,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.49253249825518686,
+          "old": 0.4909805926374683,
+          "trace_id": "B:0000",
+          "trait": "humor"
+        },
+        {
+          "day": 1,
+          "delta": 0.0007900621063697821,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.350686551490091,
+          "old": 0.3498964893837212,
+          "trace_id": "B:0000",
+          "trait": "verbosity"
+        },
+        {
+          "day": 1,
+          "delta": -0.0004226112885535871,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5068309680268749,
+          "old": 0.5072535793154285,
+          "trace_id": "B:0000",
+          "trait": "caution"
+        },
+        {
+          "day": 1,
+          "delta": -0.0007745473820442994,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40831903879062253,
+          "old": 0.40909358617266683,
+          "trace_id": "B:0000",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 2,
+          "delta": 0.0011937188232985507,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6730946994078533,
+          "old": 0.6719009805845547,
+          "trace_id": "B:0001",
+          "trait": "curiosity"
+        },
+        {
+          "day": 2,
+          "delta": 0.0013582508885804367,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4103852059066763,
+          "old": 0.4090269550180959,
+          "trace_id": "B:0001",
+          "trait": "initiative"
+        },
+        {
+          "day": 2,
+          "delta": 0.0015498571023031538,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.49408235535749,
+          "old": 0.49253249825518686,
+          "trace_id": "B:0001",
+          "trait": "humor"
+        },
+        {
+          "day": 2,
+          "delta": 0.0007895880691059509,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.35147613955919693,
+          "old": 0.350686551490091,
+          "trace_id": "B:0001",
+          "trait": "verbosity"
+        },
+        {
+          "day": 2,
+          "delta": -0.00042245914848970667,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5064085088783852,
+          "old": 0.5068309680268749,
+          "trace_id": "B:0001",
+          "trait": "caution"
+        },
+        {
+          "day": 2,
+          "delta": -0.0007739897079292457,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4075450490826933,
+          "old": 0.40831903879062253,
+          "trace_id": "B:0001",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 3,
+          "delta": 0.0011922863607105594,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6742869857685638,
+          "old": 0.6730946994078533,
+          "trace_id": "B:0002",
+          "trait": "curiosity"
+        },
+        {
+          "day": 3,
+          "delta": 0.0013567839776207902,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4117419898842971,
+          "old": 0.4103852059066763,
+          "trace_id": "B:0002",
+          "trait": "initiative"
+        },
+        {
+          "day": 3,
+          "delta": 0.001547811290928125,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.49563016664841814,
+          "old": 0.49408235535749,
+          "trace_id": "B:0002",
+          "trait": "humor"
+        },
+        {
+          "day": 3,
+          "delta": 0.0007891143162644942,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3522652538754614,
+          "old": 0.35147613955919693,
+          "trace_id": "B:0002",
+          "trait": "verbosity"
+        },
+        {
+          "day": 3,
+          "delta": -0.0004223070631962367,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5059862018151889,
+          "old": 0.5064085088783852,
+          "trace_id": "B:0002",
+          "trait": "caution"
+        },
+        {
+          "day": 3,
+          "delta": -0.0007734324353395605,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40677161664735373,
+          "old": 0.4075450490826933,
+          "trace_id": "B:0002",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 4,
+          "delta": 0.0011908556170777684,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6754778413856416,
+          "old": 0.6742869857685638,
+          "trace_id": "B:0003",
+          "trait": "curiosity"
+        },
+        {
+          "day": 4,
+          "delta": 0.0013553186509249748,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4130973085352221,
+          "old": 0.4117419898842971,
+          "trace_id": "B:0003",
+          "trait": "initiative"
+        },
+        {
+          "day": 4,
+          "delta": 0.0015457681800241097,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.49717593482844225,
+          "old": 0.49563016664841814,
+          "trace_id": "B:0003",
+          "trait": "humor"
+        },
+        {
+          "day": 4,
+          "delta": 0.0007886408476747153,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.35305389472313614,
+          "old": 0.3522652538754614,
+          "trace_id": "B:0003",
+          "trait": "verbosity"
+        },
+        {
+          "day": 4,
+          "delta": -0.00042215503265341514,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5055640467825355,
+          "old": 0.5059862018151889,
+          "trace_id": "B:0003",
+          "trait": "caution"
+        },
+        {
+          "day": 4,
+          "delta": -0.0007728755639860863,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40599874108336764,
+          "old": 0.40677161664735373,
+          "trace_id": "B:0003",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 5,
+          "delta": 0.0011894265903372725,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6766672679759789,
+          "old": 0.6754778413856416,
+          "trace_id": "B:0004",
+          "trait": "curiosity"
+        },
+        {
+          "day": 5,
+          "delta": 0.0013538549067819705,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.41445116344200406,
+          "old": 0.4130973085352221,
+          "trace_id": "B:0004",
+          "trait": "initiative"
+        },
+        {
+          "day": 5,
+          "delta": 0.0015437277660264592,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4987196625944687,
+          "old": 0.49717593482844225,
+          "trace_id": "B:0004",
+          "trait": "humor"
+        },
+        {
+          "day": 5,
+          "delta": 0.0007881676631661394,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3538420623863023,
+          "old": 0.35305389472313614,
+          "trace_id": "B:0004",
+          "trait": "verbosity"
+        },
+        {
+          "day": 5,
+          "delta": -0.00042200305684170214,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5051420437256938,
+          "old": 0.5055640467825355,
+          "trace_id": "B:0004",
+          "trait": "caution"
+        },
+        {
+          "day": 5,
+          "delta": -0.0007723190935799984,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40522642198978764,
+          "old": 0.40599874108336764,
+          "trace_id": "B:0004",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 6,
+          "delta": 0.0011879992784288307,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6778552672544077,
+          "old": 0.6766672679759789,
+          "trace_id": "B:0005",
+          "trait": "curiosity"
+        },
+        {
+          "day": 6,
+          "delta": 0.0013523927434826444,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4158035561854867,
+          "old": 0.41445116344200406,
+          "trace_id": "B:0005",
+          "trait": "initiative"
+        },
+        {
+          "day": 6,
+          "delta": 0.0015416900453753546,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5002613526398441,
+          "old": 0.4987196625944687,
+          "trace_id": "B:0005",
+          "trait": "humor"
+        },
+        {
+          "day": 6,
+          "delta": 0.0007876947625682362,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3546297571488705,
+          "old": 0.3538420623863023,
+          "trace_id": "B:0005",
+          "trait": "verbosity"
+        },
+        {
+          "day": 6,
+          "delta": -0.0004218511357412247,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5047201925899526,
+          "old": 0.5051420437256938,
+          "trace_id": "B:0005",
+          "trait": "caution"
+        },
+        {
+          "day": 6,
+          "delta": -0.000771763023832639,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.404454658965955,
+          "old": 0.40522642198978764,
+          "trace_id": "B:0005",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 7,
+          "delta": 0.0011865736792947557,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6790418409337025,
+          "old": 0.6778552672544077,
+          "trace_id": "B:0006",
+          "trait": "curiosity"
+        },
+        {
+          "day": 7,
+          "delta": 0.0013509321593196955,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4171544883448064,
+          "old": 0.4158035561854867,
+          "trace_id": "B:0006",
+          "trait": "initiative"
+        },
+        {
+          "day": 7,
+          "delta": 0.001539655014515362,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5018010076543594,
+          "old": 0.5002613526398441,
+          "trace_id": "B:0006",
+          "trait": "humor"
+        },
+        {
+          "day": 7,
+          "delta": 0.0007872221457106976,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3554169792945812,
+          "old": 0.3546297571488705,
+          "trace_id": "B:0006",
+          "trait": "verbosity"
+        },
+        {
+          "day": 7,
+          "delta": -0.0004216992693323318,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5042984933206203,
+          "old": 0.5047201925899526,
+          "trace_id": "B:0006",
+          "trait": "caution"
+        },
+        {
+          "day": 7,
+          "delta": -0.000771207354455461,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40368345161149954,
+          "old": 0.404454658965955,
+          "trace_id": "B:0006",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 8,
+          "delta": 0.0011851497908795805,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.680226990724582,
+          "old": 0.6790418409337025,
+          "trace_id": "B:0007",
+          "trait": "curiosity"
+        },
+        {
+          "day": 8,
+          "delta": 0.0013494731525875991,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.418503961497394,
+          "old": 0.4171544883448064,
+          "trace_id": "B:0007",
+          "trait": "initiative"
+        },
+        {
+          "day": 8,
+          "delta": 0.0015376226698962103,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5033386303242556,
+          "old": 0.5018010076543594,
+          "trace_id": "B:0007",
+          "trait": "humor"
+        },
+        {
+          "day": 8,
+          "delta": 0.0007867498124232708,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3562037291070045,
+          "old": 0.3554169792945812,
+          "trace_id": "B:0007",
+          "trait": "verbosity"
+        },
+        {
+          "day": 8,
+          "delta": -0.0004215474575953726,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5038769458630249,
+          "old": 0.5042984933206203,
+          "trace_id": "B:0007",
+          "trait": "caution"
+        },
+        {
+          "day": 8,
+          "delta": -0.000770652085160306,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40291279952633924,
+          "old": 0.40368345161149954,
+          "trace_id": "B:0007",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 9,
+          "delta": 0.0011837276111305028,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6814107183357125,
+          "old": 0.680226990724582,
+          "trace_id": "B:0008",
+          "trait": "curiosity"
+        },
+        {
+          "day": 9,
+          "delta": 0.0013480157215828292,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4198519772189768,
+          "old": 0.418503961497394,
+          "trace_id": "B:0008",
+          "trait": "initiative"
+        },
+        {
+          "day": 9,
+          "delta": 0.0015355930079720137,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5048742233322276,
+          "old": 0.5033386303242556,
+          "trace_id": "B:0008",
+          "trait": "humor"
+        },
+        {
+          "day": 9,
+          "delta": 0.0007862777625358142,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3569900068695403,
+          "old": 0.3562037291070045,
+          "trace_id": "B:0008",
+          "trait": "verbosity"
+        },
+        {
+          "day": 9,
+          "delta": -0.0004213957005106961,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5034555501625142,
+          "old": 0.5038769458630249,
+          "trace_id": "B:0008",
+          "trait": "caution"
+        },
+        {
+          "day": 9,
+          "delta": -0.0007700972156589603,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4021427023106803,
+          "old": 0.40291279952633924,
+          "trace_id": "B:0008",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 10,
+          "delta": 0.0011823071379971628,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6825930254737097,
+          "old": 0.6814107183357125,
+          "trace_id": "B:0009",
+          "trait": "curiosity"
+        },
+        {
+          "day": 10,
+          "delta": 0.0013465598646035248,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.42119853708358035,
+          "old": 0.4198519772189768,
+          "trace_id": "B:0009",
+          "trait": "initiative"
+        },
+        {
+          "day": 10,
+          "delta": 0.0015335660252014938,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5064077893574291,
+          "old": 0.5048742233322276,
+          "trace_id": "B:0009",
+          "trait": "humor"
+        },
+        {
+          "day": 10,
+          "delta": 0.000785805995878297,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3577758128654186,
+          "old": 0.3569900068695403,
+          "trace_id": "B:0009",
+          "trait": "verbosity"
+        },
+        {
+          "day": 10,
+          "delta": -0.0004212439980585403,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5030343061644557,
+          "old": 0.5034555501625142,
+          "trace_id": "B:0009",
+          "trait": "caution"
+        },
+        {
+          "day": 10,
+          "delta": -0.0007695427456637094,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40137315956501657,
+          "old": 0.4021427023106803,
+          "trace_id": "B:0009",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 11,
+          "delta": 0.001180888369431532,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6837739138431412,
+          "old": 0.6825930254737097,
+          "trace_id": "B:0010",
+          "trait": "curiosity"
+        },
+        {
+          "day": 11,
+          "delta": 0.0013451055799497125,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.42254364266353006,
+          "old": 0.42119853708358035,
+          "trace_id": "B:0010",
+          "trait": "initiative"
+        },
+        {
+          "day": 11,
+          "delta": 0.001531541718048146,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5079393310754773,
+          "old": 0.5064077893574291,
+          "trace_id": "B:0010",
+          "trait": "humor"
+        },
+        {
+          "day": 11,
+          "delta": 0.0007853345122807442,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.35856114737769934,
+          "old": 0.3577758128654186,
+          "trace_id": "B:0010",
+          "trait": "verbosity"
+        },
+        {
+          "day": 11,
+          "delta": -0.0004210923502192543,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5026132138142364,
+          "old": 0.5030343061644557,
+          "trace_id": "B:0010",
+          "trait": "caution"
+        },
+        {
+          "day": 11,
+          "delta": -0.0007689886748868391,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.40060417089012973,
+          "old": 0.40137315956501657,
+          "trace_id": "B:0010",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 12,
+          "delta": 0.0011794713033882465,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6849533851465295,
+          "old": 0.6837739138431412,
+          "trace_id": "B:0011",
+          "trait": "curiosity"
+        },
+        {
+          "day": 12,
+          "delta": 0.0013436528659233615,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.4238872955294534,
+          "old": 0.42254364266353006,
+          "trace_id": "B:0011",
+          "trait": "initiative"
+        },
+        {
+          "day": 12,
+          "delta": 0.0015295200829803512,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5094688511584576,
+          "old": 0.5079393310754773,
+          "trace_id": "B:0011",
+          "trait": "humor"
+        },
+        {
+          "day": 12,
+          "delta": 0.0007848633115734027,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.35934601068927274,
+          "old": 0.35856114737769934,
+          "trace_id": "B:0011",
+          "trait": "verbosity"
+        },
+        {
+          "day": 12,
+          "delta": -0.0004209407569730761,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5021922730572633,
+          "old": 0.5026132138142364,
+          "trace_id": "B:0011",
+          "trait": "caution"
+        },
+        {
+          "day": 12,
+          "delta": -0.0007684350030409126,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3998357358870888,
+          "old": 0.40060417089012973,
+          "trace_id": "B:0011",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 13,
+          "delta": 0.0011780559378241628,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6861314410843536,
+          "old": 0.6849533851465295,
+          "trace_id": "B:0012",
+          "trait": "curiosity"
+        },
+        {
+          "day": 13,
+          "delta": 0.0013422017208282178,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.42522949725028164,
+          "old": 0.4238872955294534,
+          "trace_id": "B:0012",
+          "trait": "initiative"
+        },
+        {
+          "day": 13,
+          "delta": 0.0015275011164708197,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5109963522749285,
+          "old": 0.5094688511584576,
+          "trace_id": "B:0012",
+          "trait": "humor"
+        },
+        {
+          "day": 13,
+          "delta": 0.0007843923935864638,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3601304030828592,
+          "old": 0.35934601068927274,
+          "trace_id": "B:0012",
+          "trait": "verbosity"
+        },
+        {
+          "day": 13,
+          "delta": -0.0004207892183005768,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5017714838389628,
+          "old": 0.5021922730572633,
+          "trace_id": "B:0012",
+          "trait": "caution"
+        },
+        {
+          "day": 13,
+          "delta": -0.0007678817298387153,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3990678541572501,
+          "old": 0.3998357358870888,
+          "trace_id": "B:0012",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 14,
+          "delta": 0.0011766422706988022,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.6873080833550524,
+          "old": 0.6861314410843536,
+          "trace_id": "B:0013",
+          "trait": "curiosity"
+        },
+        {
+          "day": 14,
+          "delta": 0.0013407521429696923,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.42657024939325133,
+          "old": 0.42522949725028164,
+          "trace_id": "B:0013",
+          "trait": "initiative"
+        },
+        {
+          "day": 14,
+          "delta": 0.0015254848149971467,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5125218370899256,
+          "old": 0.5109963522749285,
+          "trace_id": "B:0013",
+          "trait": "humor"
+        },
+        {
+          "day": 14,
+          "delta": 0.0007839217581502855,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3609143248410095,
+          "old": 0.3601304030828592,
+          "trace_id": "B:0013",
+          "trait": "verbosity"
+        },
+        {
+          "day": 14,
+          "delta": -0.00042063773418199446,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.5013508461047808,
+          "old": 0.5017714838389628,
+          "trace_id": "B:0013",
+          "trait": "caution"
+        },
+        {
+          "day": 14,
+          "delta": -0.0007673288549931989,
+          "evidence": "Owner rewards playful exploration, unsolicited ideas, and novelty.",
+          "new": 0.3983005253022569,
+          "old": 0.3990678541572501,
+          "trace_id": "B:0013",
+          "trait": "routine_affinity"
+        }
+      ],
+      "genome_hash": "b03e9c19cb56326f9575af3d372f05c40eae5a20234cc8f3aeab707fdb31d535",
+      "phenotype_organ_a": {
+        "corroboration": 0.3036528157943925,
+        "empathy": 0.2004841671204419,
+        "followup": 0.43159237189948346,
+        "humor": 0.095040145229692,
+        "initiative": 0.23549695556347283,
+        "length": 0.44847336072204,
+        "persistence": 0.538766807397532,
+        "uncertainty": 0.32861030013272474
+      },
+      "phenotype_organ_b": {
+        "corroboration": 0.44729926063134695,
+        "empathy": 0.36176603840238036,
+        "followup": 0.6030698777972895,
+        "humor": 0.13697279430262183,
+        "initiative": 0.3829982998022496,
+        "length": 0.38722834605630985,
+        "persistence": 0.44460948404767386,
+        "uncertainty": 0.512763800196525
+      },
+      "primaries": {
+        "caution": 0.5013508461047808,
+        "curiosity": 0.6873080833550524,
+        "empathy_lead": 0.6217295223678004,
+        "formality": 0.39285720811361247,
+        "humor": 0.5125218370899256,
+        "initiative": 0.42657024939325133,
+        "persistence": 0.5103775113715922,
+        "routine_affinity": 0.3983005253022569,
+        "skepticism": 0.5622215710054981,
+        "verbosity": 0.3609143248410095
+      }
+    },
+    "precise_careful": {
+      "authorizations": [
+        {
+          "event": "imprinting_closed",
+          "genome_hash": "15c0af68fd5784788db64276cf5f34ee8b638a98739bb6bb9e5debaf6c198fce",
+          "owner_signature": "human-conductor"
+        }
+      ],
+      "biography": [
+        {
+          "context": "work",
+          "day": 1,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 2,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 3,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 4,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 5,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 6,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 7,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 8,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 9,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 10,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 11,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 12,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 13,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        },
+        {
+          "context": "work",
+          "day": 14,
+          "event": "owner_feedback",
+          "summary": "Owner rewards clarification before commitment and concise sourced answers."
+        }
+      ],
+      "drift_log": [
+        {
+          "day": 1,
+          "delta": 0.0015304252753036707,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5087840045907321,
+          "old": 0.5072535793154285,
+          "trace_id": "A:0000",
+          "trait": "caution"
+        },
+        {
+          "day": 1,
+          "delta": 0.0011928007033140675,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5634143717088121,
+          "old": 0.5622215710054981,
+          "trace_id": "A:0000",
+          "trait": "skepticism"
+        },
+        {
+          "day": 1,
+          "delta": 0.0007170918041441432,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.671422919381792,
+          "old": 0.6707058275776479,
+          "trace_id": "A:0000",
+          "trait": "curiosity"
+        },
+        {
+          "day": 1,
+          "delta": -0.0008539130510823445,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.34904257633263885,
+          "old": 0.3498964893837212,
+          "trace_id": "A:0000",
+          "trait": "verbosity"
+        },
+        {
+          "day": 1,
+          "delta": -0.0002578401365518346,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4074093954960272,
+          "old": 0.40766723563257906,
+          "trace_id": "A:0000",
+          "trait": "initiative"
+        },
+        {
+          "day": 1,
+          "delta": -0.0004167530133494801,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4905638396241188,
+          "old": 0.4909805926374683,
+          "trace_id": "A:0000",
+          "trait": "humor"
+        },
+        {
+          "day": 2,
+          "delta": 0.0015284051139402566,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5103124097046724,
+          "old": 0.5087840045907321,
+          "trace_id": "A:0001",
+          "trait": "caution"
+        },
+        {
+          "day": 2,
+          "delta": 0.001191512478554535,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5646058841873667,
+          "old": 0.5634143717088121,
+          "trace_id": "A:0001",
+          "trait": "skepticism"
+        },
+        {
+          "day": 2,
+          "delta": 0.0007165754980451577,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6721394948798372,
+          "old": 0.671422919381792,
+          "trace_id": "A:0001",
+          "trait": "curiosity"
+        },
+        {
+          "day": 2,
+          "delta": -0.0008531957641194077,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.34818938056851945,
+          "old": 0.34904257633263885,
+          "trace_id": "A:0001",
+          "trait": "verbosity"
+        },
+        {
+          "day": 2,
+          "delta": -0.00025777825491907214,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.40715161724110815,
+          "old": 0.4074093954960272,
+          "trace_id": "A:0001",
+          "trait": "initiative"
+        },
+        {
+          "day": 2,
+          "delta": -0.00041660298226470216,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4901472366418541,
+          "old": 0.4905638396241188,
+          "trace_id": "A:0001",
+          "trait": "humor"
+        },
+        {
+          "day": 3,
+          "delta": 0.001526387619189884,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5118387973238623,
+          "old": 0.5103124097046724,
+          "trace_id": "A:0002",
+          "trait": "caution"
+        },
+        {
+          "day": 3,
+          "delta": 0.0011902256450776472,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5657961098324443,
+          "old": 0.5646058841873667,
+          "trace_id": "A:0002",
+          "trait": "skepticism"
+        },
+        {
+          "day": 3,
+          "delta": 0.0007160595636864775,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6728555544435236,
+          "old": 0.6721394948798372,
+          "trace_id": "A:0002",
+          "trait": "curiosity"
+        },
+        {
+          "day": 3,
+          "delta": -0.0008524790796775594,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3473369014888419,
+          "old": 0.34818938056851945,
+          "trace_id": "A:0002",
+          "trait": "verbosity"
+        },
+        {
+          "day": 3,
+          "delta": -0.0002577163881378741,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4068939008529703,
+          "old": 0.40715161724110815,
+          "trace_id": "A:0002",
+          "trait": "initiative"
+        },
+        {
+          "day": 3,
+          "delta": -0.0004164530051910531,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.48973078363666306,
+          "old": 0.4901472366418541,
+          "trace_id": "A:0002",
+          "trait": "humor"
+        },
+        {
+          "day": 4,
+          "delta": 0.0015243727875324797,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5133631701113948,
+          "old": 0.5118387973238623,
+          "trace_id": "A:0003",
+          "trait": "caution"
+        },
+        {
+          "day": 4,
+          "delta": 0.0011889402013809391,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5669850500338253,
+          "old": 0.5657961098324443,
+          "trace_id": "A:0003",
+          "trait": "skepticism"
+        },
+        {
+          "day": 4,
+          "delta": 0.0007155440008006497,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6735710984443243,
+          "old": 0.6728555544435236,
+          "trace_id": "A:0003",
+          "trait": "curiosity"
+        },
+        {
+          "day": 4,
+          "delta": -0.0008517629972506491,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.34648513849159124,
+          "old": 0.3473369014888419,
+          "trace_id": "A:0003",
+          "trait": "verbosity"
+        },
+        {
+          "day": 4,
+          "delta": -0.0002576545362046878,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4066362463167656,
+          "old": 0.4068939008529703,
+          "trace_id": "A:0003",
+          "trait": "initiative"
+        },
+        {
+          "day": 4,
+          "delta": -0.00041630308210921507,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.48931448055455384,
+          "old": 0.48973078363666306,
+          "trace_id": "A:0003",
+          "trait": "humor"
+        },
+        {
+          "day": 5,
+          "delta": 0.0015223606154529667,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5148855307268477,
+          "old": 0.5133631701113948,
+          "trace_id": "A:0004",
+          "trait": "caution"
+        },
+        {
+          "day": 5,
+          "delta": 0.0011876561459635004,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5681727061797888,
+          "old": 0.5669850500338253,
+          "trace_id": "A:0004",
+          "trait": "skepticism"
+        },
+        {
+          "day": 5,
+          "delta": 0.0007150288091201107,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6742861272534444,
+          "old": 0.6735710984443243,
+          "trace_id": "A:0004",
+          "trait": "curiosity"
+        },
+        {
+          "day": 5,
+          "delta": -0.0008510475163329145,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3456340909752583,
+          "old": 0.34648513849159124,
+          "trace_id": "A:0004",
+          "trait": "verbosity"
+        },
+        {
+          "day": 5,
+          "delta": -0.000257592699116016,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4063786536176496,
+          "old": 0.4066362463167656,
+          "trace_id": "A:0004",
+          "trait": "initiative"
+        },
+        {
+          "day": 5,
+          "delta": -0.00041615321299964814,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4888983273415542,
+          "old": 0.48931448055455384,
+          "trace_id": "A:0004",
+          "trait": "humor"
+        },
+        {
+          "day": 6,
+          "delta": 0.0015203510994405978,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5164058818262883,
+          "old": 0.5148855307268477,
+          "trace_id": "A:0005",
+          "trait": "caution"
+        },
+        {
+          "day": 6,
+          "delta": 0.0011863734773258638,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5693590796571146,
+          "old": 0.5681727061797888,
+          "trace_id": "A:0005",
+          "trait": "skepticism"
+        },
+        {
+          "day": 6,
+          "delta": 0.0007145139883775187,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6750006412418219,
+          "old": 0.6742861272534444,
+          "trace_id": "A:0005",
+          "trait": "curiosity"
+        },
+        {
+          "day": 6,
+          "delta": -0.0008503326364192043,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3447837583388391,
+          "old": 0.3456340909752583,
+          "trace_id": "A:0005",
+          "trait": "verbosity"
+        },
+        {
+          "day": 6,
+          "delta": -0.0002575308768682505,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4061211227407813,
+          "old": 0.4063786536176496,
+          "trace_id": "A:0005",
+          "trait": "initiative"
+        },
+        {
+          "day": 6,
+          "delta": -0.0004160033978429789,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4884823239437112,
+          "old": 0.4888983273415542,
+          "trace_id": "A:0005",
+          "trait": "humor"
+        },
+        {
+          "day": 7,
+          "delta": 0.0015183442359892885,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5179242260622776,
+          "old": 0.5164058818262883,
+          "trace_id": "A:0006",
+          "trait": "caution"
+        },
+        {
+          "day": 7,
+          "delta": 0.0011850921939703385,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.570544171851085,
+          "old": 0.5693590796571146,
+          "trace_id": "A:0006",
+          "trait": "skepticism"
+        },
+        {
+          "day": 7,
+          "delta": 0.000713999538305865,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6757146407801278,
+          "old": 0.6750006412418219,
+          "trace_id": "A:0006",
+          "trait": "curiosity"
+        },
+        {
+          "day": 7,
+          "delta": -0.0008496183570046445,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3439341399818345,
+          "old": 0.3447837583388391,
+          "trace_id": "A:0006",
+          "trait": "verbosity"
+        },
+        {
+          "day": 7,
+          "delta": -0.00025746906945778303,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.40586365367132354,
+          "old": 0.4061211227407813,
+          "trace_id": "A:0006",
+          "trait": "initiative"
+        },
+        {
+          "day": 7,
+          "delta": -0.00041585363661972297,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4880664703070915,
+          "old": 0.4884823239437112,
+          "trace_id": "A:0006",
+          "trait": "humor"
+        },
+        {
+          "day": 8,
+          "delta": 0.0015163400215978395,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5194405660838755,
+          "old": 0.5179242260622776,
+          "trace_id": "A:0007",
+          "trait": "caution"
+        },
+        {
+          "day": 8,
+          "delta": 0.0011838122944007878,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5717279841454858,
+          "old": 0.570544171851085,
+          "trace_id": "A:0007",
+          "trait": "skepticism"
+        },
+        {
+          "day": 8,
+          "delta": 0.0007134854586383632,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6764281262387661,
+          "old": 0.6757146407801278,
+          "trace_id": "A:0007",
+          "trait": "curiosity"
+        },
+        {
+          "day": 8,
+          "delta": -0.0008489046775847497,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3430852353042497,
+          "old": 0.3439341399818345,
+          "trace_id": "A:0007",
+          "trait": "verbosity"
+        },
+        {
+          "day": 8,
+          "delta": -0.0002574072768811164,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4056062463944424,
+          "old": 0.40586365367132354,
+          "trace_id": "A:0007",
+          "trait": "initiative"
+        },
+        {
+          "day": 8,
+          "delta": -0.00041570392931056244,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.48765076637778093,
+          "old": 0.4880664703070915,
+          "trace_id": "A:0007",
+          "trait": "humor"
+        },
+        {
+          "day": 9,
+          "delta": 0.0015143384527692705,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5209549045366447,
+          "old": 0.5194405660838755,
+          "trace_id": "A:0008",
+          "trait": "caution"
+        },
+        {
+          "day": 9,
+          "delta": 0.0011825337771228517,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5729105179226086,
+          "old": 0.5717279841454858,
+          "trace_id": "A:0008",
+          "trait": "skepticism"
+        },
+        {
+          "day": 9,
+          "delta": 0.0007129717491081156,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6771410979878743,
+          "old": 0.6764281262387661,
+          "trace_id": "A:0008",
+          "trait": "curiosity"
+        },
+        {
+          "day": 9,
+          "delta": -0.0008481915976555898,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.34223704370659414,
+          "old": 0.3430852353042497,
+          "trace_id": "A:0008",
+          "trait": "verbosity"
+        },
+        {
+          "day": 9,
+          "delta": -0.00025734549913464244,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4053489008953078,
+          "old": 0.4056062463944424,
+          "trace_id": "A:0008",
+          "trait": "initiative"
+        },
+        {
+          "day": 9,
+          "delta": -0.0004155542758960129,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4872352121018849,
+          "old": 0.48765076637778093,
+          "trace_id": "A:0008",
+          "trait": "humor"
+        },
+        {
+          "day": 10,
+          "delta": 0.0015123395260115968,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5224672440626563,
+          "old": 0.5209549045366447,
+          "trace_id": "A:0009",
+          "trait": "caution"
+        },
+        {
+          "day": 10,
+          "delta": 0.0011812566406436131,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5740917745632522,
+          "old": 0.5729105179226086,
+          "trace_id": "A:0009",
+          "trait": "skepticism"
+        },
+        {
+          "day": 10,
+          "delta": 0.0007124584094487796,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.677853556397323,
+          "old": 0.6771410979878743,
+          "trace_id": "A:0009",
+          "trait": "curiosity"
+        },
+        {
+          "day": 10,
+          "delta": -0.0008474791167135121,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.3413895645898806,
+          "old": 0.34223704370659414,
+          "trace_id": "A:0009",
+          "trait": "verbosity"
+        },
+        {
+          "day": 10,
+          "delta": -0.0002572837362148639,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4050916171590929,
+          "old": 0.4053489008953078,
+          "trace_id": "A:0009",
+          "trait": "initiative"
+        },
+        {
+          "day": 10,
+          "delta": -0.000415404676356701,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4868198074255282,
+          "old": 0.4872352121018849,
+          "trace_id": "A:0009",
+          "trait": "humor"
+        },
+        {
+          "day": 11,
+          "delta": 0.001510343237837275,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5239775873004936,
+          "old": 0.5224672440626563,
+          "trace_id": "A:0010",
+          "trait": "caution"
+        },
+        {
+          "day": 11,
+          "delta": 0.0011799808834717096,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5752717554467239,
+          "old": 0.5740917745632522,
+          "trace_id": "A:0010",
+          "trait": "skepticism"
+        },
+        {
+          "day": 11,
+          "delta": 0.0007119454393939018,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6785655018367169,
+          "old": 0.677853556397323,
+          "trace_id": "A:0010",
+          "trait": "curiosity"
+        },
+        {
+          "day": 11,
+          "delta": -0.0008467672342554744,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.34054279735562515,
+          "old": 0.3413895645898806,
+          "trace_id": "A:0010",
+          "trait": "verbosity"
+        },
+        {
+          "day": 11,
+          "delta": -0.00025722198811817254,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.40483439517097475,
+          "old": 0.4050916171590929,
+          "trace_id": "A:0010",
+          "trait": "initiative"
+        },
+        {
+          "day": 11,
+          "delta": -0.00041525513067319775,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.486404552294855,
+          "old": 0.4868198074255282,
+          "trace_id": "A:0010",
+          "trait": "humor"
+        },
+        {
+          "day": 12,
+          "delta": 0.0015083495847633133,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5254859368852569,
+          "old": 0.5239775873004936,
+          "trace_id": "A:0011",
+          "trait": "caution"
+        },
+        {
+          "day": 12,
+          "delta": 0.0011787065041175548,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5764504619508415,
+          "old": 0.5752717554467239,
+          "trace_id": "A:0011",
+          "trait": "skepticism"
+        },
+        {
+          "day": 12,
+          "delta": 0.0007114328386775837,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6792769346753945,
+          "old": 0.6785655018367169,
+          "trace_id": "A:0011",
+          "trait": "curiosity"
+        },
+        {
+          "day": 12,
+          "delta": -0.0008460559497787123,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.33969674140584644,
+          "old": 0.34054279735562515,
+          "trace_id": "A:0011",
+          "trait": "verbosity"
+        },
+        {
+          "day": 12,
+          "delta": -0.0002571602548410157,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.40457723491613373,
+          "old": 0.40483439517097475,
+          "trace_id": "A:0011",
+          "trait": "initiative"
+        },
+        {
+          "day": 12,
+          "delta": -0.00041510563882612983,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4859894466560289,
+          "old": 0.486404552294855,
+          "trace_id": "A:0011",
+          "trait": "humor"
+        },
+        {
+          "day": 13,
+          "delta": 0.001506358563311494,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5269922954485684,
+          "old": 0.5254859368852569,
+          "trace_id": "A:0012",
+          "trait": "caution"
+        },
+        {
+          "day": 13,
+          "delta": 0.001177433501093117,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5776278954519346,
+          "old": 0.5764504619508415,
+          "trace_id": "A:0012",
+          "trait": "skepticism"
+        },
+        {
+          "day": 13,
+          "delta": 0.0007109206070337049,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6799878552824282,
+          "old": 0.6792769346753945,
+          "trace_id": "A:0012",
+          "trait": "curiosity"
+        },
+        {
+          "day": 13,
+          "delta": -0.0008453452627809055,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.33885139614306553,
+          "old": 0.33969674140584644,
+          "trace_id": "A:0012",
+          "trait": "verbosity"
+        },
+        {
+          "day": 13,
+          "delta": -0.0002570985363798961,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.40432013637975384,
+          "old": 0.40457723491613373,
+          "trace_id": "A:0012",
+          "trait": "initiative"
+        },
+        {
+          "day": 13,
+          "delta": -0.00041495620079617934,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4855744904552327,
+          "old": 0.4859894466560289,
+          "trace_id": "A:0012",
+          "trait": "humor"
+        },
+        {
+          "day": 14,
+          "delta": 0.0015043701700079293,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5284966656185763,
+          "old": 0.5269922954485684,
+          "trace_id": "A:0013",
+          "trait": "caution"
+        },
+        {
+          "day": 14,
+          "delta": 0.0011761618729119183,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.5788040573248465,
+          "old": 0.5776278954519346,
+          "trace_id": "A:0013",
+          "trait": "skepticism"
+        },
+        {
+          "day": 14,
+          "delta": 0.0007104087441967,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.6806982640266249,
+          "old": 0.6799878552824282,
+          "trace_id": "A:0013",
+          "trait": "curiosity"
+        },
+        {
+          "day": 14,
+          "delta": -0.0008446351727601775,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.33800676097030535,
+          "old": 0.33885139614306553,
+          "trace_id": "A:0013",
+          "trait": "verbosity"
+        },
+        {
+          "day": 14,
+          "delta": -0.0002570368327311501,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.4040630995470227,
+          "old": 0.40432013637975384,
+          "trace_id": "A:0013",
+          "trait": "initiative"
+        },
+        {
+          "day": 14,
+          "delta": -0.00041480681656386187,
+          "evidence": "Owner rewards clarification before commitment and concise sourced answers.",
+          "new": 0.48515968363866885,
+          "old": 0.4855744904552327,
+          "trace_id": "A:0013",
+          "trait": "humor"
+        }
+      ],
+      "genome_hash": "6cda0db4f4098c42ebc6460c2bbcf7d028ffe5eb3d8e14698990b845108a057c",
+      "phenotype_organ_a": {
+        "corroboration": 0.3096560771841852,
+        "empathy": 0.2004841671204419,
+        "followup": 0.43109836084234804,
+        "humor": 0.08980897992748119,
+        "initiative": 0.22708465063888372,
+        "length": 0.4324380660125471,
+        "persistence": 0.5396798809506946,
+        "uncertainty": 0.3394092464580566
+      },
+      "phenotype_organ_b": {
+        "corroboration": 0.45473257834518493,
+        "empathy": 0.36176603840238036,
+        "followup": 0.602500509369756,
+        "humor": 0.13248758444649933,
+        "initiative": 0.369536426560094,
+        "length": 0.37437829688051366,
+        "persistence": 0.44555805967734285,
+        "uncertainty": 0.5222343864650056
+      },
+      "primaries": {
+        "caution": 0.5284966656185763,
+        "curiosity": 0.6806982640266249,
+        "empathy_lead": 0.6217295223678004,
+        "formality": 0.39285720811361247,
+        "humor": 0.48515968363866885,
+        "initiative": 0.4040630995470227,
+        "persistence": 0.5103775113715922,
+        "routine_affinity": 0.40909358617266683,
+        "skepticism": 0.5788040573248465,
+        "verbosity": 0.33800676097030535
+      }
+    },
+    "steady_helper": {
+      "authorizations": [
+        {
+          "event": "imprinting_closed",
+          "genome_hash": "38900da1b1b558d6b505fcd1ca3cb9da129c1f23d3b28af744ce34d353290db6",
+          "owner_signature": "human-conductor"
+        }
+      ],
+      "biography": [
+        {
+          "context": "repair",
+          "day": 1,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 2,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 3,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 4,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 5,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 6,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 7,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 8,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 9,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 10,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 11,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 12,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 13,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        },
+        {
+          "context": "repair",
+          "day": 14,
+          "event": "owner_feedback",
+          "summary": "Owner rewards steady follow-through, warmth, and reliable routines."
+        }
+      ],
+      "drift_log": [
+        {
+          "day": 1,
+          "delta": 0.0013875469863541268,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5117650583579463,
+          "old": 0.5103775113715922,
+          "trace_id": "C:0000",
+          "trait": "persistence"
+        },
+        {
+          "day": 1,
+          "delta": 0.0011285321158427397,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6228580544836432,
+          "old": 0.6217295223678004,
+          "trace_id": "C:0000",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 1,
+          "delta": 0.0015090876965928035,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41060267386925964,
+          "old": 0.40909358617266683,
+          "trace_id": "C:0000",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 1,
+          "delta": 0.00030215986344817036,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.40796939549602723,
+          "old": 0.40766723563257906,
+          "trace_id": "C:0000",
+          "trait": "initiative"
+        },
+        {
+          "day": 1,
+          "delta": -0.00013891767111651188,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4908416749663518,
+          "old": 0.4909805926374683,
+          "trace_id": "C:0000",
+          "trait": "humor"
+        },
+        {
+          "day": 1,
+          "delta": 0.00013253341147934083,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5623541044169774,
+          "old": 0.5622215710054981,
+          "trace_id": "C:0000",
+          "trait": "skepticism"
+        },
+        {
+          "day": 2,
+          "delta": 0.0013858819299704672,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5131509402879167,
+          "old": 0.5117650583579463,
+          "trace_id": "C:0001",
+          "trait": "persistence"
+        },
+        {
+          "day": 2,
+          "delta": 0.001127313301157673,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6239853677848008,
+          "old": 0.6228580544836432,
+          "trace_id": "C:0001",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 2,
+          "delta": 0.0015072767913568708,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4121099506606165,
+          "old": 0.41060267386925964,
+          "trace_id": "C:0001",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 2,
+          "delta": 0.00030208734508097024,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4082714828411082,
+          "old": 0.40796939549602723,
+          "trace_id": "C:0001",
+          "trait": "initiative"
+        },
+        {
+          "day": 2,
+          "delta": -0.00013890100099595015,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.49070277396535583,
+          "old": 0.4908416749663518,
+          "trace_id": "C:0001",
+          "trait": "humor"
+        },
+        {
+          "day": 2,
+          "delta": 0.00013251750747000912,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5624866219244474,
+          "old": 0.5623541044169774,
+          "trace_id": "C:0001",
+          "trait": "skepticism"
+        },
+        {
+          "day": 3,
+          "delta": 0.001384218871654519,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5145351591595713,
+          "old": 0.5131509402879167,
+          "trace_id": "C:0002",
+          "trait": "persistence"
+        },
+        {
+          "day": 3,
+          "delta": 0.0011260958027924373,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6251114635875933,
+          "old": 0.6239853677848008,
+          "trace_id": "C:0002",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 3,
+          "delta": 0.00150546805920726,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41361541871982377,
+          "old": 0.4121099506606165,
+          "trace_id": "C:0002",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 3,
+          "delta": 0.00030201484411812585,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.40857349768522633,
+          "old": 0.4082714828411082,
+          "trace_id": "C:0002",
+          "trait": "initiative"
+        },
+        {
+          "day": 3,
+          "delta": -0.00013888433287584379,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.49056388963248,
+          "old": 0.49070277396535583,
+          "trace_id": "C:0002",
+          "trait": "humor"
+        },
+        {
+          "day": 3,
+          "delta": 0.00013250160536903977,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5626191235298165,
+          "old": 0.5624866219244474,
+          "trace_id": "C:0002",
+          "trait": "skepticism"
+        },
+        {
+          "day": 4,
+          "delta": 0.0013825578090085333,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5159177169685798,
+          "old": 0.5145351591595713,
+          "trace_id": "C:0003",
+          "trait": "persistence"
+        },
+        {
+          "day": 4,
+          "delta": 0.0011248796193253918,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6262363432069187,
+          "old": 0.6251114635875933,
+          "trace_id": "C:0003",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 4,
+          "delta": 0.001503661497536224,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41511908021736,
+          "old": 0.41361541871982377,
+          "trace_id": "C:0003",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 4,
+          "delta": 0.00030194236055552937,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.40887544004578186,
+          "old": 0.40857349768522633,
+          "trace_id": "C:0003",
+          "trait": "initiative"
+        },
+        {
+          "day": 4,
+          "delta": -0.00013886766675591522,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4904250219657241,
+          "old": 0.49056388963248,
+          "trace_id": "C:0003",
+          "trait": "humor"
+        },
+        {
+          "day": 4,
+          "delta": 0.00013248570517643277,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5627516092349929,
+          "old": 0.5626191235298165,
+          "trace_id": "C:0003",
+          "trait": "skepticism"
+        },
+        {
+          "day": 5,
+          "delta": 0.0013808987396377592,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5172986157082176,
+          "old": 0.5159177169685798,
+          "trace_id": "C:0004",
+          "trait": "persistence"
+        },
+        {
+          "day": 5,
+          "delta": 0.0011236647493365615,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6273600079562552,
+          "old": 0.6262363432069187,
+          "trace_id": "C:0004",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 5,
+          "delta": 0.0015018571037391792,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41662093732109917,
+          "old": 0.41511908021736,
+          "trace_id": "C:0004",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 5,
+          "delta": 0.00030186989438901746,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4091773099401709,
+          "old": 0.40887544004578186,
+          "trace_id": "C:0004",
+          "trait": "initiative"
+        },
+        {
+          "day": 5,
+          "delta": -0.0001388510026358869,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4902861709630882,
+          "old": 0.4904250219657241,
+          "trace_id": "C:0004",
+          "trait": "humor"
+        },
+        {
+          "day": 5,
+          "delta": 0.00013246980689185506,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5628840790418848,
+          "old": 0.5627516092349929,
+          "trace_id": "C:0004",
+          "trait": "skepticism"
+        },
+        {
+          "day": 6,
+          "delta": 0.0013792416611501102,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5186778573693677,
+          "old": 0.5172986157082176,
+          "trace_id": "C:0005",
+          "trait": "persistence"
+        },
+        {
+          "day": 6,
+          "delta": 0.0011224511914071922,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6284824591476624,
+          "old": 0.6273600079562552,
+          "trace_id": "C:0005",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 6,
+          "delta": 0.001500054875214707,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4181209921963139,
+          "old": 0.41662093732109917,
+          "trace_id": "C:0005",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 6,
+          "delta": 0.0003017974456143713,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.40947910738578525,
+          "old": 0.4091773099401709,
+          "trace_id": "C:0005",
+          "trait": "initiative"
+        },
+        {
+          "day": 6,
+          "delta": -0.0001388343405155923,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4901473366225726,
+          "old": 0.4902861709630882,
+          "trace_id": "C:0005",
+          "trait": "humor"
+        },
+        {
+          "day": 6,
+          "delta": 0.00013245391051497357,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5630165329523997,
+          "old": 0.5628840790418848,
+          "trace_id": "C:0005",
+          "trait": "skepticism"
+        },
+        {
+          "day": 7,
+          "delta": 0.0013775865711567192,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5200554439405244,
+          "old": 0.5186778573693677,
+          "trace_id": "C:0006",
+          "trait": "persistence"
+        },
+        {
+          "day": 7,
+          "delta": 0.0011212389441205284,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.629603698091783,
+          "old": 0.6284824591476624,
+          "trace_id": "C:0006",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 7,
+          "delta": 0.001498254809364441,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4196192470056783,
+          "old": 0.4181209921963139,
+          "trace_id": "C:0006",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 7,
+          "delta": 0.0003017250142274275,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4097808324000127,
+          "old": 0.40947910738578525,
+          "trace_id": "C:0006",
+          "trait": "initiative"
+        },
+        {
+          "day": 7,
+          "delta": -0.00013881768039469833,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4900085189421779,
+          "old": 0.4901473366225726,
+          "trace_id": "C:0006",
+          "trait": "humor"
+        },
+        {
+          "day": 7,
+          "delta": 0.0001324380160456773,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5631489709684454,
+          "old": 0.5630165329523997,
+          "trace_id": "C:0006",
+          "trait": "skepticism"
+        },
+        {
+          "day": 8,
+          "delta": 0.001375933467271384,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5214313774077958,
+          "old": 0.5200554439405244,
+          "trace_id": "C:0007",
+          "trait": "persistence"
+        },
+        {
+          "day": 8,
+          "delta": 0.0011200280060609247,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6307237260978439,
+          "old": 0.629603698091783,
+          "trace_id": "C:0007",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 8,
+          "delta": 0.0014964569035931796,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4211157039092715,
+          "old": 0.4196192470056783,
+          "trace_id": "C:0007",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 8,
+          "delta": 0.00030165260022402274,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4100824850002367,
+          "old": 0.4097808324000127,
+          "trace_id": "C:0007",
+          "trait": "initiative"
+        },
+        {
+          "day": 8,
+          "delta": -0.00013880102227303848,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.48986971791990486,
+          "old": 0.4900085189421779,
+          "trace_id": "C:0007",
+          "trait": "humor"
+        },
+        {
+          "day": 8,
+          "delta": 0.00013242212348374416,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5632813930919292,
+          "old": 0.5631489709684454,
+          "trace_id": "C:0007",
+          "trait": "skepticism"
+        },
+        {
+          "day": 9,
+          "delta": 0.001374282347110678,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5228056597549064,
+          "old": 0.5214313774077958,
+          "trace_id": "C:0008",
+          "trait": "persistence"
+        },
+        {
+          "day": 9,
+          "delta": 0.00111881837581429,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6318425444736582,
+          "old": 0.6307237260978439,
+          "trace_id": "C:0008",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 9,
+          "delta": 0.001494661155308885,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4226103650645804,
+          "old": 0.4211157039092715,
+          "trace_id": "C:0008",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 9,
+          "delta": 0.0003015802035999382,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41038406520383663,
+          "old": 0.4100824850002367,
+          "trace_id": "C:0008",
+          "trait": "initiative"
+        },
+        {
+          "day": 9,
+          "delta": -0.0001387843661503907,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.48973093355375447,
+          "old": 0.48986971791990486,
+          "trace_id": "C:0008",
+          "trait": "humor"
+        },
+        {
+          "day": 9,
+          "delta": 0.00013240623282895214,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5634137993247581,
+          "old": 0.5632813930919292,
+          "trace_id": "C:0008",
+          "trait": "skepticism"
+        },
+        {
+          "day": 10,
+          "delta": 0.0013726332082940607,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5241782929632005,
+          "old": 0.5228056597549064,
+          "trace_id": "C:0009",
+          "trait": "persistence"
+        },
+        {
+          "day": 10,
+          "delta": 0.0011176100519684207,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6329601545256266,
+          "old": 0.6318425444736582,
+          "trace_id": "C:0009",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 10,
+          "delta": 0.0014928675619225173,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4241032326265029,
+          "old": 0.4226103650645804,
+          "trace_id": "C:0009",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 10,
+          "delta": 0.00030150782435106604,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4106855730281877,
+          "old": 0.41038406520383663,
+          "trace_id": "C:0009",
+          "trait": "initiative"
+        },
+        {
+          "day": 10,
+          "delta": -0.00013876771202647742,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.489592165841728,
+          "old": 0.48973093355375447,
+          "trace_id": "C:0009",
+          "trait": "humor"
+        },
+        {
+          "day": 10,
+          "delta": 0.0001323903440810792,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5635461896688392,
+          "old": 0.5634137993247581,
+          "trace_id": "C:0009",
+          "trait": "skepticism"
+        },
+        {
+          "day": 11,
+          "delta": 0.0013709860484442116,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5255492790116447,
+          "old": 0.5241782929632005,
+          "trace_id": "C:0010",
+          "trait": "persistence"
+        },
+        {
+          "day": 11,
+          "delta": 0.0011164030331123342,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6340765575587389,
+          "old": 0.6329601545256266,
+          "trace_id": "C:0010",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 11,
+          "delta": 0.0014910761208482004,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4255943087473511,
+          "old": 0.4241032326265029,
+          "trace_id": "C:0010",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 11,
+          "delta": 0.00030143546247324293,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.41098700849066094,
+          "old": 0.4106855730281877,
+          "trace_id": "C:0010",
+          "trait": "initiative"
+        },
+        {
+          "day": 11,
+          "delta": -0.0001387510599010211,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.48945341478182697,
+          "old": 0.489592165841728,
+          "trace_id": "C:0010",
+          "trait": "humor"
+        },
+        {
+          "day": 11,
+          "delta": 0.00013237445723979224,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.563678564126079,
+          "old": 0.5635461896688392,
+          "trace_id": "C:0010",
+          "trait": "skepticism"
+        },
+        {
+          "day": 12,
+          "delta": 0.0013693408651860306,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5269186198768308,
+          "old": 0.5255492790116447,
+          "trace_id": "C:0011",
+          "trait": "persistence"
+        },
+        {
+          "day": 12,
+          "delta": 0.0011151973178366026,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6351917548765755,
+          "old": 0.6340765575587389,
+          "trace_id": "C:0011",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 12,
+          "delta": 0.001489286829503167,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.42708359557685427,
+          "old": 0.4255943087473511,
+          "trace_id": "C:0011",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 12,
+          "delta": 0.00030136311796225,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4112883716086232,
+          "old": 0.41098700849066094,
+          "trace_id": "C:0011",
+          "trait": "initiative"
+        },
+        {
+          "day": 12,
+          "delta": -0.0001387344097737997,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.48931468037205317,
+          "old": 0.48945341478182697,
+          "trace_id": "C:0011",
+          "trait": "humor"
+        },
+        {
+          "day": 12,
+          "delta": 0.00013235857230486925,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5638109226983838,
+          "old": 0.563678564126079,
+          "trace_id": "C:0011",
+          "trait": "skepticism"
+        },
+        {
+          "day": 13,
+          "delta": 0.0013676976561477483,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5282863175329785,
+          "old": 0.5269186198768308,
+          "trace_id": "C:0012",
+          "trait": "persistence"
+        },
+        {
+          "day": 13,
+          "delta": 0.0011139929047333519,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.6363057477813089,
+          "old": 0.6351917548765755,
+          "trace_id": "C:0012",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 13,
+          "delta": 0.0014874996853077582,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.428571095262162,
+          "old": 0.42708359557685427,
+          "trace_id": "C:0012",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 13,
+          "delta": 0.00030129079081392396,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4115896623994371,
+          "old": 0.4112883716086232,
+          "trace_id": "C:0012",
+          "trait": "initiative"
+        },
+        {
+          "day": 13,
+          "delta": -0.00013871776164464666,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4891759626104085,
+          "old": 0.48931468037205317,
+          "trace_id": "C:0012",
+          "trait": "humor"
+        },
+        {
+          "day": 13,
+          "delta": 0.0001323426892761992,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.56394326538766,
+          "old": 0.5638109226983838,
+          "trace_id": "C:0012",
+          "trait": "skepticism"
+        },
+        {
+          "day": 14,
+          "delta": 0.0013660564189603708,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5296523739519389,
+          "old": 0.5282863175329785,
+          "trace_id": "C:0013",
+          "trait": "persistence"
+        },
+        {
+          "day": 14,
+          "delta": 0.0011127897923961516,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.637418537573705,
+          "old": 0.6363057477813089,
+          "trace_id": "C:0013",
+          "trait": "empathy_lead"
+        },
+        {
+          "day": 14,
+          "delta": 0.0014857146856854242,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.43005680994784745,
+          "old": 0.428571095262162,
+          "trace_id": "C:0013",
+          "trait": "routine_affinity"
+        },
+        {
+          "day": 14,
+          "delta": 0.00030121848102415694,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4118908808804613,
+          "old": 0.4115896623994371,
+          "trace_id": "C:0013",
+          "trait": "initiative"
+        },
+        {
+          "day": 14,
+          "delta": -0.00013870111551322895,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.4890372614948953,
+          "old": 0.4891759626104085,
+          "trace_id": "C:0013",
+          "trait": "humor"
+        },
+        {
+          "day": 14,
+          "delta": 0.000132326808153449,
+          "evidence": "Owner rewards steady follow-through, warmth, and reliable routines.",
+          "new": 0.5640755921958135,
+          "old": 0.56394326538766,
+          "trace_id": "C:0013",
+          "trait": "skepticism"
+        }
+      ],
+      "genome_hash": "837fb19d772d38f5486864e857b73c1b333e735b99e4b9e5354449f4dd2197c0",
+      "phenotype_organ_a": {
+        "corroboration": 0.3032362544407771,
+        "empathy": 0.20431094403424674,
+        "followup": 0.4250778017441705,
+        "humor": 0.0898675228040565,
+        "initiative": 0.23037898066509468,
+        "length": 0.4407608759019382,
+        "persistence": 0.5531415509819783,
+        "uncertainty": 0.3309584811880856
+      },
+      "phenotype_organ_b": {
+        "corroboration": 0.44677917919849464,
+        "empathy": 0.36755957943634776,
+        "followup": 0.5957919183076043,
+        "humor": 0.1331184257242453,
+        "initiative": 0.37487004106575283,
+        "length": 0.38102769032695327,
+        "persistence": 0.45958508302774337,
+        "uncertainty": 0.5148241704936548
+      },
+      "primaries": {
+        "caution": 0.5072535793154285,
+        "curiosity": 0.6707058275776479,
+        "empathy_lead": 0.637418537573705,
+        "formality": 0.39285720811361247,
+        "humor": 0.4890372614948953,
+        "initiative": 0.4118908808804613,
+        "persistence": 0.5296523739519389,
+        "routine_affinity": 0.43005680994784745,
+        "skepticism": 0.5640755921958135,
+        "verbosity": 0.3498964893837212
+      }
+    },
+    "unraised_control": {
+      "authorizations": [
+        {
+          "event": "imprinting_closed",
+          "genome_hash": "b16c985d61b1e0d63db7e89d693a3f27b21cdba2e590d06f91cfce5c0e4f03d5",
+          "owner_signature": "human-conductor"
+        }
+      ],
+      "biography": [],
+      "drift_log": [],
+      "genome_hash": "7ed024b554acc6d3779c9cec17c8e721df22f4819e056347fdf6467ed9b6fe77",
+      "phenotype_organ_a": {
+        "corroboration": 0.3025237128527697,
+        "empathy": 0.2004841671204419,
+        "followup": 0.4250778017441705,
+        "humor": 0.09023042559997402,
+        "initiative": 0.2289643403802247,
+        "length": 0.4407608759019382,
+        "persistence": 0.5396798809506946,
+        "uncertainty": 0.3309584811880856
+      },
+      "phenotype_organ_b": {
+        "corroboration": 0.4458986295520542,
+        "empathy": 0.36176603840238036,
+        "followup": 0.5957919183076043,
+        "humor": 0.13343518559638867,
+        "initiative": 0.37264059596844756,
+        "length": 0.38102769032695327,
+        "persistence": 0.44555805967734285,
+        "uncertainty": 0.5148241704936548
+      },
+      "primaries": {
+        "caution": 0.5072535793154285,
+        "curiosity": 0.6707058275776479,
+        "empathy_lead": 0.6217295223678004,
+        "formality": 0.39285720811361247,
+        "humor": 0.4909805926374683,
+        "initiative": 0.40766723563257906,
+        "persistence": 0.5103775113715922,
+        "routine_affinity": 0.40909358617266683,
+        "skepticism": 0.5622215710054981,
+        "verbosity": 0.3498964893837212
+      }
+    }
+  },
+  "checks": {
+    "character shape survives organ swap": true,
+    "different histories yield distinct phenotype": true,
+    "palette-disconnected null is identical": true,
+    "raised genomes moved": true,
+    "raised phenotypes differ from unraised": true,
+    "relative trait ordering survives organ swap": true
+  },
+  "founder_hash": "d2b21a8561e18b253805b4bb3c362b114fdc38829b5783a3cd8c1861daa34a82",
+  "founder_id": "68279c233be34132",
+  "result": "PASS",
+  "schema": "raised-not-rented/genesis-palette-bridge/v0.1",
+  "six_life_signs_programmed": false,
+  "six_life_signs_scored_here": false
+}

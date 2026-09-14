@@ -1,0 +1,48 @@
+name: Verify Evergreen evidence
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      replay_frozen_v01:
+        description: Reproduce the two frozen v0.1 results (informed replay)
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Verify original archive and expanded evidence
+        run: python verify_repository.py
+      - name: Verify generated indexes
+        run: python tools/build_indexes.py --check
+      - name: Exercise integrity failure cases
+        run: python -m unittest discover -s tests -v
+
+  frozen-replay:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.replay_frozen_v01 }}
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Reproduce preserved PASS and WOUNDED result files
+        run: python -I packet/verify_packet.py --replay

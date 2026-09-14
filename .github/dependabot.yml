@@ -1,0 +1,13 @@
+version: 2
+
+# The verification workflow is the only dependency surface in this repository.
+# The evidence itself has no package dependencies and is never updated here.
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+    labels:
+      - ci

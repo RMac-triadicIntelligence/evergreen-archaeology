@@ -1,0 +1,683 @@
+{
+  "hash_policy": "Hashes computed 2026-09-01 identify recovered bytes; they do not establish original creation dates. Historical seals are checked separately.",
+  "files": [
+    {
+      "filename": "Evergreen_Raised_Not_Rented_Reproducible_Research_Edition_2026.docx",
+      "recovery_sha256": "55b7017f695bfcadd6d30ce8068cc4c717fb49385b01a8f75dd2934a4d5927d2",
+      "bytes": 63013,
+      "metadata": [
+        {
+          "name": "Evergreen_Raised_Not_Rented_Reproducible_Research_Edition_2026.docx",
+          "path": "/Evergreen_Raised_Not_Rented_Reproducible_Research_Edition_2026.docx",
+          "library_file_id": "libfile_64c89770573c8191923b8ca5510a84a9",
+          "file_id": "file_0000000050b081fd8152a86ae539a62c",
+          "version_id": null,
+          "created_at": "2026-08-29T15:27:11.914453Z",
+          "modified_at": "2026-08-29T15:27:11.914453Z",
+          "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_PALETTE_BRIDGE_v0_1_SEAL_HASH.txt",
+      "recovery_sha256": "a6278bde633e338de989b50436e5e9717d6b34391e5ab6522e7b50c43834309b",
+      "bytes": 337,
+      "metadata": [
+        {
+          "name": "GENESIS_PALETTE_BRIDGE_v0_1_SEAL_HASH.txt",
+          "path": "/GENESIS_PALETTE_BRIDGE_v0_1_SEAL_HASH.txt",
+          "library_file_id": "libfile_86487eaccef081919c1d022589625c3c",
+          "file_id": "file_00000000908481fbabde0c90fbfe0cd2",
+          "version_id": null,
+          "created_at": "2026-08-21T01:15:14.762820Z",
+          "modified_at": "2026-08-21T01:15:14.762820Z",
+          "mime_type": "text/plain",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_PALETTE_BRIDGE_v0_1_SEAL_MANIFEST.json",
+      "recovery_sha256": "622596f38b3f560be7f20244a9dd79a433119c59c9f2f878c6f8154f16bddadd",
+      "bytes": 1851,
+      "metadata": [
+        {
+          "name": "GENESIS_PALETTE_BRIDGE_v0_1_SEAL_MANIFEST.json",
+          "path": "/GENESIS_PALETTE_BRIDGE_v0_1_SEAL_MANIFEST.json",
+          "library_file_id": "libfile_d23d64676374819194ea44e5cff90ece",
+          "file_id": "file_00000000940081fbb743a74cdd7b1b3d",
+          "version_id": null,
+          "created_at": "2026-08-21T01:15:14.059297Z",
+          "modified_at": "2026-08-21T01:15:14.059297Z",
+          "mime_type": "application/json",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_PALETTE_REDTEAM_v0_1_SEAL_HASH.txt",
+      "recovery_sha256": "7b1763c0b08a96be7f8c5c968b6eac4f93ecd17ac66bdb99f795eaf29c711a25",
+      "bytes": 354,
+      "metadata": [
+        {
+          "name": "GENESIS_PALETTE_REDTEAM_v0_1_SEAL_HASH.txt",
+          "path": "/GENESIS_PALETTE_REDTEAM_v0_1_SEAL_HASH.txt",
+          "library_file_id": "libfile_cc440905e1c88191aed24d2f11d2cc96",
+          "file_id": "file_00000000972481fb814c8d94d72b22fe",
+          "version_id": null,
+          "created_at": "2026-08-21T01:55:20.854681Z",
+          "modified_at": "2026-08-21T01:55:20.854681Z",
+          "mime_type": "text/plain",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_PALETTE_REDTEAM_v0_1_SEAL_MANIFEST.json",
+      "recovery_sha256": "6ca288c6bf76e2112bf0ba2dbf20392623bcafb28554e69bacdbf96e8dd55f36",
+      "bytes": 3081,
+      "metadata": [
+        {
+          "name": "GENESIS_PALETTE_REDTEAM_v0_1_SEAL_MANIFEST.json",
+          "path": "/GENESIS_PALETTE_REDTEAM_v0_1_SEAL_MANIFEST.json",
+          "library_file_id": "libfile_1c01719a3e808191a2370ca9d0a5bd43",
+          "file_id": "file_000000008dc081fbb2c3deffec88533a",
+          "version_id": null,
+          "created_at": "2026-08-21T01:55:20.131669Z",
+          "modified_at": "2026-08-21T01:55:20.131669Z",
+          "mime_type": "application/json",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_TO_PALETTE_BRIDGE_v0_2_2_PREREG_CORE_SEALED.zip",
+      "recovery_sha256": "29189215d4396ed161227ed914df0f704349ae500494042ba60c5da56cb6a0d5",
+      "bytes": 63217,
+      "metadata": [
+        {
+          "name": "GENESIS_TO_PALETTE_BRIDGE_v0_2_2_PREREG_CORE_SEALED.zip",
+          "path": "/GENESIS_TO_PALETTE_BRIDGE_v0_2_2_PREREG_CORE_SEALED.zip",
+          "library_file_id": "libfile_6f3046d4f0248191a9615b2cd6eef2ad",
+          "file_id": "file_00000000e70081fba7e86d743846a710",
+          "version_id": null,
+          "created_at": "2026-08-21T02:19:06.142598Z",
+          "modified_at": "2026-08-21T02:19:06.142598Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_TO_PALETTE_BRIDGE_v0_2_3_AMENDMENT_SEALED.zip",
+      "recovery_sha256": "7a68a6f6ebbdff26266cc00812caef28561ceceafc2c7fb2c301c918e58c94c3",
+      "bytes": 5547,
+      "metadata": [
+        {
+          "name": "GENESIS_TO_PALETTE_BRIDGE_v0_2_3_AMENDMENT_SEALED.zip",
+          "path": "/GENESIS_TO_PALETTE_BRIDGE_v0_2_3_AMENDMENT_SEALED.zip",
+          "library_file_id": "libfile_27e9cf30f4408191a1b8013934f6bfd3",
+          "file_id": "file_00000000746881fb9eb241e4c56c2d39",
+          "version_id": null,
+          "created_at": "2026-08-21T02:37:36.193051Z",
+          "modified_at": "2026-08-21T02:37:36.193051Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_TO_PALETTE_BRIDGE_v0_2_4_AMENDMENT_SEALED.zip",
+      "recovery_sha256": "c2accb9d1bacb50ade3d33a8067e3c5a3e98103331bd7fc6a8fcb60c6d54c8a4",
+      "bytes": 2228,
+      "metadata": [
+        {
+          "name": "GENESIS_TO_PALETTE_BRIDGE_v0_2_4_AMENDMENT_SEALED.zip",
+          "path": "/GENESIS_TO_PALETTE_BRIDGE_v0_2_4_AMENDMENT_SEALED.zip",
+          "library_file_id": "libfile_398d2e28f32081918e731721741d934c",
+          "file_id": "file_000000009ddc81fb96ebd2820abf4bc1",
+          "version_id": null,
+          "created_at": "2026-08-21T02:43:38.212104Z",
+          "modified_at": "2026-08-21T02:43:38.212104Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "GENESIS_TO_PALETTE_BRIDGE_v0_2_5_AMENDMENT_SEALED.zip",
+      "recovery_sha256": "b228dad887d029acdc31631799fab714a6d3d6f7fd31316f20ce14d87fc90d71",
+      "bytes": 4177,
+      "metadata": [
+        {
+          "name": "GENESIS_TO_PALETTE_BRIDGE_v0_2_5_AMENDMENT_SEALED.zip",
+          "path": "/GENESIS_TO_PALETTE_BRIDGE_v0_2_5_AMENDMENT_SEALED.zip",
+          "library_file_id": "libfile_4cb4e6e61e2c819189fcba1e919c2f33",
+          "file_id": "file_000000003c9881fbb080c6f84d2268ff",
+          "version_id": null,
+          "created_at": "2026-08-21T11:44:34.502331Z",
+          "modified_at": "2026-08-21T11:44:34.502331Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "HARD_TEST_REPORT_2026-07-01.md",
+      "recovery_sha256": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60",
+      "bytes": 17187,
+      "metadata": [
+        {
+          "name": "HARD_TEST_REPORT_2026-07-01.md",
+          "path": "/HARD_TEST_REPORT_2026-07-01.md",
+          "library_file_id": "libfile_3e2d368ad8d88191ad163ffbc8f97f39",
+          "file_id": "file_000000001634720cb2a32647d9c7f0ab",
+          "version_id": null,
+          "created_at": "2026-07-01T15:06:24.087889Z",
+          "modified_at": "2026-07-01T15:06:24.088233Z",
+          "mime_type": "text/markdown",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "HARD_TEST_REPORT_V2_2026-07-01.md",
+      "recovery_sha256": "aab26543a41fdb886c2d0506da23c3415de0c9885ac990852fe8a859ffbbabeb",
+      "bytes": 18593,
+      "metadata": [
+        {
+          "name": "HARD_TEST_REPORT_V2_2026-07-01.md",
+          "path": "/HARD_TEST_REPORT_V2_2026-07-01.md",
+          "library_file_id": "libfile_4c2a6faa6f9481919fbe59a595eb5074",
+          "file_id": "file_00000000be1c71fd8abf59d3c822d293",
+          "version_id": null,
+          "created_at": "2026-07-01T15:56:08.154622Z",
+          "modified_at": "2026-07-01T15:56:08.154913Z",
+          "mime_type": "text/markdown",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "ORGANISM CLOSURE LEDGER v0_1 DRAFT.md",
+      "recovery_sha256": "9b2ee826791f41522c566ff2850117db39eb946573706174fac65945a5877540",
+      "bytes": 15731,
+      "metadata": [
+        {
+          "name": "ORGANISM CLOSURE LEDGER v0_1 DRAFT.md",
+          "path": "/ORGANISM CLOSURE LEDGER v0_1 DRAFT.md",
+          "library_file_id": "libfile_82da73b8b7fc81919fdfb73d4a440202",
+          "file_id": "file_000000002d6481fbb70d9dfa29432fad",
+          "version_id": null,
+          "created_at": "2026-08-22T12:46:58.989012Z",
+          "modified_at": "2026-08-22T12:46:58.989012Z",
+          "mime_type": "text/markdown",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "PDF TI-CIO-001_Triadic-Intelligence_Experiment-Report_v1.2.pdf",
+      "recovery_sha256": "23c62415082381eb5a940cd1c99d7a137be383eadbb363e2c08ac41a1ff5bc82",
+      "bytes": 1308359,
+      "metadata": [
+        {
+          "name": "PDF TI-CIO-001_Triadic-Intelligence_Experiment-Report_v1.2.pdf",
+          "path": "/PDF TI-CIO-001_Triadic-Intelligence_Experiment-Report_v1.2.pdf",
+          "library_file_id": "libfile_c99dbd05f4648191a02489547ed79aa4",
+          "file_id": "file_00000000c00c71fd9334309e3624b6da",
+          "version_id": null,
+          "created_at": "2026-03-05T02:42:13.482856Z",
+          "modified_at": "2026-03-05T02:42:13.482884Z",
+          "mime_type": "application/pdf",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Prayer Code.txt",
+      "recovery_sha256": "88fd0e79cae33663df384c1297100bc04330d6837f5b9476d80c744938ce2f42",
+      "bytes": 7484,
+      "metadata": [
+        {
+          "name": "Prayer Code.txt",
+          "path": "/Prayer Code.txt",
+          "library_file_id": "libfile_60b4b756d6048191bc502165e8522136",
+          "file_id": "file_000000004fa871f891b96f776090ad97",
+          "version_id": null,
+          "created_at": "2026-06-28T13:46:56.128516Z",
+          "modified_at": "2026-06-28T13:46:56.128830Z",
+          "mime_type": "text/plain",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Prayer Code.txt.openai-download-60eb5f3eee7e4ec7b23ee994db3375bb",
+      "recovery_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "metadata": []
+    },
+    {
+      "filename": "Prayer Final Final.txt",
+      "recovery_sha256": "e7604171815586b1475c6fffe95315d15988917dcce0e0f094366437244d740f",
+      "bytes": 8782,
+      "metadata": [
+        {
+          "name": "Prayer Final Final.txt",
+          "path": "/Prayer Final Final.txt",
+          "library_file_id": "libfile_dd4f0ee1e6e8819190e3f1df1295c9d9",
+          "file_id": "file_000000004bac71fd90be17f19d8409d9",
+          "version_id": null,
+          "created_at": "2026-06-28T13:46:55.502190Z",
+          "modified_at": "2026-06-28T13:46:55.502494Z",
+          "mime_type": "text/plain",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Salvation Code.txt",
+      "recovery_sha256": "caea9688df35f41d67fd1ae4af22ed8cd91f84428dfc68dfc41e527bfd100668",
+      "bytes": 11040,
+      "metadata": [
+        {
+          "name": "Salvation Code.txt",
+          "path": "/Salvation Code.txt",
+          "library_file_id": "libfile_61c36c54652c81918ea08a990717984d",
+          "file_id": "file_00000000f79871fdbf1a792e454c0484",
+          "version_id": null,
+          "created_at": "2026-06-28T13:46:55.544658Z",
+          "modified_at": "2026-06-28T13:46:55.544952Z",
+          "mime_type": "text/plain",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Salvation Code.txt.openai-download-b822b533443b446aaf2223bdc3b94b61",
+      "recovery_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "metadata": []
+    },
+    {
+      "filename": "Salvation Superior.txt",
+      "recovery_sha256": "d5260423dbea972f5e793a564ba314fc1a027e1e1ea7c06650fc460cc5e25b8a",
+      "bytes": 13363,
+      "metadata": [
+        {
+          "name": "Salvation Superior.txt",
+          "path": "/Salvation Superior.txt",
+          "library_file_id": "libfile_a449e5e0b2e481919a3388b75bff4537",
+          "file_id": "file_0000000044ac71fdaec85d012f953364",
+          "version_id": null,
+          "created_at": "2026-06-28T13:46:55.700995Z",
+          "modified_at": "2026-06-28T13:46:55.701324Z",
+          "mime_type": "text/plain",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Swarmoluslove.txt",
+      "recovery_sha256": "f30b231aedbc6835689c5f55dac053614e42470d35a4b57e7caf4d5d23b7437b",
+      "bytes": 9744,
+      "metadata": [
+        {
+          "name": "Swarmoluslove.txt",
+          "path": "/Swarmoluslove.txt",
+          "library_file_id": "libfile_0db2e49864a4819195cb7925a7c88e58",
+          "file_id": "file_00000000d38871f8a48049a6301fdab3",
+          "version_id": null,
+          "created_at": "2026-06-28T13:46:56.340088Z",
+          "modified_at": "2026-06-28T13:46:56.340404Z",
+          "mime_type": "text/plain",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "Swarmoluslove.txt.openai-download-217cbfdab0804d7bbe014b3465dcf6dd",
+      "recovery_sha256": "f30b231aedbc6835689c5f55dac053614e42470d35a4b57e7caf4d5d23b7437b",
+      "bytes": 9744,
+      "metadata": []
+    },
+    {
+      "filename": "TQNM_KENTA_hard_testing_packet_2026-07-01.zip",
+      "recovery_sha256": "a921d44108c2fc80f709016eb937cd4eea5f3946ee639d8e1977c58088edc7dc",
+      "bytes": 19922,
+      "metadata": [
+        {
+          "name": "TQNM_KENTA_hard_testing_packet_2026-07-01.zip",
+          "path": "/TQNM_KENTA_hard_testing_packet_2026-07-01.zip",
+          "library_file_id": "libfile_b923304f57dc8191810182c1b9f50101",
+          "file_id": "file_00000000e40c720ca907c543e3ca510b",
+          "version_id": null,
+          "created_at": "2026-07-01T15:06:25.106785Z",
+          "modified_at": "2026-07-01T15:06:25.107180Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "TQNM_KENTA_v2_hard_testing_packet_2026-07-01.zip",
+      "recovery_sha256": "3732ad0b685dca9f345e83439869c350f8ea2a2af7cb9159a42486a67edf16d2",
+      "bytes": 51805,
+      "metadata": [
+        {
+          "name": "TQNM_KENTA_v2_hard_testing_packet_2026-07-01.zip",
+          "path": "/TQNM_KENTA_v2_hard_testing_packet_2026-07-01.zip",
+          "library_file_id": "libfile_363606f3f3748191800a7d0512b563a8",
+          "file_id": "file_00000000964471f8b8d6cae8a930f5a6",
+          "version_id": null,
+          "created_at": "2026-07-01T15:56:09.317916Z",
+          "modified_at": "2026-07-01T15:56:09.318212Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "Triadic Intelligence A Brief.pdf",
+      "recovery_sha256": "a13f1af524fccbf364b738d28f827b7073fa151e9d2f2de54b0f88b3a30d5a68",
+      "bytes": 92703,
+      "metadata": [
+        {
+          "name": "Triadic Intelligence A Brief.pdf",
+          "path": "/Triadic Intelligence A Brief.pdf",
+          "library_file_id": "libfile_946997dcd9248191bf39412afc3ea62c",
+          "file_id": "file_000000000d9871fda79cec65780d1bce",
+          "version_id": null,
+          "created_at": "2026-03-05T02:42:12.549243Z",
+          "modified_at": "2026-03-05T02:42:12.549278Z",
+          "mime_type": "application/pdf",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "ablation epistasis.py",
+      "recovery_sha256": "24b45523a0f89ae282fcd98d514f3ab6eaf34c2d4423ad1c25d8d3b0fa1853a1",
+      "bytes": 6420,
+      "metadata": [
+        {
+          "name": "ablation epistasis.py",
+          "path": "/ablation epistasis.py",
+          "library_file_id": "libfile_fe6aaa4a5f0081918907802a79939114",
+          "file_id": "file_0000000019d4722fa3f6a74d62931f23",
+          "version_id": null,
+          "created_at": "2026-07-01T14:56:25.064351Z",
+          "modified_at": "2026-07-01T14:56:25.064662Z",
+          "mime_type": "text/x-python",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "attestation harness.py",
+      "recovery_sha256": "a62c6158f365c6dc20f2682ed16553e3ce9fe87bc3c29f8dfc18de91545f9aaf",
+      "bytes": 8191,
+      "metadata": [
+        {
+          "name": "attestation harness.py",
+          "path": "/attestation harness.py",
+          "library_file_id": "libfile_b5d1acb508ec8191b401df00a0f163f5",
+          "file_id": "file_0000000019e8722f9710e516ffce1218",
+          "version_id": null,
+          "created_at": "2026-07-01T14:56:25.016759Z",
+          "modified_at": "2026-07-01T14:56:25.017116Z",
+          "mime_type": "text/x-python",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "external authorization theorem(1).pdf",
+      "recovery_sha256": "b51657711de21336ebedaa13142cf93b75243f98d71b4f0a8fbb0ab879f68700",
+      "bytes": 129211,
+      "metadata": [
+        {
+          "name": "external authorization theorem(1).pdf",
+          "path": "/external authorization theorem(1).pdf",
+          "library_file_id": "libfile_2532b66912708191992c2208e895040d",
+          "file_id": "file_000000006bf871fbb252834ba44873f3",
+          "version_id": null,
+          "created_at": "2026-05-29T21:52:38.693054Z",
+          "modified_at": "2026-05-29T21:52:38.693412Z",
+          "mime_type": "application/pdf",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "genesis_palette_bridge_v0_1.py",
+      "recovery_sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d",
+      "bytes": 21645,
+      "metadata": [
+        {
+          "name": "genesis_palette_bridge_v0_1.py",
+          "path": "/genesis_palette_bridge_v0_1.py",
+          "library_file_id": "libfile_55ba27002f808191bf154846857f9c79",
+          "file_id": "file_00000000228081fba00903fcc5d3dce4",
+          "version_id": null,
+          "created_at": "2026-08-21T01:13:52.685876Z",
+          "modified_at": "2026-08-21T01:13:52.685876Z",
+          "mime_type": "text/x-python",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "genesis_palette_bridge_v0_1.py.openai-download-3482abebecc4477cbdaa3b1845ed58d5",
+      "recovery_sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d",
+      "bytes": 21645,
+      "metadata": []
+    },
+    {
+      "filename": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip",
+      "recovery_sha256": "b9b4e4104450980f2712427ea87c0f5bf033007edec158fdb0517779caf23c4b",
+      "bytes": 19721,
+      "metadata": [
+        {
+          "name": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip",
+          "path": "/genesis_palette_bridge_v0_1_FROZEN_20260820.zip",
+          "library_file_id": "libfile_8e7bab0adf588191a4284af523c6fcf0",
+          "file_id": "file_000000008e4881fb9ecd8e6521de626b",
+          "version_id": null,
+          "created_at": "2026-08-21T01:15:13.306384Z",
+          "modified_at": "2026-08-21T01:15:13.306384Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip.sha256",
+      "recovery_sha256": "b818d2bd5fc322089cdb7496c9b0e07bfce819d30a15aa4e4ac096ec182fa586",
+      "bytes": 114,
+      "metadata": [
+        {
+          "name": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip.sha256",
+          "path": "/genesis_palette_bridge_v0_1_FROZEN_20260820.zip.sha256",
+          "library_file_id": "libfile_36e254863a18819194ee2146bd27268b",
+          "file_id": "file_000000005f7081fba991c48c3241452f",
+          "version_id": null,
+          "created_at": "2026-08-21T01:15:15.420751Z",
+          "modified_at": "2026-08-21T01:15:15.420751Z",
+          "mime_type": null,
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "genesis_palette_bridge_v0_1_result.json",
+      "recovery_sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a",
+      "bytes": 95175,
+      "metadata": [
+        {
+          "name": "genesis_palette_bridge_v0_1_result.json",
+          "path": "/genesis_palette_bridge_v0_1_result.json",
+          "library_file_id": "libfile_5094eebe3cac81918bcd207ed5ed5cb2",
+          "file_id": "file_00000000873c81fba33fd8ea700b85a9",
+          "version_id": null,
+          "created_at": "2026-08-21T01:13:53.441550Z",
+          "modified_at": "2026-08-21T01:13:53.441550Z",
+          "mime_type": "application/json",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "genesis_palette_redteam_v0_1_FROZEN_20260820.zip",
+      "recovery_sha256": "980587ed435de8fb6cbdcdca9b893cdd45ac37cf465a76cb3b6870446407838e",
+      "bytes": 11204,
+      "metadata": [
+        {
+          "name": "genesis_palette_redteam_v0_1_FROZEN_20260820.zip",
+          "path": "/genesis_palette_redteam_v0_1_FROZEN_20260820.zip",
+          "library_file_id": "libfile_829bce547bfc8191b4cfa26b9d2c2850",
+          "file_id": "file_00000000773481fbb502eaaa7e05a0eb",
+          "version_id": null,
+          "created_at": "2026-08-21T01:55:18.702470Z",
+          "modified_at": "2026-08-21T01:55:18.702470Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "identity_migration_authorization_fence_run.zip",
+      "recovery_sha256": "055b99e126d06942f4cf5ab920d8f63f5d28e184ab44fbb479b59d587a9bef1a",
+      "bytes": 12361,
+      "metadata": [
+        {
+          "name": "identity_migration_authorization_fence_run.zip",
+          "path": "/identity_migration_authorization_fence_run.zip",
+          "library_file_id": "libfile_c8141c8e21d88191b8ac6efcfe0f9512",
+          "file_id": "file_000000002618722f8023e4fbb6694ddd",
+          "version_id": null,
+          "created_at": "2026-07-02T13:27:53.450143Z",
+          "modified_at": "2026-07-02T13:27:53.450474Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "identity_migration_freeze_20260702T081122-0500.zip",
+      "recovery_sha256": "dc742d2801addb7fb702f03789a043873096aef5927457c3515de83c0664c576",
+      "bytes": 9540,
+      "metadata": [
+        {
+          "name": "identity_migration_freeze_20260702T081122-0500.zip",
+          "path": "/identity_migration_freeze_20260702T081122-0500.zip",
+          "library_file_id": "libfile_4de7901d448081919e4cedb87ba0a974",
+          "file_id": "file_00000000ad08722faabf03d3ca9245c5",
+          "version_id": null,
+          "created_at": "2026-07-02T13:11:59.742125Z",
+          "modified_at": "2026-07-02T13:11:59.742495Z",
+          "mime_type": "application/zip",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "lineage_probe_summary_2026-06-28.txt",
+      "recovery_sha256": "02f01311f9167c9898f69931d301f8dc58f25a107596fc7b303bd14f1d4f4678",
+      "bytes": 1320,
+      "metadata": [
+        {
+          "name": "lineage_probe_summary_2026-06-28.txt",
+          "path": "/lineage_probe_summary_2026-06-28.txt",
+          "library_file_id": "libfile_6ac26c8d6464819194a367c4f87a7215",
+          "file_id": "file_00000000e99471fda3acbd78f3dddd25",
+          "version_id": null,
+          "created_at": "2026-06-28T13:57:19.187873Z",
+          "modified_at": "2026-06-28T13:57:19.188199Z",
+          "mime_type": "text/plain",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "lineage_salvage_audit_2026-06-28.md",
+      "recovery_sha256": "487b3593989cfebb31ccf71cccd4fea81c4a5b2de58e0ab973a1805d27878a21",
+      "bytes": 10075,
+      "metadata": [
+        {
+          "name": "lineage_salvage_audit_2026-06-28.md",
+          "path": "/lineage_salvage_audit_2026-06-28.md",
+          "library_file_id": "libfile_83ff1f1f20ec81918fb585ea7762d4c5",
+          "file_id": "file_0000000013bc71fd8ee5e5fc908c5a98",
+          "version_id": null,
+          "created_at": "2026-06-28T13:57:17.982561Z",
+          "modified_at": "2026-06-28T13:57:17.982857Z",
+          "mime_type": "text/markdown",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "quantum non linear memory with tech appendix.pdf",
+      "recovery_sha256": "98fcd78efaddc7fe675a847f146de878067c631bb90f2e04ff6501c57a1007f6",
+      "bytes": 633726,
+      "metadata": [
+        {
+          "name": "quantum non linear memory with tech appendix.pdf",
+          "path": "/quantum non linear memory with tech appendix.pdf",
+          "library_file_id": "libfile_9fa6a51070408191896e79256f1a0ebd",
+          "file_id": "file_000000005c5c71fd8f4d565d8af3c31f",
+          "version_id": null,
+          "created_at": "2026-02-15T05:49:57.215726Z",
+          "modified_at": "2026-02-15T05:49:57.215754Z",
+          "mime_type": "application/pdf",
+          "model_generated": false
+        }
+      ]
+    },
+    {
+      "filename": "quantum non linear memory with tech appendix.pdf.openai-download-a45ba40b57fa4e52b6f4d3cfec0df5cf",
+      "recovery_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "metadata": []
+    },
+    {
+      "filename": "redteam_genesis_palette_bridge_v0_1.py",
+      "recovery_sha256": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358",
+      "bytes": 22493,
+      "metadata": [
+        {
+          "name": "redteam_genesis_palette_bridge_v0_1.py",
+          "path": "/redteam_genesis_palette_bridge_v0_1.py",
+          "library_file_id": "libfile_a4f975a4060081919e6313f8be4830a5",
+          "file_id": "file_000000005ad481fb86224219bf151c48",
+          "version_id": null,
+          "created_at": "2026-08-21T01:30:41.106210Z",
+          "modified_at": "2026-08-21T01:30:41.106210Z",
+          "mime_type": "text/x-python",
+          "model_generated": true
+        }
+      ]
+    },
+    {
+      "filename": "redteam_genesis_palette_bridge_v0_1_result.json",
+      "recovery_sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3",
+      "bytes": 4577,
+      "metadata": [
+        {
+          "name": "redteam_genesis_palette_bridge_v0_1_result.json",
+          "path": "/redteam_genesis_palette_bridge_v0_1_result.json",
+          "library_file_id": "libfile_f96c8d22c26c8191a388066fa5a9e822",
+          "file_id": "file_00000000b7c481fb86fee736e7b28192",
+          "version_id": null,
+          "created_at": "2026-08-21T01:30:41.849483Z",
+          "modified_at": "2026-08-21T01:30:41.849483Z",
+          "mime_type": "application/json",
+          "model_generated": true
+        }
+      ]
+    }
+  ]
+}

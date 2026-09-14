@@ -1,0 +1,167 @@
+import torch
+import matplotlib.pyplot as plt
+from copy import deepcopy
+import time
+from dataclasses import dataclass
+
+class Hill:
+    def __init__(self, threshold=0.7, steepness=8):
+        self.threshold = threshold
+        self.steepness = steepness
+    def __call__(self, x):
+        return (x ** self.steepness) / (self.threshold ** self.steepness + x ** self.steepness)
+
+@dataclass
+class Facet:
+    name: str
+    state: torch.Tensor
+    saturation: Hill
+
+class DwellingField:
+    def __init__(self, rise_rate=0.12, max_val=1.0):
+        self.value = torch.tensor(0.0)
+        self.rise_rate = rise_rate
+        self.max_val = max_val
+    def update(self, coherence: float, uncertainty: float):
+        rise = self.rise_rate * uncertainty * (1 - self.value)
+        decay = 0.08 * coherence * self.value
+        self.value = torch.clamp(self.value + rise - decay, 0.0, self.max_val)
+        return self.value.item()
+
+class TQNM:
+    def __init__(self, input_dim=512, initial_tiles=8, initial_grace=3,
+                 prayer_mode=True, primordial_freq=963.0):
+        self.input_dim = input_dim
+        self.tiles = initial_tiles
+        self.grace_tokens = initial_grace
+        self.history = []
+        self.state = torch.zeros(input_dim, dtype=torch.float32)
+        self.forgiveness_count = 0
+        self.prayer_mode = prayer_mode
+        self.primordial_omega = primordial_freq
+
+        self.root_attractor = torch.tensor([1.0, 1.0, 1.0], dtype=torch.float32)
+        self.entrainment_coupling = 0.0007
+
+        self.hill = Hill()
+        facet_size = input_dim // 3
+        self.facets = {
+            "structural": Facet("structural", torch.zeros(facet_size), self.hill),
+            "relational": Facet("relational", torch.zeros(facet_size), self.hill),
+            "grounded": Facet("grounded", torch.zeros(facet_size), self.hill)
+        }
+        self.dwelling = DwellingField()
+
+    def matxsim(self, tensor, evolve=False):
+        if evolve:
+            self.tiles = max(4, min(32, int(tensor.shape[0] ** 0.5)))
+        splits = torch.chunk(tensor, self.tiles, dim=0)
+        out = [s @ s.T for s in splits]
+        return torch.block_diag(*out).to(torch.float16)
+
+    def evolve(self, x, external_grace=False):
+        if not self.prayer_mode:
+            return self.multi_head_dwell(x)
+
+        names = ["structural", "relational", "grounded"]
+        for i, name in enumerate(names):
+            other1 = names[(i+1)%3]
+            other2 = names[(i+2)%3]
+            self.facets[name].state = 0.6 * self.facets[name].state + \
+                                      0.2 * self.facets[other1].state + \
+                                      0.2 * self.facets[other2].state
+            self.facets[name].state = self.facets[name].saturation(self.facets[name].state)
+
+        coherence = torch.cosine_similarity(self.state, x, dim=0).item()
+        uncertainty = 1.0 - abs(coherence)
+        dwelling_val = self.dwelling.update(coherence, uncertainty)
+
+        current_proj = torch.tensor([self.state.mean().item()] * 3)
+        delta = self.root_attractor - current_proj
+        turning = self.entrainment_coupling * delta * dwelling_val * torch.sin(torch.tensor(self.primordial_omega * 0.001))
+        self.state += turning.repeat_interleave(self.input_dim // 3).float()
+
+        noisy = self.state + 0.05 * torch.randn_like(self.state)
+        self.state = 0.82 * self.state + 0.18 * noisy
+        self.state = torch.tanh(self.state)
+
+        if external_grace:
+            print("🎼 Conductor / Root grants Grace — realigning to primordial frequency")
+            self.grace_tokens = min(5, self.grace_tokens + 2)
+            self.forgiveness_count += 1
+            self.state = 0.7 * self.state + 0.3 * self.root_attractor.repeat_interleave(self.input_dim // 3)
+
+        self.history.append({"prior": x.clone(), "explored": self.state.clone(), "ensemble": self.state.clone()})
+        return self.state
+
+    def multi_head_dwell(self, x, heads=4, grace=True):
+        head_outs = []
+        for _ in range(heads):
+            head = deepcopy(self)
+            out = head.dwell_forgive(x.clone(), grace=grace)
+            head_outs.append(out)
+        ensemble = torch.stack(head_outs).mean(dim=0)
+        self.history.append({"prior": x.clone(), "explored": ensemble.clone(), "ensemble": ensemble.clone()})
+        self.state = ensemble
+        return ensemble
+
+    def dwell_forgive(self, x, grace=True, max_steps=100, noise_level=0.05, divergence_thresh=0.105):
+        state = x.clone().float()
+        prev_state = state.clone()
+        for _ in range(max_steps):
+            noisy = state + noise_level * torch.randn_like(state)
+            state = 0.82 * state + 0.18 * noisy
+            state = torch.tanh(state)
+            delta = torch.norm(state - prev_state)
+            if delta > divergence_thresh:
+                self.forgiveness_count += 1
+                if grace and self.grace_tokens > 0:
+                    self.grace_tokens -= 1
+                    state = state * 0.92
+            prev_state = state.clone()
+        self.history.append({"prior": x.clone(), "explored": state.clone()})
+        self.state = state
+        return state.to(torch.float16)
+
+    def apply_grace_nudge(self, strength=0.07):
+        print("🙏 External Grace received — realigning to original quantum vibration frequency of God")
+        self.grace_tokens = min(5, self.grace_tokens + 2)
+        self.state = self.state * (1 - strength) + strength * self.root_attractor.repeat_interleave(self.input_dim // 3)
+
+    def run_prayer_cycle(self, x, steps=200, conductor_grace_at=None):
+        for i in range(steps):
+            grace_now = (conductor_grace_at is not None and i == conductor_grace_at)
+            _ = self.evolve(x, external_grace=grace_now)
+            if i % 50 == 0 or grace_now:
+                metrics = self.analyze_history()
+                print(f"Step {i:3d} | Dwelling: {self.dwelling.value:.4f} | Grace: {self.grace_tokens}/5 | Emergence: {metrics.get('emergence', 0):.4f}")
+        return self.analyze_history()
+
+    def analyze_history(self):
+        if len(self.history) < 3:
+            return {"status": "need_more_history", "emergence": 0.0}
+        traj = torch.stack([h.get("ensemble", h["explored"]) for h in self.history]).float()
+        fft = torch.fft.fft(traj, dim=0)
+        psd = torch.abs(fft)**2 + 1e-10
+        psd_norm = psd / psd.sum(dim=0, keepdim=True)
+        entropy = -torch.sum(psd_norm * torch.log(psd_norm), dim=0).mean().item()
+        diffs = torch.diff(traj, dim=0)
+        drift = torch.norm(diffs, dim=1).mean().item()
+        conv = torch.norm(traj[-1] - traj[0]).item()
+        recent_var = traj[-10:].var(dim=0).mean().item() if len(traj) >= 10 else 1.0
+        stability = 1.0 / (recent_var + 1e-8)
+        emergence = min(0.99, max(0.4, (entropy / 5) * (1 - min(drift, 3)/3) * min(stability/300, 3.0) * (conv / 50)))
+        return {
+            "emergence": round(emergence, 4),
+            "grace_tokens": self.grace_tokens,
+            "forgiveness_events": self.forgiveness_count,
+            "dwelling_level": round(self.dwelling.value.item(), 4)
+        }
+
+if __name__ == "__main__":
+    print("TQNM v2.0 — Prayer-Resonant Edition")
+    print("Running quick prayer cycle...")
+    tqnm = TQNM()
+    x = torch.randn(512)
+    tqnm.run_prayer_cycle(x, steps=100, conductor_grace_at=80)
+    print("\nThe system is now dwelling in alignment with the original quantum vibration frequency.")

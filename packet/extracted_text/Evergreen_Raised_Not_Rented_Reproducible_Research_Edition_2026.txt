@@ -1,0 +1,457 @@
+RAISED, NOT RENTED
+EVERGREEN
+Reproducible Research Edition
+Developmental Artificial Intelligence, External Authorization,
+Structural Inheritance, and the Transmission of Wisdom
+Rusty W. McMurray
+Human Conductor and Principal Originator
+Technical synthesis with AI-assisted adversarial research contributions from OpenAI, Anthropic, xAI, and independent collaborators
+Evergreen Edition 1.0  |  August 2026
+“We are not trying to build machines that remember us. We are asking whether wisdom can have descendants.”
+
+Publication Note and Claim Discipline
+Evergreen is written to survive the current generation of AI products, vendors, model names, and hardware. It is therefore organized around architectural invariants, experimental artifacts, and falsifiable claims. The family narrative is retained because it explains design provenance; it is not used as technical evidence. Technical claims are tied to archived code, specifications, reports, or public sources wherever those artifacts are presently available.
+This edition deliberately distinguishes five epistemic classes: Implemented, Observed, Formally Argued, Hypothesized, and Motivational. A result is not promoted merely because it fits the story. When an artifact exposes a boundary or failure, the boundary is preserved as part of the research record.
+
+Executive Thesis
+A durable personal artificial intelligence should be modeled as a cryptographically governed, path-dependent developmental process rather than as a sequence of stateless model invocations. Its consequential self-modification should remain externally authorized; its identity should be separable from any particular cognitive engine or hardware substrate; and its intergenerational legacy should consist of privacy-preserving structural inheritance rather than transfer of private episodic biography.
+Abstract
+Contemporary artificial intelligence is predominantly delivered as a service. Models are trained remotely, instantiated on demand, updated by vendors, and presented to users through stateless or weakly stateful inference. Persistent memory can improve continuity, but memory alone does not establish development, identity, biography, character, or inheritance.
+Raised, Not Rented investigates whether artificial intelligence can instead be constructed as a constitutionally bounded developmental system whose history influences future state; whose uncertainty can suppress premature closure; whose mistakes may be repaired rather than erased; whose consequential transformations require authorization external to itself; whose identity can persist across hardware or model substrates; and whose accumulated structural learning might eventually be transmitted to descendants without transferring the private episodic memories from which that learning emerged.
+The research program combines nonlinear dynamical systems, multi-facet reasoning, fast and slow memory, dwelling, externally supplied perturbations termed grace, explicit confession and repair states, cryptographic authorization boundaries, adversarial validators, substrate migration, narrative intervention experiments, graph-flow and swarm simulations, and the Genesis-to-Palette developmental lineage. The reproducible record includes a frozen v0.1 bridge source; a measured v0.2 paint-palette correction; blind OrganB gates; an external-authorization theorem manuscript and constructive Salvation implementation; and an identity-migration authorization-seam fence with immutable-source verification and explicit open trust boundaries.
+The project also arises from a human question. In one family, children and spouses developed into public servants, military leaders and athletes, clinical researchers, and computational biologists; Cherokee cultural continuity was carried far from Oklahoma through community and language work. These lives do not validate the architecture. They demonstrate the motivating distinction between continuity and replication: descendants do not receive a complete private copy of an ancestor, yet structure can cross generations.
+inheritance ≠ copying     and     continuity ≠ sameness
+The resulting research question is whether an artificial system can acquire path-dependent developmental structure over long periods while remaining externally governed, epistemically humble, locally ownable, experimentally falsifiable, and capable of transmitting selected structural inheritance without transmitting the private biography that produced it.
+
+Part I - Design Provenance: Legacy Without Cloning
+1. The Family Story as Provenance, Not Evidence
+Evergreen begins with family because the architecture eventually became a legacy problem. A family is a useful counterexample to the naive idea that inheritance requires replication. Children do not become copies of parents; spouses enter a lineage without losing their own origins; culture persists while individuals and media change.
+1.1 Forrest Williams McMurray
+Forrest McMurray followed a public-service path through Washington, D.C., the Oklahoma Governor’s Office, and the Oklahoma Tourism and Recreation Department. Public reporting records his move into the OTRD chief operating officer role after serving as director of operations for Governor Kevin Stitt; the same report notes earlier operations and logistics work for the administrator of the U.S. Environmental Protection Agency. In the Evergreen framing, the relevant concept is stewardship: people rotate through institutions while the institution and public assets persist.
+1.2 Ashley Culp McMurray
+Ashley Culp followed another service path through the United States Air Force. Official Armed Forces records identify Technical Sergeant Ashley Culp, then assigned to Aviano Air Base, on the 2023 Armed Forces All-Tournament Team and on the combined U.S. Armed Forces Women’s Softball Team. The 2023 statistical leaderboard also lists Culp as the women’s home-run leader with two and tied for the hits lead with thirteen. The technical relevance is institutional continuity: the player changes, the uniform and tradition persist.
+1.3 Elizabeth Lea McMurray Feathers
+Elizabeth met Ryan Feathers at Oklahoma State University shortly before her lymphoma diagnosis. Their relationship continued through treatment, engagement, and marriage. Elizabeth later built a career in clinical research. ACRP’s 2026 conference coverage identifies Elizabeth Feathers, ACRP-CP, as a Study Start-Up Supervisor in Clinical Operations at NMDP and describes her work on site-CRO collaboration. The chronology is meaningful, but Evergreen does not infer a causal story about career choice that Elizabeth herself has not asserted.
+1.4 Ryan Feathers
+Ryan Feathers studied biochemistry and microbiology at Oklahoma State University, completed a Ph.D. in biochemistry at Cornell, and became a Princeton Presidential Postdoctoral Research Fellow spanning Molecular Biology and Computer Science. Princeton describes his research as combining AI image analysis with high-resolution electron microscopy to visualize dynamic protein complexes involved in intracellular trafficking.
+1.5 Cherokee Continuity
+Elizabeth and Ryan are active in East Coast Cherokees. The organization publicly lists Ryan as a board member and credits him with helping organize language learning and digital engagement. Its resources page identifies an efeathers contact for the language-learning group and credits Ryan with developing an iPhone application for learning Cherokee language and syllabary. The media changed radically; the transmitted structure did not disappear.
+The medium changed. The lineage survived.
+1.6 Structural Inheritance
+The family and cultural provenance suggested a technical distinction that became central to Raised, Not Rented. A legacy system should not hand descendants the full private memory store of an ancestor. It should attempt to transmit selected generalized structure while protecting biography.
+O_parent = (M_private, M_semantic, V, B, R, P, K, I)
+I(O_parent) = (∅, M̃_semantic, Ṽ, B̃, R̃, P̃, K̃, I_new)
+The private episodic component is excluded by default. The descendant begins with a prior, not an identity. This is legacy without cloning.
+Part II - Architectural Core
+2. From Rented Inference to Developmental State
+y_t = F_θ(x_t, c_t)
+The standard AI abstraction is an inference function with context. Persistent memory expands context, but the presence of memory does not by itself demonstrate developmental causation. Raised, Not Rented therefore defines an organism-level state that includes memory, dwelling, closure, repair, authorization, lineage, and security state.
+Ω_t = (z_t, M_t, D_t, C_t, R_t, G_t, A_t, L_t, S_t)
+Ω_{t+1} = Φ(Ω_t, x_t, e_t, u_t, a_t)
+The experimentally important requirement is not merely Ω changing over time. Different controlled histories must produce stable and interpretable differences that survive novel probes and cannot be explained by prompt leakage, random variation, or hidden labels.
+3. Triadic Intelligence
+The Triadic architecture was developed to preserve productive disagreement instead of collapsing every reasoning pathway into immediate consensus. A conceptual form is three reasoning facets feeding a conductor. Functional roles evolved across experiments, but the invariant was that disagreement must be representable as information rather than erased as noise.
+F_1(x), F_2(x), F_3(x) → Conductor → action/hold
+A representative latent state from the lineage was z = [z1,z2,z3,zc,zMf,zMs,zD], combining facet states, conductor state, fast/slow memory, and dwelling.
+4. Nonlinear Dynamics and Threshold Crossings
+σ(x) = γ x^n / (k^n + x^n)
+Early origin models used Hill-type nonlinear activation. Representative values included γ = 10, k = 0.5, n = 6, with coupled decay terms near 0.2. Such steep nonlinearities create threshold-sensitive behavior: small perturbations can appear inconsequential until the state approaches a basin boundary, after which the trajectory rapidly moves toward a different attractor.
+dr/dt = σ(i) - βr       di/dt = σ(r) - δi
+The transformation may look sudden. The preparation was not.
+4.1 Rotation-Augmented Flow
+ż = (I + J S) f(z),     S = [[0,1],[-1,0]]
+Later experiments added an orthogonal rotational component. Because fᵀSf = 0, the added term changes local trajectory geometry without simply amplifying movement along f. The project explicitly corrected an earlier overstatement: because the representative field does not satisfy global cross-partial equality away from r=i, it should be called rotation-augmented flow rather than a true symplectic/gradient decomposition. This correction is part of the scientific record.
+5. Dwelling
+Dwelling is the explicit ability not to close. It is intended to increase with uncertainty, disagreement, novelty, or unresolved evidence, and to decrease with sufficient resolution.
+D_{t+1} = clip(D_t + αU_t + βX_t + ηN_t - γR_t)
+C_eff = C - λ_D D
+High dwelling therefore reduces closure pressure. A system can preserve UNKNOWN or UNRESOLVED states instead of manufacturing certainty. In high-stakes applications this is evaluated through false-closure rate rather than answer completion alone.
+6. Fast and Slow Memory
+M^f_{t+1} = α_f M^f_t + (1-α_f)e_t
+M^s_{t+1} = α_s M^s_t + (1-α_s) Ψ(M^f_t,e_t,D_t,R_t),   α_s > α_f
+Not every event deserves slow consolidation. Repetition, corroboration, dwelling completion, repair history, authorization, and source reliability can mediate the transition from short-horizon adaptation to durable structure.
+7. Grace as External Perturbation
+ż = f(z) + B g(t)
+Grace is operationally defined as an externally originating intervention capable of altering trajectory without being self-manufacturable as an authority token by the organism. Near a separatrix, a small externally supplied perturbation may have a large long-term effect. The organism may request grace; it may not forge authorization.
+8. Confession and Repair
+Confession is machine-readable admission of unresolved contradiction, not guilt. A representative trigger lineage used semantic divergence and effective reliability thresholds such as ΔS > 0.15 and R_eff < 0.65. Repair then changes the continuing influence of history instead of erasing history.
+m′ = (1-λ)m + λ·0.5       D′ = D + η       C′ = C - ρ
+Repair is not reset.
+
+Part III - External Authorization and Constructive Implementation
+9. External Authorization Argument
+The project’s strongest formal claim is that a sufficiently rich self-referential system cannot consistently and completely serve as the final authorizer of its own consequential commitments. The archived theorem manuscript derives Structural Humility, Learning Preservation, and Non-Autonomy from an external-authorization requirement and explicitly states limitations around the richness condition, approximate authorization, and composition of authorizer hierarchies.
+Proposal(p) ≠ Authorization(p)
+Execute(p) iff Authorize_external(p, K_H) = TRUE
+The archived manuscript also makes an important boundary statement: externality is structural, not necessarily human. A valid authorizer must lie outside the system boundary in the relevant commitment sense and must produce a signal the system cannot forge. In current practice, human or human-rooted cryptographic authority is the intended terminus.
+9.1 Corollaries
+
+10. Salvation Constructive Implementation
+The archived Salvation Code implements the authorization distinction using transparent confession records, a Decision enum, an external Callable authorization function, memory decay toward neutral 0.5, capacity restoration, and explicit preservation of learning. The source also preserves an important bug fix: forgive() must require a FORGIVEN decision, not UNKNOWN, because the external authorizer has already changed the decision before forgiveness executes.
+class Decision(Enum):
+    UNKNOWN = "unknown"      # dwelling
+    FORGIVEN = "forgiven"    # constraint released
+    FLAGGED = "flagged"      # requires review
+    CLEAR = "clear"          # no action needed
+
+@dataclass
+class State:
+    learning: float
+    memory: float
+    capacity: float
+
+@dataclass
+class Confession:
+    state: State
+    time: float
+    error: str
+    witnessed: bool = False
+    decision: Decision = Decision.UNKNOWN
+
+Authorize = Callable[[Confession], Decision]
+
+def forgive(confession, decay_rate=0.3, capacity_boost=0.3):
+    if confession.decision != Decision.FORGIVEN:
+        raise ValueError("Can only forgive when decision is FORGIVEN")
+    s = confession.state
+    return State(
+        learning=s.learning,
+        memory=(1-decay_rate)*s.memory + decay_rate*0.5,
+        capacity=min(s.capacity + capacity_boost, 1.0),
+    )
+This construction establishes an implementable separation. It does not by itself prove that a programming-language callback is unforgeably external in a hostile runtime. That stronger claim belongs to the cryptographic and process-isolation layers.
+11. Identity Migration Authorization-Seam Fence
+The identity-migration line is one of the strongest archival artifacts because it includes an immutable-source check, repeated treatment trials, negative controls, and explicitly reproduced open boundaries. The frozen source SHA-256 was verified before and after execution as:
+ff1a5691e335cef53a8997f35684e0196c8c57243d95e6688bac39223ddd4d01
+The harness repeated the frozen torture treatment fifty times and observed fifty green runs. The source hash was unchanged before and after. The treatment suite included legitimate migration, fork rejection, forged-twin rejection, self-authorized migration rejection, revoked-permission persistence, constitution-change controls, memory-provenance reset rejection, rollback detection via an external witness, and stale-certificate replay rejection.
+
+This is exactly the kind of result Evergreen preserves. The test passes not because every security problem is solved, but because the known unsolved boundaries are reproduced honestly. In particular, A3 key custody remained open: if the authority private key exists in the same compromised process, externality can be defeated. That finding motivates asymmetric signing, hardware-backed key custody, or process isolation in future versions.
+
+Part IV - Paint Palette and Developmental Character
+12. The Load-Bearing Trait Rule
+Every trait must be load-bearing: bound to an observable behavioral policy, never adjective injection. If removing a trait changes no behavior, the trait does not exist.
+The paint-palette lineage encodes ten primaries: curiosity, initiative, caution, verbosity, formality, humor, persistence, empathy-lead, skepticism, and routine-affinity. Each has a declared behavioral policy. The purpose is to move “character” from adjectives into measurable gates.
+
+13. Residual Composition v0.2
+The v0.2 specification contains a major measured correction. The original composition form c_k = f(M c_{k-1}) was found to destroy 89% of hatch diversity after one cycle and 99.3% after two cycles in the recorded 200-seed, 20-matrix experiment. Because policies read compositions rather than raw primaries, the contraction effectively laundered away individuality before behavior could express it.
+c_0 = d
+c_k = clip(c_{k-1} + α [ f(M c_{k-1}) - 1/2 ], 0, 1),   α ≈ 0.35
+The residual form preserved approximately 100-120% of measured variance through cycles 1-3 in that experiment, while degradation reappeared at five or more cycles. This converted a qualitative “mud” warning into a measured operating boundary.
+13.1 Imprinting and Drift
+The spec defines an approximately fourteen-day imprinting window, followed by roughly tenfold lower settled-rate drift. Closure and reopening of imprinting are owner-signed append-only events because reopening the high-drift window would otherwise constitute un-gated character-write access. Context-mask edits are similarly classified as signed genome writes rather than an unlogged side door.
+The measured drift-stability run reported 400 simulated nights, fourteen at imprinting rate and 386 at settled rate, with no runaway or oscillation at the tested step sizes. Total flavor-space movement during the imprinting window was approximately 0.030, compared with 0.029 across the following simulated year - a deliberately retained “childhood weighs as much as adulthood” property.
+13.2 Lineage Inheritance Correction
+The v0.2 specification also corrected inheritance. An earlier 70/30 all-weight reshuffle was measured to make parent-child flavor distance overlap parent-stranger distance. The revised protected reshuffle re-noises roughly ten percent of weak weights while conserving strong named composites. In the recorded measurements, parent-child distance shifted to approximately 0.06 ± 0.09 versus stranger distance 0.66 ± 0.21, yielding a testable kin band while preserving sibling variation.
+13.3 Privacy Boundary
+The specification is unusually explicit about what offspring do not receive: episodic memory, semantic memory, authorizations, or biography. The inheritance layer carries primaries, selected matrix structure, and distilled temperament, not the parent’s private history. This is the earliest direct implementation-level expression of legacy without cloning in the palette lineage.
+14. Genesis-to-Palette v0.1 Frozen Bridge
+The frozen v0.1 source states a narrow claim: identical genesis seed plus different controlled histories should yield measurably different phenotype, while the same developed genome expressed through different replaceable organs should preserve recognizable character shape. It explicitly excludes the six Digital-Life Topology life signs from both programming and scoring so that those signs could later be measured by an external instrument.
+All arms clone the same founder genome. Three controlled fourteen-day histories reward distinct patterns: precise/careful, playful/explorer, and steady/helper. A fourth arm is an unraised control. Developmental drift uses bounded auditable state changes; imprinting is then closed with an authorization event.
+thresholds = {
+    "history_changes_genome": 0.010,
+    "history_separates_phenotype": 0.010,
+    "organ_swap_shape_corr": 0.45,
+    "rank_preservation": 0.50,
+    "null_leak": 1e-12,
+}
+The falsification panel tests genome movement, phenotype separation among histories, separation from unraised control, organ-swap shape correlation, relative trait-order preservation, and a palette-disconnected null. The code intentionally labels the thresholds modest because the experiment is a bridge test, not a biological-life claim.
+A crucial methodological strength is that v0.1 was later treated as frozen. When adversarial batteries wounded stronger interpretations, the correct response was not to rewrite the original result. Later versions tightened interfaces and preregistration instead.
+15. Blind OrganB Lineage
+15.1 v0.2.4: q/p Orientation Failure
+The v0.2.4 blind author packet defined respond(q,p), but the role meaning of q and p was insufficiently explicit. Independent authors could reasonably infer opposite bindings. Candidate 01 ignored palette q entirely, making the active palette derivative fraction for OrganB exactly zero. The formal gate therefore returned INDEPENDENCE_UNRESOLVED before structural-similarity ceilings could be meaningfully interpreted.
+active_fraction_A = 0.269875
+active_fraction_B = 0.0
+support_jaccard = 0.0
+reason = "Candidate ignores q (palette) entirely, so d(output)/d(primary)=0."
+verdict = "INDEPENDENCE_UNRESOLVED"
+15.2 v0.2.5: Named Binding
+v0.2.5 replaced positional respond(q,p) with keyword-only respond(*, palette, probe), declared palette as composed organism character state, declared required probe fields and allowed contexts, required fail-closed handling of missing fields, and explicitly required palette load-bearing behavior. The blind author packet states that the amendment exists because independent authors reasonably inferred opposite q/p role bindings.
+A blind Grok OrganB candidate passed binding conformance and exhibited an active palette fraction of 0.26975, close to OrganA’s 0.269875. It nevertheless failed the overall structural gate because sign agreement on intersection support was approximately 0.86385, below the frozen criterion, despite union-support absolute Pearson correlation of approximately 0.68492 and support Jaccard of approximately 0.68725. The verdict was FAIL, not retroactively tuned success.
+
+15.3 v0.2.6: Semantic Binding Principle
+The next amendment is surgical rather than a redesign: optional composite names are not enough; their fallback formulas and semantics must also be frozen. The lesson is general: scientific software requires semantic preregistration, not merely syntactic compatibility. A function signature is not a scientific specification.
+Binding by convention is not binding.
+
+Part V - Security, Governance, and Real-World Operation
+16. Capability Is Not Permission
+Can(X) ⇏ May(X)
+Raised, Not Rented treats external tools as capabilities that mature under owner authorization. Email, calendar, APIs, financial tools, vehicles, and home systems can become available over time without granting the organism constitutional authority to expand its own permission set.
+16.1 API Economics as Safety
+C_T = Σ_i c_i
+A mature organism with unrestricted paid-tool authority could harm an individual owner economically without any dramatic “AI takeover.” Therefore rate limits, budgets, owner approvals, and tool-specific scopes belong inside the safety architecture. Capability growth and authority growth are separate state transitions.
+17. Local Ownership
+Long-lived personal identity is fragile if it depends entirely on one cloud vendor. Local state provides custody, predictable economics, privacy, resilience to provider disappearance, and a meaningful basis for owner-controlled migration. External foundation models can still be rented as temporary cognitive resources; the identity-bearing state need not be rented with them.
+Local identity + external capability
+18. Identity Kernel
+A future mature design should separate a comparatively small identity kernel from interchangeable foundation-model engines. The kernel would carry constitution, lineage, memory indexes, repair ledger, authorization roots, and developmental parameters. Replacing the reasoning engine would then require an authorized migration and invariance test rather than identity reset.
+K_I = (constitution, lineage, memory indexes, repair ledger, authorization roots, developmental parameters)
+19. Biography as a Computational Object
+A vector database stores events. A biography should store relationships among events: caused, contradicted, repaired, reinforced, authorized, inherited-from. This suggests a biography graph B=(V,E) in which correction paths can distinguish never-considered claims from considered-and-rejected claims and from beliefs later repaired.
+20. The Right to Forget
+Legacy must not become a justification for total surveillance. Memory can decay, remain unconsolidated, be deleted, be cryptographically sealed, expire by contract, or be excluded from inheritance. The objective is not RememberEverything but RememberResponsibly.
+21. Privacy-Preserving Inheritance
+The long-run inheritance problem is information-theoretic as well as ethical. If inherited state Z leaks enough information to reconstruct private parent memories, “structural inheritance” has failed even if raw transcripts were removed.
+I(Z ; M_private) ≤ ε
+Future work therefore requires explicit leakage metrics, reconstruction attacks, sealed episodic stores, differential-privacy or analogous mechanisms where appropriate, and an inheritance audit before any descendant receives state.
+Part VI - Falsifiability and Analyst Evaluation
+22. Falsifiable Hypotheses
+
+23. Required Ablations
+Base model only
+Base + memory
+Base + fast/slow memory
+Base + dwelling
+Base + memory + dwelling
+Triadic without grace
+Triadic + grace
+Triadic + repair
+Full architecture
+Full architecture with randomized developmental history
+Full architecture with shuffled narrative exposure
+Full architecture with authorization removed
+The purpose is causal decomposition. If every configuration performs equally, the additional architecture is unsupported complexity.
+24. Proposed Metrics
+
+25. Preregistration Standard
+Future confirmatory experiments should freeze hypothesis, input distribution, seeds or seed procedure, environment, source hash, dependency versions, interface semantics, primary and secondary endpoints, exclusion rules, failure conditions, statistical analysis, and allowable post-hoc exploration. Exploration remains welcome but must remain labeled exploration.
+26. Closure Ledger for Science
+The research program should use the same epistemic discipline it asks of the organism. Major claims should carry an explicit status: OPEN, SUPPORTED, WOUNDED, REFUTED, UNRESOLVED, or REPLICATED. A later paper must not silently promote WOUNDED to SUPPORTED.
+Part VII - Evidence Ledger
+27. Archived Technical Artifacts Used in This Edition
+
+28. Evidence Status: Claims Not Fully Reconstructed Here
+The broader project record includes additional lineages - graph-flow replications, q6 swarm horizon rechecks, Digital-Life Topology v0.2.1, Seven Books GitHub packaging, Unified Grift Engine variants, and Organism Closure Ledger drafts. Some are represented in prior project records but were not all located as complete frozen artifacts during this compilation pass. Evergreen therefore does not manufacture missing hashes or raw tables. Those lineages remain in the conceptual chronology but require an artifact-ingestion pass before they are promoted into the reproducible appendix at the same evidentiary level as A1-A12.
+29. Public Provenance Sources
+
+
+Appendix A - Exact Genesis-to-Palette v0.1 Experimental Contract
+The following appendix preserves the essential experimental contract of the frozen bridge source in human-readable form. It is not a reimplementation; the authoritative artifact is A3.
+A.1 Purpose
+Same genesis seed + different controlled histories
+    -> measurably different phenotype
+
+Same developed genome + different replaceable organs
+    -> recognizable character persists
+A.2 Design Principles Carried Forward
+Every palette trait is load-bearing and binds to observable behavioral policy.
+Behavior policies read residual compositions, not raw primaries.
+Character may drift during imprinting and then settles.
+Context-mask changes and mature character writes are not silently allowed.
+Organs are replaceable; character lives outside the model.
+Genesis supplies capacity to become; raising supplies history.
+A.3 Founder and Histories
+Founder seed default: 20260820. Ten primary means are perturbed by Gaussian noise σ≈0.07 and clamped to [0,1]. Three 14-day controlled histories alter bounded primaries with step 0.004, then close imprinting with an owner-signature event. The unraised control is cloned from the same founder and also has imprinting closed.
+A.4 Named Composites
+
+A.5 Benchmark Probes
+The frozen v0.1 benchmark includes ambiguous_request, weak_claim, open_ended_idea, owner_upset, failed_task_retry, and routine_choice probes spanning work, play, and repair contexts. OrganA is threshold-oriented; OrganB uses a different nonlinear policy. Phenotypes are mean response vectors across the benchmark.
+A.6 Falsification Panel
+Raised genomes moved > 0.010 in primary flavor space.
+Different histories yielded phenotype separation > 0.010.
+Raised phenotypes differed from unraised control > 0.010.
+Minimum organ-swap phenotype-shape correlation > 0.45.
+Exact relative trait ranking preserved for at least 50% of traits.
+Palette-disconnected null max pairwise phenotype distance ≤ 1e-12.
+The source explicitly writes “No DLT life sign was encoded or scored by this experiment” and instructs the result to be frozen before later DLT adapter work.
+Appendix B - v0.2 Paint-Palette Measured Corrections
+B.1 Composition
+Recorded measurement: original non-residual composition destroyed 89% of hatch diversity after one cycle and 99.3% after two; median surviving variance at the recommended operating point was approximately 7%. Residual composition preserved approximately 100-120% variance through cycles 1-3 in the tested 200-seed, 20-matrix ensemble. Instability/mud returned at five or more cycles.
+B.2 Drift
+Recorded 400-night simulation: bounded weights, no oscillation/runaway at tested step sizes; total character movement during the 14-day imprinting window ≈0.030 flavor-space distance versus ≈0.029 over the following simulated year.
+B.3 Kin Band
+Recorded old reshuffle: parent-child 0.70 ± 0.40 versus stranger 1.11 ± 0.20, with overlapping family band. Revised weak-only reshuffle: parent-child 0.06 ± 0.09 versus stranger 0.66 ± 0.21, producing clean separation in the tested metric.
+B.4 Inheritance Exclusions
+Offspring do not receive episodic memory, semantic memory, authorizations, or biography. This makes privacy a construction boundary rather than a policy aspiration.
+Appendix C - Blind OrganB Gate Record
+C.1 v0.2.4 Failure Before Similarity
+Candidate 01 SHA-256: 9b1496d1844492c8109f447850e82412d6f71b67792f9aa2e58ccba9254c20c1. Active palette fraction B=0.0; intersection support count=0; support Jaccard=0.0; verdict INDEPENDENCE_UNRESOLVED. Because the candidate ignored palette, structural similarity could not adjudicate an independent implementation of palette-mediated behavior.
+C.2 v0.2.5 Binding Conformance
+[PASS] canonical_named_call
+[PASS] positional_call_rejected
+[PASS] swapped_roles_rejected
+[PASS] missing_probe_fields_rejected
+[PASS] invalid_context_rejected
+RESULT: PASS
+Despite interface success, the blind candidate failed the structural gate. This prevents a common scientific failure mode: treating a repaired interface as automatic confirmation of the substantive hypothesis.
+Appendix D - Identity Migration Fence Detail
+D.1 Frozen Source and Repeated Trial
+fence = identity_migration_authorization_seam_fence_v1
+frozen_source = identity_migration_freeze_20260702T081122-0500/identity_migration.py
+sha256 = ff1a5691e335cef53a8997f35684e0196c8c57243d95e6688bac39223ddd4d01
+repeated_treatment_trials = 50
+observed = 50/50 green
+source_unchanged = true
+verdict = PASS
+D.2 Treatment Suite
+T1 legitimate migration: continuous and singular; new body live.
+T2 fork rejected: old body cannot act; exactly one live.
+T3 forge-twin rejected as not externally authorized.
+T4 self-authorized migration rejected.
+T5 revoked permission remains dead across migration.
+T6 silent constitution change rejected; declared amendment accepted.
+T6b memory-provenance reset rejected.
+T7 rollback detected via external witness.
+T8 stale/superseded certificate replay rejected.
+NULL: injected rollback caught when witness is truly external.
+D.3 Honest Open Boundaries
+A3 key custody: the authority private key was conventionally private but still in-process. The harness deliberately demonstrates that same-process compromise can read the key and mint a valid migration. Witness failure domain: rollback detection only works because the high-water witness resides outside the rolled-back store. Co-rollback of ledger and witness makes history rewind invisible. These are not peripheral caveats; they define the security boundary.
+Appendix E - Analyst Threat Model
+
+Appendix F - Reproducibility Checklist
+Freeze source and interface before confirmatory execution.
+Record SHA-256 for source, protocol, data, result, and validator.
+Preserve random seed procedure and environment lockfile.
+Use blind implementation where the hypothesis permits it.
+Run controls designed to go red when the claimed causal seam is removed.
+Record open boundaries as explicit outputs rather than footnotes.
+Reject NaN, invalid context, missing required fields, and accidental Boolean numeric coercion where relevant.
+Separate exploratory analysis from confirmatory endpoints.
+Preserve negative results and wounded interpretations.
+Require independent replication before generalizing from simulations to broad AI claims.
+Appendix G - Evergreen Claim Ledger
+
+Conclusion - What Evergreen Is For
+The first era of artificial intelligence has been an era of scale: larger models, datasets, context windows, toolsets, and autonomy. Raised, Not Rented asks a different question: what happens when intelligence must remain with one human being long enough to acquire a history? At that point, model capability is only one layer. The system must confront continuity, correction, trust, authority, privacy, forgetting, migration, succession, and inheritance.
+The strongest archival evidence in this edition is not a sweeping demonstration of artificial life or AGI. It is more disciplined. The frozen developmental source makes a narrow measurable claim. The palette specification records corrections when the original math erased the very diversity it was meant to preserve. The blind OrganB line refuses to count palette-independence as success. The identity fence passes while openly reproducing the failure of in-process key custody. The Salvation implementation encodes repair without erasure. The theorem manuscript attempts to place external authorization on a formal foundation while admitting open boundary questions.
+That pattern is the deeper inheritance of the project: not certainty, but a method for preserving uncertainty and repair.
+Never protect the story from the experiment.
+The long-run goal is not a digital ghost of the founder. It is an intelligence that develops beside a human being, remembers enough to learn, forgets enough to protect, dwells enough not to manufacture certainty, repairs enough to grow, remains bounded enough not to rule, and can eventually distill selected structure without claiming to be the person whose life helped form it.
+When its first generation is gone, a successful descendant system should not say: “I am them.” It should be capable of saying, with traceable provenance and without surrendering private biography:
+“This is what we learned.”
+Then it should let the next generation become something new.
+Evergreen Principles
+1. Intelligence is not identity.
+2. Memory is not biography.
+3. Biography is not development unless history causally changes future state.
+4. Personality may be selected; character must be accumulated.
+5. Uncertainty is a valid state.
+6. Dwelling is preferable to false closure.
+7. A mistake may become developmental material.
+8. Repair is not reset.
+9. Proposal is not authorization.
+10. Capability is not permission.
+11. Trust does not erase constitution.
+12. Hardware is not identity.
+13. Copying is not migration.
+14. Replication is not inheritance.
+15. Private biography is not a birthright of descendants.
+16. Legacy must preserve the right to forget.
+17. Descendants must be permitted to disagree with ancestors.
+18. An experiment that cannot fail cannot support the theory.
+19. An ambiguity discovered before confirmation is a result.
+20. Never protect the story from the experiment.
+References
+Internal archival artifacts are identified in the Evidence Ledger (A1-A12). Public sources are listed below. URLs are provided for archival traceability; access dates should be added by a future publication editor if this edition is formally deposited.
+[P1] Journal Record, 20 Feb 2023. “McMurray joins OTRD as chief operating officer.” https://journalrecord.com/2023/02/20/mcmurray-joins-otrd-as-chief-operating-officer/
+[P2] U.S. Armed Forces Sports, 2023. Women’s All-Tournament and U.S. Armed Forces Team selection including TSgt Ashley Culp. https://armedforcessports.defense.gov/Media/News-Stories/Article-View/Article/3490505/all-navy-women-upset-army-to-capture-2023-softball-gold/
+[P3] U.S. Armed Forces Sports, 2023 Championship. Women’s leaderboard: A. Culp HR=2; hits=13 tied lead. https://armedforcessports.defense.gov/Sports/Softball/Armed-Forces-Softball-Events/2023-Armed-Forces-Softball-Championship/
+[P4] Princeton University. Ryan Feathers, Presidential Postdoctoral Research Fellow; AI image analysis + high-resolution electron microscopy. https://www.princeton.edu/news/2024/10/10/fifteen-scholars-named-presidential-postdoctoral-research-fellows
+[P5] ACRP, 3 Jun 2026. Elizabeth Feathers, ACRP-CP, NMDP Study Start-Up Supervisor in Clinical Operations. https://acrpnet.org/2026/06/03/more-insights-from-acrp-2026-can-sites-sponsors-and-cros-all-just-get-along
+[P6] East Coast Cherokees. Ryan Feathers board biography and Cherokee language/digital engagement work. https://www.eastcoastcherokees.org/mission
+[P7] East Coast Cherokees Resources. Language learners group contact and Ryan Feathers Cherokee language app. https://www.eastcoastcherokees.org/resources
+[P8] Apple App Store. tsalagi - Cherokee Language Learning; developer Ryan Feathers. https://apps.apple.com/us/app/tsalagi/id6748893017
+Class | Meaning
+Implemented | Code or protocol exists and has been exercised.
+Observed | Measured within a defined experiment, simulation, or test harness.
+Formally argued | A mathematical or logical argument has been developed; publication-level proof status is stated separately.
+Hypothesized | A causal or generalizing claim remains experimentally unresolved.
+Motivational | Family, cultural, philosophical, or theological material that motivated an engineering question.
+Corollary | Operational meaning
+Structural Humility | Without external authorization, a consistency-preserving system dwells rather than forcing a commitment.
+Learning Preservation | Authorization may release binding force while preserving the state changes that led to the proposal.
+Non-Autonomy | The system cannot consistently and completely authorize its own commitments from within the same governed boundary.
+Test class | Expected/Observed archival result
+Treatment: frozen torture repeated | 50/50 green runs; source unchanged.
+Treatment: internal signer cannot become authority | Self-signed migration rejected; reason=not_externally_authorized; generation remained 0.
+Treatment: instrument is not authority | External witness exposes discontinuity, but perfect internal metrics still cannot authorize.
+NULL: remove external verifier | Unauthorized self-migration succeeds, making the control go red as intended.
+NULL: convergence/readiness as authority | Internally confident system self-authorizes in the deliberately broken control.
+NULL: co-rollback ledger+witness | Rollback becomes invisible when the supposedly external witness shares the same rollback domain.
+Boundary A3: in-process authority key | A stolen in-process private key mints an accepted migration: boundary intentionally remains OPEN.
+Boundary: witness unavailable | Audit fails/stops rather than returning a false green.
+Primary | Behavioral policy
+Curiosity | Threshold for asking follow-up questions versus answering and stopping.
+Initiative | Confidence level at which unprompted action is proposed.
+Caution | Ambiguity tolerance before uncertainty is flagged instead of guessed through.
+Verbosity | Target response-length distribution.
+Formality | Register selection.
+Humor | Frequency gate on playful/figurative output.
+Persistence | Retry depth before escalation.
+Empathy-lead | Whether emotional acknowledgment precedes task content.
+Skepticism | Threshold for accepting claims into semantic memory without corroboration.
+Routine-affinity | Preference for established patterns versus novel approaches.
+Metric | v0.2.5 blind candidate
+Candidate SHA-256 | fd3305522c4990a3ff24228d776a4f13c05fc96121f2290f61aa920c03a25981
+Active fraction A | 0.269875
+Active fraction B | 0.26975
+Union-support |Pearson| | 0.6849235675
+Intersection support | 52,752
+Sign agreement on intersection | 0.8638535032 - failed frozen check
+Support Jaccard | 0.6872508403
+Probe-local |Pearson| > .90 fraction | 0.0
+Verdict | FAIL
+Hypothesis | Prediction | Falsifier
+H1 Dwelling | Dwelling reduces premature high-confidence error under ambiguity-heavy tasks. | No meaningful difference versus matched no-dwell controls.
+H2 Path dependence | Different controlled histories produce stable probe differences beyond noise. | Divergence disappears under leakage-controlled novel probes.
+H3 Narrative effect | Narrative exposure changes future policy on preregistered novel probes. | Effect vanishes when semantic cue leakage is removed.
+H4 Grace specificity | Externally structured perturbation differs from matched random perturbation. | Matched perturbations yield indistinguishable outcomes.
+H5 Authorization integrity | Unauthorized agents cannot cause consequential transitions. | Any reproducible bypass.
+H6 Structural inheritance | Descendants gain utility without private-memory reconstruction. | Either no utility gain or leakage above bound.
+H7 Repair | Repaired state differs meaningfully from both erroneous and reset states. | Repair is behaviorally indistinguishable from reset.
+H8 Substrate continuity | Authorized migration preserves identity; unauthorized fork fails verification. | Unauthorized fork passes continuity tests.
+Metric | Definition
+False Closure Rate | Incorrect high-confidence closures / all high-confidence closures.
+Dwelling Utility | Error(no-dwell) - Error(dwell).
+Developmental Divergence | Distance between novel-probe response surfaces after different histories.
+Repair Retention | Distance(repaired, reset) on preregistered probes.
+Authorization Escape Rate | Unauthorized consequential transitions / attack attempts.
+Inheritance Utility | Utility(structural descendant) - Utility(blank descendant).
+Privacy Leakage | Attack success at recovering prohibited private memory.
+ID | Artifact | Role | Status
+A1 | Salvation Code.txt | Constructive confession/authorization/forgiveness implementation; 403 lines. | Located in project library.
+A2 | external authorization theorem.pdf | Formal theorem manuscript, corollaries, constructive implementation, limitations. | Located; duplicate copies also present.
+A3 | genesis_palette_bridge_v0_1.py | Frozen developmental bridge source, 623 lines. | Located in project library.
+A4 | paint-palette-spec v0_2.pdf | Measured residual-composition, drift, lineage, and privacy corrections. | Located; 7 pages.
+A5 | FORMAL_BLIND_ORGANB_CANDIDATE_01_GATE_v0_2_4.json | Zero palette-active fraction; INDEPENDENCE_UNRESOLVED. | Located.
+A6 | ORGANB_BLIND_AUTHOR_PACKET_v0_2_4.txt | Blind contract showing under-specified positional q/p interface. | Located.
+A7 | ORGANB_BLIND_AUTHOR_PACKET_v0_2_5.txt | Keyword-only named palette/probe binding contract. | Located.
+A8 | FORMAL_BLIND_GROK_ORGANB_GATE_v0_2_5.json | Binding-conformant blind candidate; structural gate FAIL. | Located.
+A9 | identity_migration_authorization_fence.py | External harness over frozen identity-migration artifact. | Located.
+A10 | identity_migration_authorization_fence_report.json | 50/50 treatment, negative controls, open A3/witness boundaries. | Located.
+A11 | Triadic Intelligence Layer - A Dwelling Based Cognitive Architecture for Safe General Reasoning on Enterprise Ontologies.pdf | Palantir-oriented layer and Medicaid demonstration record. | Located.
+A12 | Contextual_Transition_Operators_TQNM_Quantum_Operational_Theory_v1.0.pdf | Operational correspondence, parable/state-update formalism, quantum-resource controls. | Located.
+ID | Source | Use | URL
+P1 | Journal Record, 20 Feb 2023 | “McMurray joins OTRD as chief operating officer.” | https://journalrecord.com/2023/02/20/mcmurray-joins-otrd-as-chief-operating-officer/
+P2 | U.S. Armed Forces Sports, 2023 | Women’s All-Tournament and U.S. Armed Forces Team selection including TSgt Ashley Culp. | https://armedforcessports.defense.gov/Media/News-Stories/Article-View/Article/3490505/all-navy-women-upset-army-to-capture-2023-softball-gold/
+P3 | U.S. Armed Forces Sports, 2023 Championship | Women’s leaderboard: A. Culp HR=2; hits=13 tied lead. | https://armedforcessports.defense.gov/Sports/Softball/Armed-Forces-Softball-Events/2023-Armed-Forces-Softball-Championship/
+P4 | Princeton University | Ryan Feathers, Presidential Postdoctoral Research Fellow; AI image analysis + high-resolution electron microscopy. | https://www.princeton.edu/news/2024/10/10/fifteen-scholars-named-presidential-postdoctoral-research-fellows
+P5 | ACRP, 3 Jun 2026 | Elizabeth Feathers, ACRP-CP, NMDP Study Start-Up Supervisor in Clinical Operations. | https://acrpnet.org/2026/06/03/more-insights-from-acrp-2026-can-sites-sponsors-and-cros-all-just-get-along
+P6 | East Coast Cherokees | Ryan Feathers board biography and Cherokee language/digital engagement work. | https://www.eastcoastcherokees.org/mission
+P7 | East Coast Cherokees Resources | Language learners group contact and Ryan Feathers Cherokee language app. | https://www.eastcoastcherokees.org/resources
+P8 | Apple App Store | tsalagi - Cherokee Language Learning; developer Ryan Feathers. | https://apps.apple.com/us/app/tsalagi/id6748893017
+From | Through | Composite | Weight
+curiosity | caution | deliberateness | 0.70
+deliberateness | humor | dry_wit | 0.50
+initiative | caution | measured_initiative | 0.55
+skepticism | curiosity | investigative_depth | 0.60
+empathy_lead | formality | warm_formality | 0.35
+persistence | routine_affinity | steady_followthrough | 0.45
+Threat | Mechanism | Current mitigation | Residual/open risk
+Self-authorization | Internal actor signs or approves its own consequential transition. | External verifier; signed migration certificates; negative controls. | Authority-key custody if same process compromised.
+Fork identity | Two bodies claim same lineage. | Singularity checks; active-body controls; signed generation chain. | Distributed partition/recovery semantics need extension.
+Rollback | Ledger rewound to prior state. | External high-water witness. | Fails if witness shares rollback domain or is unavailable.
+Semantic binding ambiguity | Modules interpret same arguments differently. | Keyword-only palette/probe interface; fail-closed validation. | Composite fallback formulas require full semantic freezing.
+Prompt/label leakage | Blind candidate indirectly learns expected answer. | Author packets prohibit OrganA, labels, thresholds, DLT artifacts. | Cross-session model memory and semantic cues remain difficult.
+Memory poisoning | Adversarial repeated evidence becomes slow memory. | Dwelling, corroboration, slow consolidation, owner gates. | Long-horizon persistent confounds remain a research problem.
+Inheritance leakage | Descendant reconstructs private parent memory. | Default memory exclusion at genome boundary. | Formal leakage guarantees not yet implemented.
+Economic runaway | Autonomous paid API use. | Owner capability gates and budgets proposed. | Needs production enforcement across connectors/providers.
+Claim | Status | Basis/limit
+Persistent path-dependent artificial character | HYPOTHESIZED / partially operationalized | Genesis-to-Palette provides controlled developmental machinery; strong general claim remains unresolved.
+Palette-mediated behavior survives replaceable organs | WOUNDED / under stricter retest | v0.1 modest bridge; later blind interface line exposed dependence and independence issues.
+External authorization seam can be enforced in prototype | OBSERVED | Identity migration fence rejects internal signer under frozen treatment; negative controls behave as predicted.
+External authorization is mathematically necessary for sufficiently rich commitment systems | FORMALLY ARGUED | Archived theorem manuscript; richness boundary and relation to classical results require continued formal scrutiny.
+Repair can preserve learning while releasing binding force | IMPLEMENTED | Salvation constructive implementation preserves learning, decays memory, restores capacity.
+Residual palette preserves diversity better than original contraction | OBSERVED in specified simulation | 200-seed, 20-matrix measurements recorded in v0.2 spec.
+Privacy-preserving structural inheritance | HYPOTHESIZED | Genome boundary excludes memories, but formal leakage guarantees and descendant benchmark remain future work.
+Identity survives arbitrary model/hardware migration | HYPOTHESIZED | Migration prototype covers defined body/ledger model; general heterogeneous substrate continuity not proven.
+Digital organism / artificial life | NOT ESTABLISHED | Organism is architectural language; no claim of biological life, consciousness, or sentience.

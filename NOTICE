@@ -1,0 +1,25 @@
+Evergreen: Research Archaeology
+Copyright 2026 Rusty Williams McMurray
+
+This product includes software developed for the Raised, Not Rented research
+program.
+
+SCOPE OF THIS LICENSE
+
+The Apache License, Version 2.0 in LICENSE applies to material created during
+the assembly of this repository:
+
+  verify_repository.py
+  tools/
+  tests/
+  docs/
+  .github/
+
+It does NOT apply to the preserved evidence in archive/ and packet/. Those
+bytes are reproduced as recovered from the September 1, 2026 Evergreen
+Archaeology Evidence Packet. Where an original artifact carries its own terms,
+those terms govern that artifact. Where an original carries none, none has been
+added. Recovering a file establishes which bytes survived; it does not
+establish authority to license them.
+
+See LICENSE_STATUS.md for the full scope decision.

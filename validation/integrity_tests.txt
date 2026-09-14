@@ -1,0 +1,12 @@
+test_changed_original_zip_is_rejected (test_integrity.IntegrityTests.test_changed_original_zip_is_rejected) ... ok
+test_injected_evidence_is_rejected (test_integrity.IntegrityTests.test_injected_evidence_is_rejected) ... ok
+test_manifest_path_cannot_escape_repository (test_integrity.IntegrityTests.test_manifest_path_cannot_escape_repository) ... ok
+test_missing_evidence_is_rejected (test_integrity.IntegrityTests.test_missing_evidence_is_rejected) ... ok
+test_modified_evidence_is_rejected (test_integrity.IntegrityTests.test_modified_evidence_is_rejected) ... ok
+test_rehashing_a_changed_copy_does_not_match_the_archive (test_integrity.IntegrityTests.test_rehashing_a_changed_copy_does_not_match_the_archive) ... ok
+test_unchanged_packet_passes (test_integrity.IntegrityTests.test_unchanged_packet_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK

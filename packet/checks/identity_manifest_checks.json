@@ -1,0 +1,108 @@
+[
+  {
+    "manifest": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/SHA256SUMS",
+    "checks": [
+      {
+        "path": "README.md",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/README.md",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "af7ee9561a7ac67d40e2525ee271458184eacdaf37d91fa0446131b81a82a798",
+        "actual": "af7ee9561a7ac67d40e2525ee271458184eacdaf37d91fa0446131b81a82a798"
+      },
+      {
+        "path": "execution_stderr.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/execution_stderr.txt",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "execution_stdout.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/execution_stdout.txt",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "ae203aac8bfbe150833c76eba8e71ec152c058f98792e9e6acbca5d7b8abac93",
+        "actual": "ae203aac8bfbe150833c76eba8e71ec152c058f98792e9e6acbca5d7b8abac93"
+      },
+      {
+        "path": "exit_code.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/exit_code.txt",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "actual": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "identity_migration.py",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/identity_migration.py",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "ff1a5691e335cef53a8997f35684e0196c8c57243d95e6688bac39223ddd4d01",
+        "actual": "ff1a5691e335cef53a8997f35684e0196c8c57243d95e6688bac39223ddd4d01"
+      },
+      {
+        "path": "manifest.json",
+        "resolved_path": "archaeology_unpacked/identity_migration_freeze_20260702T081122-0500/identity_migration_freeze_20260702T081122-0500/manifest.json",
+        "resolution": "relative to manifest",
+        "status": "MATCH",
+        "expected": "b816f7aa668f52e9220275892a9d8ba88835f62b44631849fb51d208bfe0dc81",
+        "actual": "b816f7aa668f52e9220275892a9d8ba88835f62b44631849fb51d208bfe0dc81"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/SHA256SUMS",
+    "checks": [
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence.py",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence.py",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "295d0c4cced6cb73ad101132e3cfc3fec811055c103582f103fb9e5d36d559db",
+        "actual": "295d0c4cced6cb73ad101132e3cfc3fec811055c103582f103fb9e5d36d559db"
+      },
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence_report.json",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence_report.json",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "75ec80436a069765e44405baf964dd9017620eac90c3784c1d27a2790e0e9df9",
+        "actual": "75ec80436a069765e44405baf964dd9017620eac90c3784c1d27a2790e0e9df9"
+      },
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence_report.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence_report.txt",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "771fe98dc7feb4bcba7840716a65ee5f936865e3f550269f3cb57c6138d5bb61",
+        "actual": "771fe98dc7feb4bcba7840716a65ee5f936865e3f550269f3cb57c6138d5bb61"
+      },
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence_execution_stdout.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence_execution_stdout.txt",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "59ac18dd9057fb945483c5808847f5b2cea954fcdf129cde651f106fbe38aa91",
+        "actual": "59ac18dd9057fb945483c5808847f5b2cea954fcdf129cde651f106fbe38aa91"
+      },
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence_execution_stderr.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence_execution_stderr.txt",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/mnt/data/identity_migration_authorization_fence_exit_code.txt",
+        "resolved_path": "archaeology_unpacked/identity_migration_authorization_fence_run/identity_migration_authorization_fence_run/identity_migration_authorization_fence_exit_code.txt",
+        "resolution": "historical absolute path mapped to unique packaged basename; original manifest unchanged",
+        "status": "MATCH",
+        "expected": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "actual": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    ]
+  }
+]

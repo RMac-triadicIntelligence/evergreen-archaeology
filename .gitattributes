@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Exact evidence bytes must survive Git checkouts on every platform.
+packet/** -text
+archive/** -text

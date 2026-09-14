@@ -1,0 +1,349 @@
+{
+  "format_version": 1,
+  "assembly_date": "2026-09-02",
+  "purpose": "Preservation of the supplied September 1 archaeology packet. This assembly manifest is not a historical experimental seal.",
+  "uploaded_filename": "Evergreen_Archaeology_Evidence_Packet_2026-09-01(1).zip",
+  "archive": {
+    "path": "archive/Evergreen_Archaeology_Evidence_Packet_2026-09-01.zip",
+    "bytes": 2045972,
+    "sha256": "acc272e9b889c44525d8b244a088d15c404a14eb036676327a4de0a6048476c2"
+  },
+  "packet_root": "packet",
+  "files": [
+    {
+      "path": "Evergreen_Archaeology_First_Recovery_2026-09-01.md",
+      "bytes": 20570,
+      "sha256": "13dbf4e7a1611b8f095bc9c0eefbeba6b3301c8539f066ab2d5c9a816f090939"
+    },
+    {
+      "path": "PACKET_MANIFEST.json",
+      "bytes": 12496,
+      "sha256": "f5ef00794fa1a2b0c5aac924523c490028d9f369bd088e3f731d17ac89937768"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2290,
+      "sha256": "fda694e38ca8e219020965a9068237d4c914140599ecd38f3712c7b924084878"
+    },
+    {
+      "path": "archaeology_claim_records.json",
+      "bytes": 53816,
+      "sha256": "1326829969ddacb1d1670442fbdb606f635f5ac03a2d39e43f517de38c152f4e"
+    },
+    {
+      "path": "checks/frozen_replay/__pycache__/genesis_palette_bridge_v0_1.cpython-312.pyc",
+      "bytes": 29907,
+      "sha256": "1e60f9ca258b7134dc06452a4612e450c5e627d7d5c972e03ae140f60d5bc300"
+    },
+    {
+      "path": "checks/frozen_replay/genesis_palette_bridge_v0_1.py",
+      "bytes": 21645,
+      "sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d"
+    },
+    {
+      "path": "checks/frozen_replay/genesis_palette_bridge_v0_1.py.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "checks/frozen_replay/genesis_palette_bridge_v0_1.py.stdout.txt",
+      "bytes": 2773,
+      "sha256": "787a222939e3d2e88615a18c510a540d570d1195065ed8ffa36de8391fec0d92"
+    },
+    {
+      "path": "checks/frozen_replay/genesis_palette_bridge_v0_1_result.json",
+      "bytes": 95175,
+      "sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a"
+    },
+    {
+      "path": "checks/frozen_replay/redteam_genesis_palette_bridge_v0_1.py",
+      "bytes": 22493,
+      "sha256": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358"
+    },
+    {
+      "path": "checks/frozen_replay/redteam_genesis_palette_bridge_v0_1.py.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "checks/frozen_replay/redteam_genesis_palette_bridge_v0_1.py.stdout.txt",
+      "bytes": 5384,
+      "sha256": "692f64bec5235268152498d533a3f3ca74e7dff0a3e339475c4f2790f11a5634"
+    },
+    {
+      "path": "checks/frozen_replay/redteam_genesis_palette_bridge_v0_1_result.json",
+      "bytes": 4577,
+      "sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3"
+    },
+    {
+      "path": "checks/historical_manifest_checks.json",
+      "bytes": 23784,
+      "sha256": "7ef5f9f588ef7b995558f5be4fefe15ef5d29d891253512ae090ded71937c0da"
+    },
+    {
+      "path": "checks/identity_manifest_checks.json",
+      "bytes": 6700,
+      "sha256": "d17f5837dcbd3833d802611a8c5639904f86029c1d944734c31ea09a7c6807f6"
+    },
+    {
+      "path": "checks/identity_source_check.json",
+      "bytes": 219,
+      "sha256": "9454ca7865464a834758b95a13f0de274bdd1c97734ca4a7173234a95c8dfd02"
+    },
+    {
+      "path": "checks/recovered_v1_source_hashes.json",
+      "bytes": 193,
+      "sha256": "01f6ed37224cc3524b31fb3c68651746858748c3e9c21753b7a6aa7dd48edcf5"
+    },
+    {
+      "path": "checks/replay_verification.json",
+      "bytes": 1142,
+      "sha256": "896cebbb8f73f177d9059f12333daaf37b57c22d4ff6d8c608419e5cf83c2916"
+    },
+    {
+      "path": "extracted_text/Evergreen_Raised_Not_Rented_Reproducible_Research_Edition_2026.txt",
+      "bytes": 50451,
+      "sha256": "fd7fb41e17cbeb4f88c7b4a5e48f94a7eece5837d6138e489bd236a1a0e5f2ef"
+    },
+    {
+      "path": "extracted_text/PDF TI-CIO-001_Triadic-Intelligence_Experiment-Report_v1.2.txt",
+      "bytes": 103283,
+      "sha256": "3dfb8ffa12bbc4ebc948c454e7a0ff14d3324325d65cd21e56e2a65e1c06173f"
+    },
+    {
+      "path": "extracted_text/Triadic Intelligence A Brief.txt",
+      "bytes": 1931,
+      "sha256": "d85f73c14b6d37b9ac49c8f4f20cc2232f85ac712b898199944b5745ca92c6c6"
+    },
+    {
+      "path": "extracted_text/external authorization theorem(1).txt",
+      "bytes": 32822,
+      "sha256": "5b7a879c35296b438f0cf48a80efbcb10253e772e0ba4a4ecc31aa0c1360e445"
+    },
+    {
+      "path": "extracted_text/quantum non linear memory with tech appendix.txt",
+      "bytes": 71737,
+      "sha256": "20ea1b116dc2d1518eb38c88cf64ed2ec3ddf886d35473b577e984cee257943b"
+    },
+    {
+      "path": "originals/Evergreen_Raised_Not_Rented_Reproducible_Research_Edition_2026.docx",
+      "bytes": 63013,
+      "sha256": "55b7017f695bfcadd6d30ce8068cc4c717fb49385b01a8f75dd2934a4d5927d2"
+    },
+    {
+      "path": "originals/GENESIS_PALETTE_BRIDGE_v0_1_SEAL_HASH.txt",
+      "bytes": 337,
+      "sha256": "a6278bde633e338de989b50436e5e9717d6b34391e5ab6522e7b50c43834309b"
+    },
+    {
+      "path": "originals/GENESIS_PALETTE_BRIDGE_v0_1_SEAL_MANIFEST.json",
+      "bytes": 1851,
+      "sha256": "622596f38b3f560be7f20244a9dd79a433119c59c9f2f878c6f8154f16bddadd"
+    },
+    {
+      "path": "originals/GENESIS_PALETTE_REDTEAM_v0_1_SEAL_HASH.txt",
+      "bytes": 354,
+      "sha256": "7b1763c0b08a96be7f8c5c968b6eac4f93ecd17ac66bdb99f795eaf29c711a25"
+    },
+    {
+      "path": "originals/GENESIS_PALETTE_REDTEAM_v0_1_SEAL_MANIFEST.json",
+      "bytes": 3081,
+      "sha256": "6ca288c6bf76e2112bf0ba2dbf20392623bcafb28554e69bacdbf96e8dd55f36"
+    },
+    {
+      "path": "originals/GENESIS_TO_PALETTE_BRIDGE_v0_2_2_PREREG_CORE_SEALED.zip",
+      "bytes": 63217,
+      "sha256": "29189215d4396ed161227ed914df0f704349ae500494042ba60c5da56cb6a0d5"
+    },
+    {
+      "path": "originals/GENESIS_TO_PALETTE_BRIDGE_v0_2_3_AMENDMENT_SEALED.zip",
+      "bytes": 5547,
+      "sha256": "7a68a6f6ebbdff26266cc00812caef28561ceceafc2c7fb2c301c918e58c94c3"
+    },
+    {
+      "path": "originals/GENESIS_TO_PALETTE_BRIDGE_v0_2_4_AMENDMENT_SEALED.zip",
+      "bytes": 2228,
+      "sha256": "c2accb9d1bacb50ade3d33a8067e3c5a3e98103331bd7fc6a8fcb60c6d54c8a4"
+    },
+    {
+      "path": "originals/GENESIS_TO_PALETTE_BRIDGE_v0_2_5_AMENDMENT_SEALED.zip",
+      "bytes": 4177,
+      "sha256": "b228dad887d029acdc31631799fab714a6d3d6f7fd31316f20ce14d87fc90d71"
+    },
+    {
+      "path": "originals/HARD_TEST_REPORT_2026-07-01.md",
+      "bytes": 17187,
+      "sha256": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60"
+    },
+    {
+      "path": "originals/HARD_TEST_REPORT_V2_2026-07-01.md",
+      "bytes": 18593,
+      "sha256": "aab26543a41fdb886c2d0506da23c3415de0c9885ac990852fe8a859ffbbabeb"
+    },
+    {
+      "path": "originals/ORGANISM CLOSURE LEDGER v0_1 DRAFT.md",
+      "bytes": 15731,
+      "sha256": "9b2ee826791f41522c566ff2850117db39eb946573706174fac65945a5877540"
+    },
+    {
+      "path": "originals/PDF TI-CIO-001_Triadic-Intelligence_Experiment-Report_v1.2.pdf",
+      "bytes": 1308359,
+      "sha256": "23c62415082381eb5a940cd1c99d7a137be383eadbb363e2c08ac41a1ff5bc82"
+    },
+    {
+      "path": "originals/Prayer Code.txt",
+      "bytes": 7484,
+      "sha256": "88fd0e79cae33663df384c1297100bc04330d6837f5b9476d80c744938ce2f42"
+    },
+    {
+      "path": "originals/Prayer Code.txt.openai-download-60eb5f3eee7e4ec7b23ee994db3375bb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "originals/Prayer Final Final.txt",
+      "bytes": 8782,
+      "sha256": "e7604171815586b1475c6fffe95315d15988917dcce0e0f094366437244d740f"
+    },
+    {
+      "path": "originals/Salvation Code.txt",
+      "bytes": 11040,
+      "sha256": "caea9688df35f41d67fd1ae4af22ed8cd91f84428dfc68dfc41e527bfd100668"
+    },
+    {
+      "path": "originals/Salvation Code.txt.openai-download-b822b533443b446aaf2223bdc3b94b61",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "originals/Salvation Superior.txt",
+      "bytes": 13363,
+      "sha256": "d5260423dbea972f5e793a564ba314fc1a027e1e1ea7c06650fc460cc5e25b8a"
+    },
+    {
+      "path": "originals/Swarmoluslove.txt",
+      "bytes": 9744,
+      "sha256": "f30b231aedbc6835689c5f55dac053614e42470d35a4b57e7caf4d5d23b7437b"
+    },
+    {
+      "path": "originals/Swarmoluslove.txt.openai-download-217cbfdab0804d7bbe014b3465dcf6dd",
+      "bytes": 9744,
+      "sha256": "f30b231aedbc6835689c5f55dac053614e42470d35a4b57e7caf4d5d23b7437b"
+    },
+    {
+      "path": "originals/TQNM_KENTA_hard_testing_packet_2026-07-01.zip",
+      "bytes": 19922,
+      "sha256": "a921d44108c2fc80f709016eb937cd4eea5f3946ee639d8e1977c58088edc7dc"
+    },
+    {
+      "path": "originals/TQNM_KENTA_v2_hard_testing_packet_2026-07-01.zip",
+      "bytes": 51805,
+      "sha256": "3732ad0b685dca9f345e83439869c350f8ea2a2af7cb9159a42486a67edf16d2"
+    },
+    {
+      "path": "originals/Triadic Intelligence A Brief.pdf",
+      "bytes": 92703,
+      "sha256": "a13f1af524fccbf364b738d28f827b7073fa151e9d2f2de54b0f88b3a30d5a68"
+    },
+    {
+      "path": "originals/ablation epistasis.py",
+      "bytes": 6420,
+      "sha256": "24b45523a0f89ae282fcd98d514f3ab6eaf34c2d4423ad1c25d8d3b0fa1853a1"
+    },
+    {
+      "path": "originals/attestation harness.py",
+      "bytes": 8191,
+      "sha256": "a62c6158f365c6dc20f2682ed16553e3ce9fe87bc3c29f8dfc18de91545f9aaf"
+    },
+    {
+      "path": "originals/external authorization theorem(1).pdf",
+      "bytes": 129211,
+      "sha256": "b51657711de21336ebedaa13142cf93b75243f98d71b4f0a8fbb0ab879f68700"
+    },
+    {
+      "path": "originals/genesis_palette_bridge_v0_1.py",
+      "bytes": 21645,
+      "sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d"
+    },
+    {
+      "path": "originals/genesis_palette_bridge_v0_1.py.openai-download-3482abebecc4477cbdaa3b1845ed58d5",
+      "bytes": 21645,
+      "sha256": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d"
+    },
+    {
+      "path": "originals/genesis_palette_bridge_v0_1_FROZEN_20260820.zip",
+      "bytes": 19721,
+      "sha256": "b9b4e4104450980f2712427ea87c0f5bf033007edec158fdb0517779caf23c4b"
+    },
+    {
+      "path": "originals/genesis_palette_bridge_v0_1_FROZEN_20260820.zip.sha256",
+      "bytes": 114,
+      "sha256": "b818d2bd5fc322089cdb7496c9b0e07bfce819d30a15aa4e4ac096ec182fa586"
+    },
+    {
+      "path": "originals/genesis_palette_bridge_v0_1_result.json",
+      "bytes": 95175,
+      "sha256": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a"
+    },
+    {
+      "path": "originals/genesis_palette_redteam_v0_1_FROZEN_20260820.zip",
+      "bytes": 11204,
+      "sha256": "980587ed435de8fb6cbdcdca9b893cdd45ac37cf465a76cb3b6870446407838e"
+    },
+    {
+      "path": "originals/identity_migration_authorization_fence_run.zip",
+      "bytes": 12361,
+      "sha256": "055b99e126d06942f4cf5ab920d8f63f5d28e184ab44fbb479b59d587a9bef1a"
+    },
+    {
+      "path": "originals/identity_migration_freeze_20260702T081122-0500.zip",
+      "bytes": 9540,
+      "sha256": "dc742d2801addb7fb702f03789a043873096aef5927457c3515de83c0664c576"
+    },
+    {
+      "path": "originals/lineage_probe_summary_2026-06-28.txt",
+      "bytes": 1320,
+      "sha256": "02f01311f9167c9898f69931d301f8dc58f25a107596fc7b303bd14f1d4f4678"
+    },
+    {
+      "path": "originals/lineage_salvage_audit_2026-06-28.md",
+      "bytes": 10075,
+      "sha256": "487b3593989cfebb31ccf71cccd4fea81c4a5b2de58e0ab973a1805d27878a21"
+    },
+    {
+      "path": "originals/quantum non linear memory with tech appendix.pdf",
+      "bytes": 633726,
+      "sha256": "98fcd78efaddc7fe675a847f146de878067c631bb90f2e04ff6501c57a1007f6"
+    },
+    {
+      "path": "originals/quantum non linear memory with tech appendix.pdf.openai-download-a45ba40b57fa4e52b6f4d3cfec0df5cf",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "originals/redteam_genesis_palette_bridge_v0_1.py",
+      "bytes": 22493,
+      "sha256": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358"
+    },
+    {
+      "path": "originals/redteam_genesis_palette_bridge_v0_1_result.json",
+      "bytes": 4577,
+      "sha256": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3"
+    },
+    {
+      "path": "recovery_queue.json",
+      "bytes": 3716,
+      "sha256": "acf0469136f25251d637fe9a9dfb21d85d4d58176628e20eca8a509fa8bb06d7"
+    },
+    {
+      "path": "source_index.json",
+      "bytes": 27111,
+      "sha256": "92ab2f10b14b9677aa14321c998bcb3ed3e98b76e52978156e18ecbf17709834"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 1940,
+      "sha256": "b828d4977ab2285cf950792e4bacb7b11624489a91d839c0d14326a819332725"
+    }
+  ]
+}

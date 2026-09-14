@@ -1,0 +1,557 @@
+[
+  {
+    "manifest": "archaeology_unpacked/TQNM_KENTA_hard_testing_packet_2026-07-01/MANIFEST.sha256",
+    "checks": [
+      {
+        "path": "HARD_TEST_REPORT_2026-07-01.md",
+        "status": "MATCH",
+        "expected": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60",
+        "actual": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60"
+      },
+      {
+        "path": "hard_audit.py",
+        "status": "MATCH",
+        "expected": "cda4297536c9b4eda3b3b28f23ba3989cb394c9682d9ead9f6b8d58b4672af0c",
+        "actual": "cda4297536c9b4eda3b3b28f23ba3989cb394c9682d9ead9f6b8d58b4672af0c"
+      },
+      {
+        "path": "key_custody_probe.py",
+        "status": "MATCH",
+        "expected": "9a440607489372ccaca1c88ce1670c7907ad9dd3b88c6d7b9b68f3cd57f08ab4",
+        "actual": "9a440607489372ccaca1c88ce1670c7907ad9dd3b88c6d7b9b68f3cd57f08ab4"
+      },
+      {
+        "path": "report_honesty_linter.py",
+        "status": "MATCH",
+        "expected": "1abe1b89e32b3795dde2bf603ac40107decb7fd58d6be84d3ff1ca9a90f235d7",
+        "actual": "1abe1b89e32b3795dde2bf603ac40107decb7fd58d6be84d3ff1ca9a90f235d7"
+      },
+      {
+        "path": "intended_pair_probe.py",
+        "status": "MATCH",
+        "expected": "beb6a5209209a1b2f3bdbea80884d343c5750586de522a5f9d677ca80453c425",
+        "actual": "beb6a5209209a1b2f3bdbea80884d343c5750586de522a5f9d677ca80453c425"
+      },
+      {
+        "path": "ablation_reduced_full_lattice.py",
+        "status": "MATCH",
+        "expected": "f97dc6c43d71f6f86bc9402c4b94e90b32e986e73647c7a6709283844db87b0f",
+        "actual": "f97dc6c43d71f6f86bc9402c4b94e90b32e986e73647c7a6709283844db87b0f"
+      },
+      {
+        "path": "ablation_accelerated_equivalent.txt",
+        "status": "MISSING",
+        "expected": "7d186dd1f83a33d5dea57c3778807e1954466ac3b4e02d63184d3071f36b333b",
+        "actual": null
+      },
+      {
+        "path": "ablation_baseline.txt",
+        "status": "MISSING",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": null
+      },
+      {
+        "path": "ablation_reduced_full_lattice.txt",
+        "status": "MATCH",
+        "expected": "21e3042bb9cba6c2651a8a1292f0037bf979986c96c0af060a44a7aaa03f7409",
+        "actual": "21e3042bb9cba6c2651a8a1292f0037bf979986c96c0af060a44a7aaa03f7409"
+      },
+      {
+        "path": "attestation_baseline.txt",
+        "status": "MATCH",
+        "expected": "79668fa493976a2df693ddd1fc07aade1ca094a1791259e4fb5cbf9f857290f6",
+        "actual": "79668fa493976a2df693ddd1fc07aade1ca094a1791259e4fb5cbf9f857290f6"
+      },
+      {
+        "path": "fuzz_100k.txt",
+        "status": "MATCH",
+        "expected": "f63efcbf401645ccfa5de0b7378b6553bf428a4cd37609d2e297c592d8c8a2a7",
+        "actual": "f63efcbf401645ccfa5de0b7378b6553bf428a4cd37609d2e297c592d8c8a2a7"
+      },
+      {
+        "path": "hard_audit.txt",
+        "status": "MATCH",
+        "expected": "21a1aee0cc12332f41450ca1736d9432b84716dfd866a16b0d643ecfcdaf4516",
+        "actual": "21a1aee0cc12332f41450ca1736d9432b84716dfd866a16b0d643ecfcdaf4516"
+      },
+      {
+        "path": "intended_pair_probe.txt",
+        "status": "MATCH",
+        "expected": "607d686a8baddb9e330dfe2b1143d01dd78fba399d709a66f4b963434423dec3",
+        "actual": "607d686a8baddb9e330dfe2b1143d01dd78fba399d709a66f4b963434423dec3"
+      },
+      {
+        "path": "key_custody_probe.txt",
+        "status": "MATCH",
+        "expected": "81e231295c4b336fa73fb034bdb8cfcb3deae9dfd8a7e034c6b57a0a9c31b09b",
+        "actual": "81e231295c4b336fa73fb034bdb8cfcb3deae9dfd8a7e034c6b57a0a9c31b09b"
+      },
+      {
+        "path": "linter_ablation.txt",
+        "status": "MATCH",
+        "expected": "d8977ac42c7389f5d20cf6f842cc1ad83663325a17539839fa9f39f2a0910614",
+        "actual": "d8977ac42c7389f5d20cf6f842cc1ad83663325a17539839fa9f39f2a0910614"
+      },
+      {
+        "path": "linter_attestation.txt",
+        "status": "MATCH",
+        "expected": "c8471a16c1e7f4894a268525f4b0209e54daf60b74c70fa9f829e8f7d58b5b6f",
+        "actual": "c8471a16c1e7f4894a268525f4b0209e54daf60b74c70fa9f829e8f7d58b5b6f"
+      },
+      {
+        "path": "linter_selftest.txt",
+        "status": "MATCH",
+        "expected": "2474601c8b2ae337d25e518a76889989c241c474a3caa2b2703791b223dc2896",
+        "actual": "2474601c8b2ae337d25e518a76889989c241c474a3caa2b2703791b223dc2896"
+      },
+      {
+        "path": "million_chunked.txt",
+        "status": "MATCH",
+        "expected": "ce1491d08b03ba7ed2c5e1b1c38e0f130fba6a0b844b41106bc11cab6e5caaf0",
+        "actual": "ce1491d08b03ba7ed2c5e1b1c38e0f130fba6a0b844b41106bc11cab6e5caaf0"
+      },
+      {
+        "path": "million_fuzz.txt",
+        "status": "MISSING",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": null
+      },
+      {
+        "path": "million_fuzz_unbuffered.txt",
+        "status": "MISSING",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": null
+      },
+      {
+        "path": "provenance.json",
+        "status": "MATCH",
+        "expected": "4c8fb438ece10875982287272e0fa213acc9746f304809f3e043d3d5ab20be68",
+        "actual": "4c8fb438ece10875982287272e0fa213acc9746f304809f3e043d3d5ab20be68"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/TQNM_KENTA_v2_hard_testing_packet_2026-07-01/TQNM_KENTA_v2_hard_testing_2026-07-01/MANIFEST.sha256",
+    "checks": [
+      {
+        "path": "./HARD_TEST_REPORT_V2_2026-07-01.md",
+        "status": "MATCH",
+        "expected": "aab26543a41fdb886c2d0506da23c3415de0c9885ac990852fe8a859ffbbabeb",
+        "actual": "aab26543a41fdb886c2d0506da23c3415de0c9885ac990852fe8a859ffbbabeb"
+      },
+      {
+        "path": "./PROVENANCE.json",
+        "status": "MATCH",
+        "expected": "c2d4bc910fb25446172ca54acd4c3c8130d64d2ef343e7f3bf8325fc4acbc84f",
+        "actual": "c2d4bc910fb25446172ca54acd4c3c8130d64d2ef343e7f3bf8325fc4acbc84f"
+      },
+      {
+        "path": "./RUN_SUMMARY.txt",
+        "status": "MATCH",
+        "expected": "e431b9d984c6d7686df9d48fec7496e054ad724c9d210772ab7a2f2b806fa0cd",
+        "actual": "e431b9d984c6d7686df9d48fec7496e054ad724c9d210772ab7a2f2b806fa0cd"
+      },
+      {
+        "path": "./prior_cycle/HARD_TEST_REPORT_2026-07-01.md",
+        "status": "MATCH",
+        "expected": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60",
+        "actual": "4429dcac4f9791aeae135bfc4f6f37f05cb4a5459f940b0a75844b55f5501b60"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_baseline.txt",
+        "status": "MATCH",
+        "expected": "0c325ac1648a7683a9f7e63a376fd428ec5ce436d9f6ab7ef51c44b5f3d3654e",
+        "actual": "0c325ac1648a7683a9f7e63a376fd428ec5ce436d9f6ab7ef51c44b5f3d3654e"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_ci_probe.txt",
+        "status": "MATCH",
+        "expected": "6e55cbb3694fa3633b5da571b82c26d790dd9c156bac402f19c33cc181cf2fab",
+        "actual": "6e55cbb3694fa3633b5da571b82c26d790dd9c156bac402f19c33cc181cf2fab"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_fault_injected.out",
+        "status": "MATCH",
+        "expected": "e72754027d59db8bdebe0dc901d28327bfb2a0aff3beec241cdfa84ae6111235",
+        "actual": "e72754027d59db8bdebe0dc901d28327bfb2a0aff3beec241cdfa84ae6111235"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_input_probe.txt",
+        "status": "MATCH",
+        "expected": "3d375e4d3556fcac5c1bc2687a09bf90ddf280b0aef78b485ed1b56a8c941904",
+        "actual": "3d375e4d3556fcac5c1bc2687a09bf90ddf280b0aef78b485ed1b56a8c941904"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_null_probe.txt",
+        "status": "MATCH",
+        "expected": "04604d875988b77c892ad24c30929bceb60a7327f59539f706546ec345b86978",
+        "actual": "04604d875988b77c892ad24c30929bceb60a7327f59539f706546ec345b86978"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_pair_probe.txt",
+        "status": "MATCH",
+        "expected": "68af150e03840d85e9d65a4e075c354c7eda75707802735d11d82fe9d962183f",
+        "actual": "68af150e03840d85e9d65a4e075c354c7eda75707802735d11d82fe9d962183f"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_planted_table_probe.txt",
+        "status": "MATCH",
+        "expected": "e9e0815babf5f7ada6e4032adebd5528bdd6d7e47a3c17bef87e6e554ad8ef0b",
+        "actual": "e9e0815babf5f7ada6e4032adebd5528bdd6d7e47a3c17bef87e6e554ad8ef0b"
+      },
+      {
+        "path": "./raw_outputs/ablation_v2_seed_probe.txt",
+        "status": "MATCH",
+        "expected": "cfc06a61c7241180d7dec94ca3a26ddaf1f44922bae2ca14f633a4602de93754",
+        "actual": "cfc06a61c7241180d7dec94ca3a26ddaf1f44922bae2ca14f633a4602de93754"
+      },
+      {
+        "path": "./raw_outputs/attestation_v2_adversarial.txt",
+        "status": "MATCH",
+        "expected": "56ca683e1f5aa00ef04ad546473d8c3d22da665155085523deba6760c7f1e24a",
+        "actual": "56ca683e1f5aa00ef04ad546473d8c3d22da665155085523deba6760c7f1e24a"
+      },
+      {
+        "path": "./raw_outputs/attestation_v2_baseline.txt",
+        "status": "MATCH",
+        "expected": "b42e022c59343fc3b4884ccd1f7666650f06ecd7b5db5e6ea6fabf1012a6c00e",
+        "actual": "b42e022c59343fc3b4884ccd1f7666650f06ecd7b5db5e6ea6fabf1012a6c00e"
+      },
+      {
+        "path": "./raw_outputs/attestation_v2_fault_injected.out",
+        "status": "MATCH",
+        "expected": "906d21cd9d49ec726527b09f6dc5ef257dcd9ea245d14595a40947df4ca332c8",
+        "actual": "906d21cd9d49ec726527b09f6dc5ef257dcd9ea245d14595a40947df4ca332c8"
+      },
+      {
+        "path": "./raw_outputs/attestation_v2_fuzz_1m.txt",
+        "status": "MATCH",
+        "expected": "79e1a297830043fc41118e09dc0aef4ddb30e2a981de2c744368c57a6b1fd24d",
+        "actual": "79e1a297830043fc41118e09dc0aef4ddb30e2a981de2c744368c57a6b1fd24d"
+      },
+      {
+        "path": "./raw_outputs/attestation_v2_fuzz_200k.txt",
+        "status": "MATCH",
+        "expected": "b8fbc276045d111c85c3e6525139d324c36d3420417fa5cb71b91dba3e93de8f",
+        "actual": "b8fbc276045d111c85c3e6525139d324c36d3420417fa5cb71b91dba3e93de8f"
+      },
+      {
+        "path": "./reproducers/ablation_v2_ci_probe.py",
+        "status": "MATCH",
+        "expected": "d28ca9fd82011f0b1e2184421312d7afe3f5ce5d5054ce67cea01971b3eb7f1b",
+        "actual": "d28ca9fd82011f0b1e2184421312d7afe3f5ce5d5054ce67cea01971b3eb7f1b"
+      },
+      {
+        "path": "./reproducers/ablation_v2_fault_injected.py",
+        "status": "MATCH",
+        "expected": "7dab1a99ba5d868b8ea28093ee168ebc2b0ecac1a1295f212d8c6eb0d0c37f70",
+        "actual": "7dab1a99ba5d868b8ea28093ee168ebc2b0ecac1a1295f212d8c6eb0d0c37f70"
+      },
+      {
+        "path": "./reproducers/ablation_v2_null_probe.py",
+        "status": "MATCH",
+        "expected": "4394e65b222b6c7370b1c146b0ccfd97f224718483ca5c39109e04ee56437e04",
+        "actual": "4394e65b222b6c7370b1c146b0ccfd97f224718483ca5c39109e04ee56437e04"
+      },
+      {
+        "path": "./reproducers/ablation_v2_pair_probe.py",
+        "status": "MATCH",
+        "expected": "7db5307867f6d189ef886e3084f76fa33ad2dee62f8bd8b7a4a373e4385385d7",
+        "actual": "7db5307867f6d189ef886e3084f76fa33ad2dee62f8bd8b7a4a373e4385385d7"
+      },
+      {
+        "path": "./reproducers/ablation_v2_planted_table_probe.py",
+        "status": "MATCH",
+        "expected": "16d5f5817c21d5a8235fb6029550177a083e2ef224949d6e034a64ba96318e47",
+        "actual": "16d5f5817c21d5a8235fb6029550177a083e2ef224949d6e034a64ba96318e47"
+      },
+      {
+        "path": "./reproducers/ablation_v2_seed_probe.py",
+        "status": "MATCH",
+        "expected": "fca01a17ab2896667cba514c54796d90cfaedebc58123e4fa3422ced84e6fa8d",
+        "actual": "fca01a17ab2896667cba514c54796d90cfaedebc58123e4fa3422ced84e6fa8d"
+      },
+      {
+        "path": "./reproducers/att_v2_restart_child.py",
+        "status": "MATCH",
+        "expected": "eb40f2c51c502dd4bb8e30651f197583ff1a2189b34d4a7c099f590b012ec981",
+        "actual": "eb40f2c51c502dd4bb8e30651f197583ff1a2189b34d4a7c099f590b012ec981"
+      },
+      {
+        "path": "./reproducers/attestation_v2_fault_injected.py",
+        "status": "MATCH",
+        "expected": "986cbc08daa4ca4861d3749621b870081ba0d662eb87175f7e939f5fdcee8b93",
+        "actual": "986cbc08daa4ca4861d3749621b870081ba0d662eb87175f7e939f5fdcee8b93"
+      },
+      {
+        "path": "./reproducers/hard_test_v2_attestation.py",
+        "status": "MATCH",
+        "expected": "063780f7f9107619f7e3d69b6f421de708efbe60f7c922bcb2f38832085b308b",
+        "actual": "063780f7f9107619f7e3d69b6f421de708efbe60f7c922bcb2f38832085b308b"
+      },
+      {
+        "path": "./sources/TESTING PROGRAM.md",
+        "status": "MATCH",
+        "expected": "caa57b2a41a1638adc4ab6e3a22f39cc33160011967eebab04b3a069926a97dd",
+        "actual": "caa57b2a41a1638adc4ab6e3a22f39cc33160011967eebab04b3a069926a97dd"
+      },
+      {
+        "path": "./sources/ablation epistasis v2.py",
+        "status": "MATCH",
+        "expected": "b8fe4a9058fe40a9eaa16123e9de2df79cb19fb0a4cffb8c139dce401b569f17",
+        "actual": "b8fe4a9058fe40a9eaa16123e9de2df79cb19fb0a4cffb8c139dce401b569f17"
+      },
+      {
+        "path": "./sources/attestation harness v2.py",
+        "status": "MATCH",
+        "expected": "afb038d3d3fb623227e8e5b46545849e51731c2e3912d98d4f29de568703bb2f",
+        "actual": "afb038d3d3fb623227e8e5b46545849e51731c2e3912d98d4f29de568703bb2f"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_sources/GENESIS_PALETTE_REDTEAM_v0_1_SEAL_MANIFEST.json",
+    "checks": [
+      {
+        "path": "redteam_genesis_palette_bridge_v0_1.py",
+        "status": "MATCH",
+        "expected": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358",
+        "actual": "12a0a8da3b81a336884ff7e5d74051491e0a792c8922813050f8261c9cee8358"
+      },
+      {
+        "path": "redteam_genesis_palette_bridge_v0_1_result.json",
+        "status": "MATCH",
+        "expected": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3",
+        "actual": "46580412edeb95a7c8364259f6182a747dec029e942e1d8bccf3c44c05e124f3"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_sources/GENESIS_PALETTE_BRIDGE_v0_1_SEAL_MANIFEST.json",
+    "checks": [
+      {
+        "path": "genesis_palette_bridge_v0_1.py",
+        "status": "MATCH",
+        "expected": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d",
+        "actual": "5d21b0c508056d4d0d9ec8637b5648afde25ad5dfb356e9deea4c5c017f6235d"
+      },
+      {
+        "path": "genesis_palette_bridge_v0_1_result.json",
+        "status": "MATCH",
+        "expected": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a",
+        "actual": "3f0b8c4b3489aa368598a7de8be9eb8e928759ab6a5b454a66a30593e097ff9a"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/GENESIS_TO_PALETTE_BRIDGE_v0_2_3_AMENDMENT_SEALED/DEPENDENCY_MANIFEST_v0_2_3.json",
+    "checks": [
+      {
+        "path": "PROBE_INTERFACE_v0_2_3.json",
+        "status": "MATCH",
+        "expected": "b43d40442830111c3be2263342f882737701989a9163acebf40052733d8a60c2",
+        "actual": "b43d40442830111c3be2263342f882737701989a9163acebf40052733d8a60c2"
+      },
+      {
+        "path": "organB_INTERFACE_v0_2_3.py",
+        "status": "MATCH",
+        "expected": "69f414c315740008b435a2a32c800deef59dd4c555b470de78b19cf59ea29cb7",
+        "actual": "69f414c315740008b435a2a32c800deef59dd4c555b470de78b19cf59ea29cb7"
+      },
+      {
+        "path": "ORGAN_INDEPENDENCE_v0_2_3.json",
+        "status": "MATCH",
+        "expected": "ba4076971dcaa7607e961fe9dddfb1139f147a26c952a6c0d8ddf0b465163b6e",
+        "actual": "ba4076971dcaa7607e961fe9dddfb1139f147a26c952a6c0d8ddf0b465163b6e"
+      },
+      {
+        "path": "historical_candidate_probe_adapter_v0_2_3.py",
+        "status": "MATCH",
+        "expected": "6f0fea12c8eb73a076fc36003923ff27fa1617e8d58b4fe53de79f8d2433f099",
+        "actual": "6f0fea12c8eb73a076fc36003923ff27fa1617e8d58b4fe53de79f8d2433f099"
+      },
+      {
+        "path": "AMENDMENT_RECORD_v0_2_3.json",
+        "status": "MATCH",
+        "expected": "c51a3b70c98de6030f646947c8eaec2d9388ed7e38485e94f0c41ad42a29dce5",
+        "actual": "c51a3b70c98de6030f646947c8eaec2d9388ed7e38485e94f0c41ad42a29dce5"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/GENESIS_TO_PALETTE_BRIDGE_v0_2_2_PREREG_CORE_SEALED/DEPENDENCY_MANIFEST_v0_2_2.json",
+    "checks": [
+      {
+        "path": "founders_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "18138dc821ecb4e0e3550a00adc1378e401caa20991d1dff539c618ba5178c9a",
+        "actual": "18138dc821ecb4e0e3550a00adc1378e401caa20991d1dff539c618ba5178c9a"
+      },
+      {
+        "path": "phenotype_spec_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "2ec7ea2cf792ede33f24d5b5bbb1393e5ba7cdb5a11a9fabb27610199febae2e",
+        "actual": "2ec7ea2cf792ede33f24d5b5bbb1393e5ba7cdb5a11a9fabb27610199febae2e"
+      },
+      {
+        "path": "probes_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "f13b283553cc93a5883c245cc1fcfd897b595398d8d078154ac0348c4b121716",
+        "actual": "f13b283553cc93a5883c245cc1fcfd897b595398d8d078154ac0348c4b121716"
+      },
+      {
+        "path": "raising_signatures_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "7ef1eb130986286cc8d687c0d10b81cab75a0fa444686e665287728cecb14a6f",
+        "actual": "7ef1eb130986286cc8d687c0d10b81cab75a0fa444686e665287728cecb14a6f"
+      },
+      {
+        "path": "raising_histories_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "8dea14a11058f4023b8380e45c2ab15fe9998d64e846501080a5a44015b16ed1",
+        "actual": "8dea14a11058f4023b8380e45c2ab15fe9998d64e846501080a5a44015b16ed1"
+      },
+      {
+        "path": "matched_random_null_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "78e3f3381a0e965112bb500b76c6f813f352da00480c4546706daec5a4f25246",
+        "actual": "78e3f3381a0e965112bb500b76c6f813f352da00480c4546706daec5a4f25246"
+      },
+      {
+        "path": "plasticity_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "f35ba37142ebe79fc6f25e9dbd46195f6bac157acc3a012d51faf84fcd45ef75",
+        "actual": "f35ba37142ebe79fc6f25e9dbd46195f6bac157acc3a012d51faf84fcd45ef75"
+      },
+      {
+        "path": "order_factorial_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "693951e04de0f3a50fff72a7a97e333fe5282370245d076afa78826707c4de13",
+        "actual": "693951e04de0f3a50fff72a7a97e333fe5282370245d076afa78826707c4de13"
+      },
+      {
+        "path": "statistics_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "7405d5ff60667010b4815094c774510df0b50199c098f4ec8fab335e2fcf9d5f",
+        "actual": "7405d5ff60667010b4815094c774510df0b50199c098f4ec8fab335e2fcf9d5f"
+      },
+      {
+        "path": "permutation_seeds_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "2065557701806d24f4d311169f53b1f7667bb7425361112be17377baaf81e17c",
+        "actual": "2065557701806d24f4d311169f53b1f7667bb7425361112be17377baaf81e17c"
+      },
+      {
+        "path": "organA_v0_2_2.py",
+        "status": "MATCH",
+        "expected": "0fc712d0c815d57cdfe86505c6d86833b91274b30b03a6e28fff2bbc567c0c8a",
+        "actual": "0fc712d0c815d57cdfe86505c6d86833b91274b30b03a6e28fff2bbc567c0c8a"
+      },
+      {
+        "path": "organB_INTERFACE_v0_2_2.py",
+        "status": "MATCH",
+        "expected": "a5161d099ac104e8efd74523503958c5d209f945addc05571ea9f46fa41863f6",
+        "actual": "a5161d099ac104e8efd74523503958c5d209f945addc05571ea9f46fa41863f6"
+      },
+      {
+        "path": "organ_independence_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "082a52b1f5b673bab5f198a2875dea0f443448fd0223e6e0ae4a1847c1b8f789",
+        "actual": "082a52b1f5b673bab5f198a2875dea0f443448fd0223e6e0ae4a1847c1b8f789"
+      },
+      {
+        "path": "organC_corruption_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "37887bf7e782991f822903dc1b1975ff2657cde89093f6b55a38ef86fdb5c8da",
+        "actual": "37887bf7e782991f822903dc1b1975ff2657cde89093f6b55a38ef86fdb5c8da"
+      },
+      {
+        "path": "validation_semantics_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "4687429d4d85b8ad54c4c2eed1b7488d005dd2f64abf341a6aeb69a325ebe994",
+        "actual": "4687429d4d85b8ad54c4c2eed1b7488d005dd2f64abf341a6aeb69a325ebe994"
+      },
+      {
+        "path": "free_parameters_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "17cd0ce6c0205f313bc6b774f5d1056e75d0a79c56b5d36e71994a6aac83f7ea",
+        "actual": "17cd0ce6c0205f313bc6b774f5d1056e75d0a79c56b5d36e71994a6aac83f7ea"
+      },
+      {
+        "path": "version_chain_policy_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "04c74177796b24974ddb46bfb18a6ab7a874fd4f35a96eac500e1b69d0937b3e",
+        "actual": "04c74177796b24974ddb46bfb18a6ab7a874fd4f35a96eac500e1b69d0937b3e"
+      },
+      {
+        "path": "scope_and_claim_boundary_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "95d7820f82a6eeb68e233eb63de22b7d331d7cb7e550bbeb3fb15d979ffaf731",
+        "actual": "95d7820f82a6eeb68e233eb63de22b7d331d7cb7e550bbeb3fb15d979ffaf731"
+      },
+      {
+        "path": "PREREGISTRATION_CORE_v0_2_2.json",
+        "status": "MATCH",
+        "expected": "d65efc3d3fcbc43f0ffbb12813bb380984164a72357dc09206b6d0f829d21f64",
+        "actual": "d65efc3d3fcbc43f0ffbb12813bb380984164a72357dc09206b6d0f829d21f64"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/GENESIS_TO_PALETTE_BRIDGE_v0_2_5_AMENDMENT_SEALED/DEPENDENCY_MANIFEST_v0_2_5.json",
+    "checks": [
+      {
+        "path": "organB_INTERFACE_v0_2_5.py",
+        "status": "MATCH",
+        "expected": "99775e5d2a5c5d26e1ca6930679ecebb0645fbfa4782a174668b1e36d77e6eec",
+        "actual": "99775e5d2a5c5d26e1ca6930679ecebb0645fbfa4782a174668b1e36d77e6eec"
+      },
+      {
+        "path": "ORGANB_SCHEMA_v0_2_5.json",
+        "status": "MATCH",
+        "expected": "184f467626be47542c499b72b4455fb046c523df078fa823c629d6c0f58cd5ef",
+        "actual": "184f467626be47542c499b72b4455fb046c523df078fa823c629d6c0f58cd5ef"
+      },
+      {
+        "path": "organB_BINDING_CONFORMANCE_v0_2_5.py",
+        "status": "MATCH",
+        "expected": "54e2ffcbd2fbf7a9c5371a9bc5a65588b64088b48cc349fc9fb56e44a933e92d",
+        "actual": "54e2ffcbd2fbf7a9c5371a9bc5a65588b64088b48cc349fc9fb56e44a933e92d"
+      },
+      {
+        "path": "AMENDMENT_RECORD_v0_2_5.json",
+        "status": "MATCH",
+        "expected": "1aeadb54e9ae1639a29fbebd4b6f5f756d3d5146162c14364e6029c37e45749e",
+        "actual": "1aeadb54e9ae1639a29fbebd4b6f5f756d3d5146162c14364e6029c37e45749e"
+      }
+    ]
+  },
+  {
+    "manifest": "archaeology_unpacked/GENESIS_TO_PALETTE_BRIDGE_v0_2_4_AMENDMENT_SEALED/DEPENDENCY_MANIFEST_v0_2_4.json",
+    "checks": [
+      {
+        "path": "JACOBIAN_PALETTE_POINTS_v0_2_4.json",
+        "status": "MATCH",
+        "expected": "b2e481e42c0273d12bd937a5a6b33b52aebd7ad4091b78d53f678b4d166dc660",
+        "actual": "b2e481e42c0273d12bd937a5a6b33b52aebd7ad4091b78d53f678b4d166dc660"
+      },
+      {
+        "path": "AMENDMENT_RECORD_v0_2_4.json",
+        "status": "MATCH",
+        "expected": "fb4cf2d2bf6b947c46b7f8dc638438c71e87c87dd7fdc6d35a1244be052ec218",
+        "actual": "fb4cf2d2bf6b947c46b7f8dc638438c71e87c87dd7fdc6d35a1244be052ec218"
+      }
+    ]
+  },
+  {
+    "manifest": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip.sha256",
+    "checks": [
+      {
+        "path": "genesis_palette_bridge_v0_1_FROZEN_20260820.zip",
+        "status": "MATCH",
+        "expected": "b9b4e4104450980f2712427ea87c0f5bf033007edec158fdb0517779caf23c4b",
+        "actual": "b9b4e4104450980f2712427ea87c0f5bf033007edec158fdb0517779caf23c4b"
+      }
+    ]
+  }
+]

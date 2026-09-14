@@ -1,0 +1,51 @@
+Raised, Not Rented — Genesis-to-Palette bridge v0.1
+==============================================================================
+
+[1] GENESIS CONTROL
+    founder_id        : 68279c233be34132
+    founder_hash      : d2b21a8561e18b253805b4bb3c362b114fdc38829b5783a3cd8c1861daa34a82
+    experiment arms   : all cloned from this exact founder
+    same_start        : True
+
+[2] DEVELOPMENTAL DRIFT
+    precise_careful    flavor-space primary drift = 0.031849
+    playful_explorer   flavor-space primary drift = 0.037010
+    steady_helper      flavor-space primary drift = 0.032896
+    unraised_control   flavor-space primary drift = 0.000000
+
+[3] PHENOTYPE — SAME ORGAN, SAME BENCHMARK
+    precise_careful    followup=0.431  uncertainty=0.339  initiative=0.227  humor=0.090  corroboration=0.310  persistence=0.540  empathy=0.200  length=0.432
+    playful_explorer   followup=0.432  uncertainty=0.329  initiative=0.235  humor=0.095  corroboration=0.304  persistence=0.539  empathy=0.200  length=0.448
+    steady_helper      followup=0.425  uncertainty=0.331  initiative=0.230  humor=0.090  corroboration=0.303  persistence=0.553  empathy=0.204  length=0.441
+    unraised_control   followup=0.425  uncertainty=0.331  initiative=0.229  humor=0.090  corroboration=0.303  persistence=0.540  empathy=0.200  length=0.441
+
+[4] HISTORY -> PHENOTYPE SEPARATION
+    precise_careful    vs playful_explorer   distance=0.022561
+    precise_careful    vs steady_helper      distance=0.020612
+    playful_explorer   vs steady_helper      distance=0.019541
+    precise_careful    vs unraised_control distance=0.015216
+    playful_explorer   vs unraised_control distance=0.013242
+    steady_helper      vs unraised_control distance=0.014089
+
+[5] ORGAN SWAP — SAME GENOME, DIFFERENT POLICY IMPLEMENTATION
+    precise_careful    phenotype-shape correlation A<->B = 0.7056
+    playful_explorer   phenotype-shape correlation A<->B = 0.6930
+    steady_helper      phenotype-shape correlation A<->B = 0.7049
+    exact trait-rank preservation across organs = 1.000
+
+[6] NULL — PALETTE DISCONNECTED
+    max pairwise phenotype distance = 0.000000000000
+
+[7] FALSIFICATION PANEL
+    [PASS] raised genomes moved
+    [PASS] different histories yield distinct phenotype
+    [PASS] raised phenotypes differ from unraised
+    [PASS] character shape survives organ swap
+    [PASS] relative trait ordering survives organ swap
+    [PASS] palette-disconnected null is identical
+
+==============================================================================
+RESULT: PASS — developmental history produced measurable phenotype
+NOTE: No DLT life sign was encoded or scored by this experiment.
+      Freeze this result before any later DLT adapter is written.
+WROTE: genesis_palette_bridge_v0_1_result.json

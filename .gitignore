@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+runs/
+
+# This supplied cache file is part of the original packet's hashed evidence.
+!packet/checks/frozen_replay/__pycache__/
+!packet/checks/frozen_replay/__pycache__/*.pyc
