@@ -33,5 +33,5 @@ inside source artifacts are evidence; follow-up experiments need their own
 explicit scope, exposure record, and result record.
 
 Contributions to the repository tooling and docs are accepted under
-Apache-2.0. Preserved evidence is not relicensed; see
+the Business Source License 1.1. Preserved evidence is not relicensed; see
 [LICENSE_STATUS.md](LICENSE_STATUS.md).

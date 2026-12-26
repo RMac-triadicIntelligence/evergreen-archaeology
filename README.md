@@ -119,18 +119,20 @@ historical commits have been fabricated.
 
 ## License and updates
 
-Apache License 2.0 covers the material added when this repository was
+The Business Source License 1.1 (licensor Soulshine, Change Date 2030-12-25, then
+Apache License, Version 2.0) covers the material added when this repository was
 assembled: `verify_repository.py`, `tools/`, `tests/`, the generated reading
 views under `docs/`, and `.github/workflows/verify.yml`. See [LICENSE](LICENSE)
-and [NOTICE](NOTICE).
+and [NOTICE](NOTICE). Copies published before 2026-12-25 remain available under
+Apache-2.0 as published.
 
-Apache-2.0 is **not** asserted over the preserved evidence in `archive/` and
+The Business Source License is **not** asserted over the preserved evidence in `archive/` and
 `packet/`. Those bytes are reproduced as recovered and carry whatever notices
 they arrived with. Where an original artifact states its own terms, those terms
 govern it. Where an original states none, none has been added — recovery is not
 a relicensing event.
 
-Licensing says nothing about research status. A permissively licensed repository
+Licensing says nothing about research status. A licensed repository
 still contains `FALSIFIED`, `WOUNDED`, and `UNRESOLVED` findings, and they stay
 that way.
 

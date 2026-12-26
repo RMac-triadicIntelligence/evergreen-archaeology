@@ -1,12 +1,19 @@
 Evergreen: Research Archaeology
-Copyright 2026 Rusty Williams McMurray
+Copyright (c) 2026 Soulshine. All rights reserved.
+
+Author: Rusty Williams McMurray. Authorship credit belongs to the author; all
+rights in the Licensed Work are held by Soulshine.
 
 This product includes software developed for the Raised, Not Rented research
 program.
 
 SCOPE OF THIS LICENSE
 
-The Apache License, Version 2.0 in LICENSE applies to material created during
+Licensed under the Business Source License 1.1 (BUSL-1.1). See LICENSE.
+Change Date: 2030-12-25 (then Apache License, Version 2.0). Additional Use Grant: None.
+Copies published before 2026-12-25 remain available under Apache-2.0 as published.
+
+The Business Source License 1.1 in LICENSE applies to material created during
 the assembly of this repository:
 
   verify_repository.py
